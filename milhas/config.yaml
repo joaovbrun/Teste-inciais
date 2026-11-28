@@ -1,0 +1,41 @@
+# Configuração do monitor de milhas (uso pessoal)
+
+# Origens e destinos. Sem data definida: o monitor varre os próximos meses.
+origens: [GRU, POA]
+
+destinos:
+  europa: [LIS, OPO, MAD, BCN, CDG, FCO, MXP, AMS, FRA, LHR, GVA, ZRH]
+  eua:    [MIA, MCO, JFK, BOS, LAX, ORD, ATL, IAH, DFW]
+
+meses_a_frente: 11          # varre do mês atual até N meses à frente
+cabines: [economy]          # economy, premium, business, first
+
+# Ritmo das buscas. Poucas buscas por execução e pausa entre elas.
+buscas_por_execucao: 12     # a fila roda em rodízio: cada execução pega as próximas
+pausa_entre_buscas_seg: [20, 45]   # pausa aleatória entre min e max
+
+# Valor do milheiro (R$ por 1.000 milhas) para estimar o preço em reais.
+milheiro_brl:
+  qatar_avios: 62.00
+  smiles: 16.00
+  latam_pass: 25.00
+  azul: 14.00
+  flying_blue: 70.00
+  aadvantage: 85.00
+  demo: 62.00
+
+# Só alerta se ficar abaixo destes limites (milhas, trecho só de ida).
+limite_milhas:
+  europa:
+    economy: 45000
+    business: 110000
+  eua:
+    economy: 35000
+    business: 90000
+
+# A 1a vez que cada busca roda, ela só registra o que existe (sem alertar).
+# Depois disso, alerta apenas datas novas ou que ficaram mais baratas.
+max_alertas_por_execucao: 10
+
+# Programas ativos (cada um precisa de um coletor em coletores/).
+programas: [demo]
