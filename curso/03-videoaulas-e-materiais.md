@@ -1,8 +1,20 @@
 # Videoaulas e materiais gratuitos
 
-O curso não grava vídeos próprios. Ele faz a **curadoria**: indica onde assistir a cada tópico e quais materiais oficiais e gratuitos usar. Os links de cada semana estão no **cronograma semana a semana** e na **plataforma**: cada tópico tem um botão que abre a busca daquele assunto no YouTube.
+O curso não grava vídeos próprios. Ele faz a **curadoria**: escolhe, para cada tópico liberado, os vídeos gratuitos que você deve assistir, e indica os materiais oficiais e gratuitos.
 
-## Como escolher uma videoaula em 2 minutos
+## Como usar os vídeos escolhidos
+
+Cada tópico liberado tem até três vídeos, já escolhidos:
+
+| Tipo | Quando assistir |
+|---|---|
+| **Aula principal** | Antes ou junto com a aula escrita do curso. É o vídeo obrigatório. |
+| **Questões** | Depois de ler a aula do curso, para ver a resolução no estilo da banca. |
+| **Reforço, resumo, método ou lei seca** | Opcional: se o assunto não ficou claro ou para revisar. |
+
+Os vídeos estão no **cronograma semana a semana**, em cada **aula** da plataforma e na aba **Videoaulas**. A curadoria de cada semana é liberada junto com as aulas daquela semana. Até lá, o tópico mostra um link de busca.
+
+## Se quiser procurar outros vídeos
 
 1. Prefira vídeos **de 2023 em diante**, principalmente em Administrativo (a Lei 14.133/21 substituiu a Lei 8.666/93) e em improbidade (Lei 14.230/21).
 2. Prefira aulas que **resolvem questões** no final.

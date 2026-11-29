@@ -165,6 +165,12 @@ li.todo::before{content:"";position:absolute;left:-1.4em;top:.35em;width:.9em;he
 .kv b{font-weight:600}
 .next{font-size:.9rem;padding:10px 12px;border-radius:8px;background:var(--paper);border:1px solid var(--line)}
 .fontes{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem}
+.vids{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.vids li{display:flex;gap:10px;align-items:flex-start}
+.vids.compact{gap:6px;margin-top:6px;font-size:.82rem}
+.vids.compact li{display:block}
+.tag.soft{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.btn.vid-main{border-color:var(--accent);color:var(--accent)}
 .hist-list{margin:0;padding-left:1.1em;font-size:.82rem;color:var(--muted)}
 @media (prefers-reduced-motion:no-preference){.bar i{transition:width .4s ease}}
 </style>
@@ -277,7 +283,7 @@ function tarefasDaSemana(s){
   const lista = [];
   for (const mid of Object.keys(M)){
     const t = s[mid];
-    lista.push({id:`s${s.n}-${mid}-t`, mid, txt:`Teoria: ${t.topico}`, aula:t.aula && AULAS[t.aula] ? t.aula : null, video:t.video});
+    lista.push({id:`s${s.n}-${mid}-t`, mid, txt:`Teoria: ${t.topico}`, aula:t.aula && AULAS[t.aula] ? t.aula : null, video:t.video, videos:t.videos || null});
     lista.push({id:`s${s.n}-${mid}-q`, mid, txt:`Questões de ${M[mid].curto} (15 a 25) + caderno de erros`});
   }
   lista.push({id:`s${s.n}-rev`, mid:null, txt:"Sexta: revisão da semana (resumos, caderno de erros, revisões de 7 e 30 dias)"});
@@ -295,7 +301,8 @@ function htmlTarefa(t){
   const tag = t.mid ? `<span class="tag ${t.mid}">${esc(M[t.mid].curto)}</span> ` : "";
   const links = [];
   if (t.aula) links.push(`<a class="btn sm" href="#aula-${t.aula}">Abrir aula ${esc(t.aula.toUpperCase())}</a>`);
-  if (t.video) links.push(`<a class="btn sm" href="${esc(t.video)}" target="_blank" rel="noopener">Videoaulas ↗</a>`);
+  if (t.videos && t.videos.length) t.videos.forEach((v, i) => links.push(`<a class="btn sm${i === 0 ? " vid-main" : ""}" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.titulo + " · " + v.canal)}">▶ ${esc(v.tipo)} ↗</a>`));
+  else if (t.video) links.push(`<a class="btn sm" href="${esc(t.video)}" target="_blank" rel="noopener">Buscar videoaulas ↗</a>`);
   if (t.sim) links.push(`<a class="btn sm" href="#fazer-${t.sim}">Fazer simulado</a>`);
   return `<li class="task${done ? " done" : ""}"><input type="checkbox" id="tk-${t.id}" data-task="${t.id}"${done ? " checked" : ""}>
     <label for="tk-${t.id}">${tag}<span class="t">${esc(t.txt)}</span>${links.length ? `<div class="links">${links.join("")}</div>` : ""}</label></li>`;
@@ -389,6 +396,14 @@ function vTeoria(){
         <div class="small muted">${a ? (st && st.estudada ? "✓ Estudada" : "Disponível") + ` · ${a.id.toUpperCase()}` : "Em breve"} · <a href="${esc(t.video)}" target="_blank" rel="noopener">videoaulas ↗</a></div></div></li>`; }).join("")}</ul></section>`).join("")}</div>`;
 }
 
+function listaVideos(t){
+  const vs = t.videos || [];
+  if (!vs.length) return `<div class="panel small">Curadoria de vídeos deste tópico em breve. <a href="${esc(t.video)}" target="_blank" rel="noopener">Buscar no YouTube ↗</a></div>`;
+  return `<section class="panel stack" style="padding:14px 16px"><div class="eyebrow">Videoaulas escolhidas pelo curso</div>
+    <ul class="vids">${vs.map((v, i) => `<li><span class="tag${i === 0 ? "" : " soft"}">${esc(v.tipo)}</span>
+      <div style="flex:1;min-width:0"><a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)} ↗</a><div class="small muted">${esc(v.canal)}</div></div></li>`).join("")}</ul>
+    <span class="small muted">Assista primeiro à aula principal. Faça o vídeo de questões depois de ler a aula do curso. <a href="${esc(t.video)}" target="_blank" rel="noopener">Mais opções</a></span></section>`;
+}
 function vAula(id){
   const a = AULAS[id]; if (!a) return vTeoria();
   const s = S.find(x => x[a.materia].aula === id), st = estado.aulas[id] || {};
@@ -401,8 +416,8 @@ function vAula(id){
     <h1>${esc(a.titulo)}</h1>
     <div class="panel stack" style="padding:12px 16px">
       <div class="revs">${ck("estudada", "<b>Estudada</b>")}${ck("r24", "Revisão 24h")}${ck("r7", "Revisão 7 dias")}${ck("r30", "Revisão 30 dias")}</div>
-      ${s ? `<div><a class="btn sm" href="${esc(s[a.materia].video)}" target="_blank" rel="noopener">Videoaulas deste tópico ↗</a></div>` : ""}
     </div>
+    ${s ? listaVideos(s[a.materia]) : ""}
   </div>
   <article class="read">${a.html}</article>
   <div class="row" style="justify-content:space-between;margin-top:28px;max-width:72ch">
@@ -523,9 +538,12 @@ function vVideoaulas(){
   const d = DADOS.docs.materiais;
   return `
   <section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">Curadoria</span><h1>Videoaulas por tópico</h1>
-  <span class="muted">Cada botão abre a busca do tópico no YouTube. Prefira aulas de 2023 em diante e que terminem resolvendo questões.</span></div></section>
+  <span class="muted">Nos tópicos já liberados, os vídeos foram escolhidos pelo curso: comece pela aula principal e use o vídeo de questões depois de ler a aula. Os tópicos seguintes recebem a curadoria junto com as aulas de cada semana.</span></div></section>
   <div class="tw" style="margin-bottom:28px"><table><thead><tr><th>Sem</th>${Object.values(M).map(m => `<th>${esc(m.curto)}</th>`).join("")}</tr></thead><tbody>
-  ${S.map(s => `<tr><td class="num">${s.n}</td>${Object.keys(M).map(m => `<td><a href="${esc(s[m].video)}" target="_blank" rel="noopener">${esc(s[m].topico)}</a></td>`).join("")}</tr>`).join("")}
+  ${S.map(s => `<tr><td class="num">${s.n}</td>${Object.keys(M).map(m => { const t = s[m], vs = t.videos || [];
+    return `<td><b class="small">${esc(t.topico)}</b>${vs.length
+      ? `<ul class="vids compact">${vs.map(v => `<li><span class="tag${v.tipo === "Aula principal" ? "" : " soft"}">${esc(v.tipo)}</span> <a href="${esc(v.url)}" target="_blank" rel="noopener">${esc(v.titulo)}</a> <span class="muted">· ${esc(v.canal)}</span></li>`).join("")}</ul>`
+      : `<div class="small muted">Curadoria em breve · <a href="${esc(t.video)}" target="_blank" rel="noopener">buscar</a></div>`}</td>`; }).join("")}</tr>`).join("")}
   </tbody></table></div>
   <article class="read doc-wide">${d.html}</article>`;
 }

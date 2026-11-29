@@ -14,6 +14,7 @@ Saídas (geradas, não editar à mão):
 
 Uso: python3 curso/build.py   (requer: pip install markdown)
 """
+import datetime
 import json
 import re
 from pathlib import Path
@@ -29,6 +30,9 @@ TAREFAS_DIA = {
     "da": "Quarta + sábado",
     "rl": "Quinta + domingo",
 }
+
+
+VIDEO = "https://www.youtube.com/watch?v="
 
 
 def youtube(busca: str) -> str:
@@ -77,6 +81,10 @@ def gerar_md_fase1(fase1, aulas, simulados):
         "Cada semana tem 4 matérias. Para cada uma: **teoria** (aula do curso e/ou videoaula) e **questões**. "
         "Toda sexta-feira é dia de revisão e todo domingo, de bloco de questões ou simulado.",
         "",
+        "**Videoaulas:** em cada tópico já liberado, os vídeos foram escolhidos pelo curso. Assista primeiro à **aula principal**; "
+        "o vídeo de **questões** é para depois de ler a aula do curso. Os demais são opcionais (reforço, resumo, lei seca). "
+        f"Vídeos conferidos em {datetime.date.fromisoformat(fase1.get('videos_verificados_em', '2026-11-29')).strftime('%d/%m/%Y')}.",
+        "",
         "| Matéria | Dias | Horas/semana |",
         "|---|---|---|",
     ]
@@ -89,7 +97,12 @@ def gerar_md_fase1(fase1, aulas, simulados):
             t = s[mid]
             aula = aulas.get(t.get("aula") or "")
             aula_txt = f"[{aula['id'].upper()}]({aula['arquivo']})" if aula else "em breve"
-            linhas.append(f"| {m['curto']} | {t['topico']} | {aula_txt} | [buscar no YouTube]({youtube(t['busca'])}) |")
+            if t.get("videos"):
+                vids = "<br>".join(f"**{v['tipo']}:** [{v['titulo']}]({VIDEO + v['id']}) ({v['canal']})" for v in t["videos"])
+                vids += f"<br>[mais opções]({youtube(t['busca'])})"
+            else:
+                vids = f"curadoria em breve · [buscar no YouTube]({youtube(t['busca'])})"
+            linhas.append(f"| {m['curto']} | {t['topico']} | {aula_txt} | {vids} |")
         linhas.append("")
         linhas.append("- [ ] Revisão de sexta: resumos, caderno de erros e revisões de 7 e 30 dias")
         if s.get("simulado"):
@@ -151,6 +164,8 @@ def main():
     for s in fase1["semanas"]:
         for mid in fase1["materias"]:
             s[mid]["video"] = youtube(s[mid]["busca"])
+            for v in s[mid].get("videos", []):
+                v["url"] = VIDEO + v["id"]
 
     docs = {}
     for nome, chave in [("00-concursos-alvo.md", "concursos"), ("01-cronograma-geral.md", "metodo"), ("03-videoaulas-e-materiais.md", "materiais")]:
