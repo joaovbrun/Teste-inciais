@@ -1,0 +1,525 @@
+<title>Método Elite Concursos</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: cabeçalho de marca + abas fixas; conteúdo em coluna larga para painéis e coluna de leitura (~70ch) para aulas.
+   Ideia visual: caderno de concurseiro — tinta azul de caneta, marca-texto amarelo e folha de respostas (bolhas C/E). */
+:root{
+  --paper:#f3f5f9; --surface:#ffffff; --ink:#16203a; --muted:#566079; --line:#dbe0ea;
+  --accent:#2448c7; --accent-soft:#e6ebfb; --mark:#ffe58a; --mark-ink:#16203a;
+  --ok:#17804f; --ok-soft:#e2f4ea; --bad:#b83232; --bad-soft:#fbe7e7; --warn:#9a6500;
+  --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --r:10px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --paper:#0e1321; --surface:#161e33; --ink:#e6eaf4; --muted:#9aa3b9; --line:#29324a;
+  --accent:#8aa8ff; --accent-soft:#1f2a4a; --mark:#6b5410; --mark-ink:#fff6d6;
+  --ok:#52c993; --ok-soft:#123326; --bad:#ff8a8a; --bad-soft:#3a1a1e; --warn:#f0b54a; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#0e1321; --surface:#161e33; --ink:#e6eaf4; --muted:#9aa3b9; --line:#29324a;
+  --accent:#8aa8ff; --accent-soft:#1f2a4a; --mark:#6b5410; --mark-ink:#fff6d6;
+  --ok:#52c993; --ok-soft:#123326; --bad:#ff8a8a; --bad-soft:#3a1a1e; --warn:#f0b54a; color-scheme:dark}
+
+*{box-sizing:border-box}
+body{background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.55;margin:0}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--surface)}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;letter-spacing:-.01em}
+h2{font-size:1.35rem;font-weight:800}
+h3{font-size:1.05rem;font-weight:600}
+.eyebrow{font-size:.72rem;letter-spacing:.09em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+mark{background:var(--mark);color:var(--mark-ink);padding:0 .15em;border-radius:2px}
+
+/* cabeçalho e abas */
+.top{background:var(--surface);border-bottom:1px solid var(--line);position:sticky;top:env(safe-area-inset-top,0px);z-index:5}
+.top .wrap{display:flex;align-items:center;gap:12px;padding-block:10px;flex-wrap:wrap}
+.brand{font-family:var(--f-display);font-weight:800;font-size:1.1rem;display:flex;align-items:center;gap:8px;margin-right:auto}
+.brand .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);box-shadow:4px 0 0 var(--mark)}
+.chip{font-size:.75rem;padding:3px 9px;border-radius:999px;border:1px solid var(--line);color:var(--muted);white-space:nowrap}
+.chip.ok{color:var(--ok);border-color:currentColor}
+.tabs{overflow-x:auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tabs .wrap{display:flex;gap:2px;padding-block:0;flex-wrap:nowrap;align-items:stretch}
+.tabs a{padding:9px 12px;text-decoration:none;color:var(--muted);font-weight:500;border-bottom:2px solid transparent;white-space:nowrap;font-size:.92rem}
+.tabs a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--accent)}
+main{padding-block:24px 64px}
+
+/* blocos */
+.grid{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.g4{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:18px;min-width:0}
+.stack{display:flex;flex-direction:column;gap:12px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--muted)}
+.small{font-size:.85rem}
+.stat .v{font-family:var(--f-mono);font-size:1.6rem;font-weight:500;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:99px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.btn{font:inherit;font-weight:600;font-size:.9rem;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.btn:hover{border-color:var(--accent)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.btn.sm{padding:4px 10px;font-size:.8rem}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+.hero{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-end;margin-bottom:20px}
+.weeknav{display:flex;align-items:center;gap:8px}
+
+/* faixa das fases */
+.phases{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.phase{border-top:4px solid var(--line);padding-top:8px;min-width:0}
+.phase.on{border-top-color:var(--accent)}
+.phase b{display:block;font-size:.85rem}
+.phase span{font-size:.75rem;color:var(--muted)}
+@media (max-width:640px){.phases{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* tarefas */
+.tasks{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.task{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}
+.task:last-child{border-bottom:0}
+.task input{width:18px;height:18px;margin-top:2px;accent-color:var(--accent);flex:none}
+.task label{flex:1;min-width:0;cursor:pointer}
+.task.done label .t{text-decoration:line-through;color:var(--muted)}
+.task .links{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+.tag{font-size:.7rem;font-weight:600;letter-spacing:.05em;text-transform:uppercase;padding:2px 7px;border-radius:5px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+.tag.pt{background:color-mix(in srgb,#c2410c 16%,transparent);color:color-mix(in srgb,#c2410c 75%,var(--ink))}
+.tag.dc{background:color-mix(in srgb,#2448c7 16%,transparent);color:color-mix(in srgb,#2448c7 70%,var(--ink))}
+.tag.da{background:color-mix(in srgb,#0f766e 16%,transparent);color:color-mix(in srgb,#0f766e 75%,var(--ink))}
+.tag.rl{background:color-mix(in srgb,#7c3aed 16%,transparent);color:color-mix(in srgb,#7c3aed 70%,var(--ink))}
+details.week{background:var(--surface);border:1px solid var(--line);border-radius:var(--r)}
+details.week>summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+details.week>summary::-webkit-details-marker{display:none}
+details.week[open]>summary{border-bottom:1px solid var(--line)}
+details.week .body{padding:4px 18px 14px}
+.wk-n{font-family:var(--f-mono);font-weight:500;min-width:3.2em}
+.wk-cur{outline:2px solid var(--accent);outline-offset:-1px}
+
+/* leitura das aulas e documentos */
+.read{max-width:72ch}
+.read h2{margin:1.8em 0 .6em}
+.read h3{margin:1.4em 0 .5em}
+.read p,.read ul,.read ol{margin:.6em 0}
+.read blockquote{margin:1em 0;padding:10px 14px;border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 8px 8px 0}
+.read blockquote p{margin:.3em 0}
+.read hr{border:0;border-top:1px solid var(--line);margin:2em 0}
+.read code{font-family:var(--f-mono);font-size:.88em}
+.tw{overflow-x:auto;margin:1em 0;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.tw table{border-collapse:collapse;width:100%;font-size:.88rem}
+.tw th,.tw td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tw th{background:var(--accent-soft);font-weight:600}
+.tw tr:last-child td{border-bottom:0}
+li.todo{list-style:none;position:relative}
+li.todo::before{content:"";position:absolute;left:-1.4em;top:.35em;width:.9em;height:.9em;border:1.5px solid var(--muted);border-radius:3px}
+.doc-wide{max-width:none}
+.aula-head{display:flex;flex-direction:column;gap:10px;margin-bottom:8px}
+.revs{display:flex;gap:14px;flex-wrap:wrap}
+.revs label{display:flex;gap:6px;align-items:center;font-size:.88rem}
+
+/* simulado: folha de respostas */
+.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px 18px}
+.q .qh{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.q .qn{font-family:var(--f-mono);font-weight:500}
+.q .en{margin:0 0 12px}
+.texto-base{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--mark);border-radius:var(--r);padding:16px 18px}
+.ce{display:flex;gap:10px;flex-wrap:wrap}
+.bub{font:inherit;display:inline-flex;align-items:center;gap:8px;padding:6px 12px 6px 6px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.bub .o{width:26px;height:26px;border-radius:50%;border:2px solid var(--muted);display:grid;place-items:center;font-family:var(--f-mono);font-size:.8rem;font-weight:500}
+.bub[aria-pressed="true"]{border-color:var(--accent)}
+.bub[aria-pressed="true"] .o{background:var(--accent);border-color:var(--accent);color:var(--surface)}
+.alts{display:flex;flex-direction:column;gap:6px}
+.alts .bub{border-radius:10px;justify-content:flex-start;text-align:left;padding:6px 12px 6px 6px}
+.alts .bub span:last-child{flex:1;min-width:0}
+.simbar{position:sticky;bottom:0;background:var(--surface);border-top:1px solid var(--line);margin-top:20px;padding-block:10px calc(10px + env(safe-area-inset-bottom,0px))}
+.simbar .wrap{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.res-ok{border-left:4px solid var(--ok)}
+.res-bad{border-left:4px solid var(--bad)}
+.res-blank{border-left:4px solid var(--muted)}
+.verdict{font-size:.8rem;font-weight:600}
+.verdict.ok{color:var(--ok)} .verdict.bad{color:var(--bad)} .verdict.blank{color:var(--muted)}
+.coment{margin-top:10px;padding:10px 12px;border-radius:8px;background:var(--accent-soft);font-size:.9rem}
+.mbars{display:flex;flex-direction:column;gap:10px}
+.mbar{display:grid;grid-template-columns:9rem 1fr 3.5rem;gap:10px;align-items:center;font-size:.88rem}
+@media (max-width:480px){.mbar{grid-template-columns:6.5rem 1fr 3rem}}
+.hist td.num{white-space:nowrap}
+.empty{border:1px dashed var(--line);border-radius:var(--r);padding:16px;color:var(--muted)}
+.soon{opacity:.6}
+@media (prefers-reduced-motion:no-preference){.bar i{transition:width .4s ease}}
+</style>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand"><span class="dot" aria-hidden="true"></span>Método Elite</div>
+    <span class="chip" id="sync">Salvo neste navegador</span>
+  </div>
+  <nav class="tabs" aria-label="Seções">
+    <div class="wrap" id="tabs">
+      <a href="#inicio" data-v="inicio">Painel</a>
+      <a href="#cronograma" data-v="cronograma">Cronograma</a>
+      <a href="#teoria" data-v="teoria">Teoria</a>
+      <a href="#simulados" data-v="simulados">Simulados</a>
+      <a href="#videoaulas" data-v="videoaulas">Videoaulas</a>
+      <a href="#concursos" data-v="concursos">Concursos</a>
+      <a href="#metodo" data-v="metodo">Método e fases</a>
+    </div>
+  </nav>
+</header>
+<main class="wrap" id="app"></main>
+
+<script>
+const DADOS = /*__DADOS__*/null;
+const M = DADOS.materias, S = DADOS.semanas;
+const AULAS = Object.fromEntries(DADOS.aulas.map(a => [a.id, a]));
+const SIMS = Object.fromEntries(DADOS.simulados.map(s => [s.id, s]));
+const FASES = [
+  {n:"Fase 1", t:"Fundamentos", s:"Semanas 1–16"},
+  {n:"Fase 2", t:"Núcleo Controle & Fiscal", s:"Semanas 17–40"},
+  {n:"Fase 3", t:"Trilhas prioritárias", s:"Semanas 41–64"},
+  {n:"Fase 4", t:"Módulos de oportunidade", s:"Semana 65+"},
+  {n:"Pós-edital", t:"Plano do edital", s:"Quando sair edital"}
+];
+const ALVOS = ["Câmara dos Deputados / Senado","Receita Federal (AFRFB)","CGU (AFFC)","ICMS GO / DF","TCE-GO · TCM-GO · TCDF","TCU (AUFC)","Perito Criminal Federal","Banco Central","Auditor-Fiscal do Trabalho","BNDES (Engenharia)"];
+const KEY = "metodo-elite-v1";
+const $ = (s, el=document) => el.querySelector(s);
+const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+/* ---------- estado e persistência ---------- */
+function novoEstado(){ return {tarefas:{}, aulas:{}, semanaAtual:1, simulados:{}, atualizadoEm:""}; }
+function normal(e){ const b = novoEstado(); return Object.assign(b, e || {}, {
+  tarefas: Object.assign({}, e && e.tarefas), aulas: Object.assign({}, e && e.aulas), simulados: Object.assign({}, e && e.simulados)}); }
+let estado = novoEstado();
+try { const raw = localStorage.getItem(KEY); if (raw) estado = normal(JSON.parse(raw)); } catch(_) {}
+let docRef = null, gravando = false, pendente = false, timer = null;
+
+function salvar(){
+  estado.atualizadoEm = new Date().toISOString();
+  try { localStorage.setItem(KEY, JSON.stringify(estado)); } catch(_) {}
+  if (!docRef) return;
+  clearTimeout(timer);
+  timer = setTimeout(gravarRemoto, 700);
+}
+async function gravarRemoto(){
+  if (gravando){ pendente = true; return; }
+  gravando = true;
+  try { await docRef.set(JSON.parse(JSON.stringify(estado))); marcarSync(true); }
+  catch(e){ marcarSync(false, true); }
+  gravando = false;
+  if (pendente){ pendente = false; gravarRemoto(); }
+}
+function marcarSync(conta, erro){
+  const el = $("#sync");
+  el.textContent = erro ? "Falha ao salvar na conta (salvo neste navegador)" : conta ? "Progresso salvo na sua conta" : "Salvo neste navegador";
+  el.classList.toggle("ok", !!conta && !erro);
+}
+async function iniciarConta(){
+  const c = window.claude;
+  if (!c || !c.use) return;
+  try {
+    const [db, user] = await Promise.all([c.use("db"), c.use("user")]);
+    if (!db || !user) return;
+    const id = await user.id();
+    if (!id) return;
+    const ref = db.doc("data/users/" + id + "/progresso");
+    const snap = await ref.get();
+    docRef = ref;
+    if (snap.exists){
+      const remoto = normal(snap.data());
+      if ((remoto.atualizadoEm || "") >= (estado.atualizadoEm || "")){
+        estado = remoto;
+        try { localStorage.setItem(KEY, JSON.stringify(estado)); } catch(_) {}
+        render();
+      } else { gravarRemoto(); }
+    } else { await ref.set(JSON.parse(JSON.stringify(estado))); }
+    marcarSync(true);
+  } catch(e){ docRef = null; marcarSync(false); }
+}
+
+/* ---------- tarefas da semana ---------- */
+function tarefasDaSemana(s){
+  const lista = [];
+  for (const mid of Object.keys(M)){
+    const t = s[mid];
+    lista.push({id:`s${s.n}-${mid}-t`, mid, txt:`Teoria: ${t.topico}`, aula:t.aula && AULAS[t.aula] ? t.aula : null, video:t.video});
+    lista.push({id:`s${s.n}-${mid}-q`, mid, txt:`Questões de ${M[mid].curto} (15 a 25) + caderno de erros`});
+  }
+  lista.push({id:`s${s.n}-rev`, mid:null, txt:"Sexta: revisão da semana (resumos, caderno de erros, revisões de 7 e 30 dias)"});
+  const sim = s.simulado && SIMS[s.simulado];
+  lista.push({id:`s${s.n}-dom`, mid:null, sim: sim ? sim.id : null,
+    txt: s.simulado ? (sim ? `Domingo: ${sim.titulo}` : `Domingo: Simulado ${s.simulado.slice(-2)} (liberado em breve)`) : "Domingo: bloco de 30 questões misturando as 4 matérias"});
+  return lista;
+}
+const TODAS = S.flatMap(tarefasDaSemana);
+function pctFase(){ const f = TODAS.filter(t => estado.tarefas[t.id]).length; return {f, n:TODAS.length, p: Math.round(100*f/TODAS.length)}; }
+function feitasSemana(s){ const l = tarefasDaSemana(s); return {f: l.filter(t => estado.tarefas[t.id]).length, n: l.length}; }
+
+function htmlTarefa(t){
+  const done = !!estado.tarefas[t.id];
+  const tag = t.mid ? `<span class="tag ${t.mid}">${esc(M[t.mid].curto)}</span> ` : "";
+  const links = [];
+  if (t.aula) links.push(`<a class="btn sm" href="#aula-${t.aula}">Abrir aula ${esc(t.aula.toUpperCase())}</a>`);
+  if (t.video) links.push(`<a class="btn sm" href="${esc(t.video)}" target="_blank" rel="noopener">Videoaulas ↗</a>`);
+  if (t.sim) links.push(`<a class="btn sm" href="#fazer-${t.sim}">Fazer simulado</a>`);
+  return `<li class="task${done ? " done" : ""}"><input type="checkbox" id="tk-${t.id}" data-task="${t.id}"${done ? " checked" : ""}>
+    <label for="tk-${t.id}">${tag}<span class="t">${esc(t.txt)}</span>${links.length ? `<div class="links">${links.join("")}</div>` : ""}</label></li>`;
+}
+document.addEventListener("change", ev => {
+  const el = ev.target;
+  if (el.dataset.task){ if (el.checked) estado.tarefas[el.dataset.task] = 1; else delete estado.tarefas[el.dataset.task]; salvar(); render(); }
+  if (el.dataset.aula){
+    const a = estado.aulas[el.dataset.aula] = Object.assign({}, estado.aulas[el.dataset.aula]);
+    a[el.dataset.k] = el.checked ? 1 : 0;
+    if (el.dataset.k === "estudada"){ const s = S.find(x => Object.keys(M).some(m => x[m].aula === el.dataset.aula));
+      if (s){ const tid = `s${s.n}-${AULAS[el.dataset.aula].materia}-t`; if (el.checked) estado.tarefas[tid] = 1; else delete estado.tarefas[tid]; } }
+    salvar(); render();
+  }
+});
+
+/* ---------- views ---------- */
+function vInicio(){
+  const s = S[estado.semanaAtual - 1], fs = feitasSemana(s), pf = pctFase();
+  const estudadas = DADOS.aulas.filter(a => estado.aulas[a.id] && estado.aulas[a.id].estudada).length;
+  const tent = Object.values(estado.simulados).flat();
+  const media = tent.length ? Math.round(tent.reduce((x, r) => x + r.pct, 0) / tent.length) : null;
+  return `
+  <section class="hero">
+    <div class="stack" style="gap:6px">
+      <span class="eyebrow">Fase 1 · Fundamentos</span>
+      <h1>Semana <span class="num">${s.n}</span> de 16</h1>
+      <span class="muted">Cerca de 14h nesta semana: 1h30 por dia útil e 3h30 no sábado e no domingo.</span>
+    </div>
+    <div class="weeknav">
+      <button class="btn" data-sem="-1" ${s.n === 1 ? "disabled" : ""} aria-label="Semana anterior">‹</button>
+      <span class="small muted">Semana atual</span>
+      <button class="btn" data-sem="1" ${s.n === 16 ? "disabled" : ""} aria-label="Próxima semana">›</button>
+    </div>
+  </section>
+  <div class="grid g4" style="margin-bottom:16px">
+    <div class="panel stat"><div class="eyebrow">Esta semana</div><div class="v">${fs.f}/${fs.n}</div><div class="bar"><i style="width:${100*fs.f/fs.n}%"></i></div></div>
+    <div class="panel stat"><div class="eyebrow">Fase 1</div><div class="v">${pf.p}%</div><div class="bar"><i style="width:${pf.p}%"></i></div></div>
+    <div class="panel stat"><div class="eyebrow">Aulas estudadas</div><div class="v">${estudadas}/${DADOS.aulas.length}</div><div class="small muted">liberadas até agora</div></div>
+    <div class="panel stat"><div class="eyebrow">Média nos simulados</div><div class="v">${media === null ? "—" : media + "%"}</div><div class="small muted">${tent.length} tentativa(s) · meta 60%</div></div>
+  </div>
+  <div class="grid g2">
+    <section class="panel stack">
+      <div class="row" style="justify-content:space-between"><h2>Tarefas da semana ${s.n}</h2><a href="#cronograma" class="small">Ver as 16 semanas</a></div>
+      <ul class="tasks">${tarefasDaSemana(s).map(htmlTarefa).join("")}</ul>
+    </section>
+    <div class="stack">
+      <section class="panel stack">
+        <h2>Roteiro do curso</h2>
+        <div class="phases">${FASES.map((f, i) => `<div class="phase${i === 0 ? " on" : ""}"><b>${f.n}</b><span>${f.t}</span><br><span>${f.s}</span></div>`).join("")}</div>
+        <a href="#metodo" class="small">Ver o detalhe de cada fase</a>
+      </section>
+      <section class="panel stack">
+        <h2>Seus alvos, em ordem</h2>
+        <ol class="small" style="margin:0;padding-left:1.3em">${ALVOS.map(a => `<li>${esc(a)}</li>`).join("")}</ol>
+        <a href="#concursos" class="small">Matérias de cada concurso</a>
+      </section>
+      <section class="panel stack">
+        <h2>Regra da semana</h2>
+        <p style="margin:0">Dia corrido? Faça só os 40 minutos de questões daquele dia. <mark>Questão feita vale mais que teoria pulada.</mark></p>
+      </section>
+    </div>
+  </div>`;
+}
+
+function vCronograma(){
+  return `
+  <section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">Fase 1 · 16 semanas</span><h1>Cronograma semana a semana</h1>
+  <span class="muted">Marque cada tarefa ao concluir. A semana atual fica destacada e é a que aparece no painel.</span></div></section>
+  <div class="phases" style="margin-bottom:20px">${FASES.map((f, i) => `<div class="phase${i === 0 ? " on" : ""}"><b>${f.n}</b><span>${f.t}</span><br><span>${f.s}</span></div>`).join("")}</div>
+  <div class="stack">${S.map(s => { const fs = feitasSemana(s), cur = s.n === estado.semanaAtual;
+    return `<details class="week${cur ? " wk-cur" : ""}"${cur ? " open" : ""}>
+      <summary><span class="wk-n">Sem ${String(s.n).padStart(2, "0")}</span>
+        <span style="flex:1;min-width:0">${Object.keys(M).map(m => esc(s[m].topico.split(":")[0])).join(" · ")}</span>
+        ${s.simulado ? `<span class="tag">Simulado</span>` : ""}
+        <span class="num small muted">${fs.f}/${fs.n}</span></summary>
+      <div class="body"><ul class="tasks">${tarefasDaSemana(s).map(htmlTarefa).join("")}</ul>
+      ${cur ? "" : `<button class="btn sm" data-setsem="${s.n}">Definir como semana atual</button>`}</div></details>`; }).join("")}</div>`;
+}
+
+function vTeoria(){
+  return `
+  <section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">Teoria</span><h1>Aulas do curso</h1>
+  <span class="muted">As aulas são liberadas por semana. As que ainda não foram liberadas aparecem com o tópico e o link para as videoaulas.</span></div></section>
+  <div class="grid g2">${Object.entries(M).map(([mid, m]) => `
+    <section class="panel stack"><div class="row"><span class="tag ${mid}">${esc(m.curto)}</span><h2>${esc(m.nome)}</h2></div>
+    <ul class="tasks">${S.map(s => { const t = s[mid], a = t.aula && AULAS[t.aula], st = a && estado.aulas[a.id];
+      return `<li class="task${a ? "" : " soon"}"><span class="num small muted" style="min-width:3.2em">Sem ${s.n}</span>
+        <div style="flex:1;min-width:0">${a ? `<a href="#aula-${a.id}">${esc(t.topico)}</a>` : esc(t.topico)}
+        <div class="small muted">${a ? (st && st.estudada ? "✓ Estudada" : "Disponível") + ` · ${a.id.toUpperCase()}` : "Em breve"} · <a href="${esc(t.video)}" target="_blank" rel="noopener">videoaulas ↗</a></div></div></li>`; }).join("")}</ul></section>`).join("")}</div>`;
+}
+
+function vAula(id){
+  const a = AULAS[id]; if (!a) return vTeoria();
+  const s = S.find(x => x[a.materia].aula === id), st = estado.aulas[id] || {};
+  const ids = DADOS.aulas.map(x => x.id), i = ids.indexOf(id);
+  const ck = (k, rot) => `<label><input type="checkbox" id="au-${id}-${k}" data-aula="${id}" data-k="${k}"${st[k] ? " checked" : ""}> ${rot}</label>`;
+  return `
+  <div class="aula-head">
+    <a href="#teoria" class="small">‹ Todas as aulas</a>
+    <div class="row"><span class="tag ${a.materia}">${esc(M[a.materia].curto)}</span><span class="small muted">Semana ${s ? s.n : "—"} · ${a.id.toUpperCase()}</span></div>
+    <h1>${esc(a.titulo)}</h1>
+    <div class="panel stack" style="padding:12px 16px">
+      <div class="revs">${ck("estudada", "<b>Estudada</b>")}${ck("r24", "Revisão 24h")}${ck("r7", "Revisão 7 dias")}${ck("r30", "Revisão 30 dias")}</div>
+      ${s ? `<div><a class="btn sm" href="${esc(s[a.materia].video)}" target="_blank" rel="noopener">Videoaulas deste tópico ↗</a></div>` : ""}
+    </div>
+  </div>
+  <article class="read">${a.html}</article>
+  <div class="row" style="justify-content:space-between;margin-top:28px;max-width:72ch">
+    ${i > 0 ? `<a class="btn" href="#aula-${ids[i-1]}">‹ ${esc(ids[i-1].toUpperCase())}</a>` : "<span></span>"}
+    ${i < ids.length - 1 ? `<a class="btn" href="#aula-${ids[i+1]}">${esc(ids[i+1].toUpperCase())} ›</a>` : ""}
+  </div>`;
+}
+
+function vSimulados(){
+  const previstos = S.filter(s => s.simulado);
+  return `
+  <section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">Simulados</span><h1>Treine no formato da prova</h1>
+  <span class="muted">Itens Certo/Errado seguem a regra Cebraspe: cada erro anula um acerto. Itens de múltipla escolha seguem FGV e FCC.</span></div></section>
+  <div class="stack">${previstos.map(s => { const sim = SIMS[s.simulado], h = estado.simulados[s.simulado] || [];
+    if (!sim) return `<div class="panel soon row" style="justify-content:space-between"><div><h3>Simulado ${s.simulado.slice(-2)}</h3><span class="small muted">Fim da semana ${s.n} · liberado em breve</span></div></div>`;
+    const ult = h[h.length - 1];
+    return `<div class="panel stack"><div class="row" style="justify-content:space-between">
+      <div><h3>${esc(sim.titulo)}</h3><span class="small muted">${sim.questoes.length} questões · ${sim.tempo_min} min sugeridos · fim da semana ${s.n}</span></div>
+      <div class="row">${ult ? `<a class="btn" href="#resultado-${sim.id}">Último resultado: ${ult.pct}%</a>` : ""}<a class="btn primary" href="#fazer-${sim.id}">${h.length ? "Refazer" : "Começar"}</a></div></div>
+      <p class="small" style="margin:0">${esc(sim.descricao)}</p>
+      ${h.length ? `<div class="tw hist"><table><thead><tr><th>Data</th><th>Acertos</th><th>% geral</th><th>Nota líquida C/E</th><th>Tempo</th></tr></thead><tbody>${h.slice().reverse().map(r => `<tr><td class="num">${new Date(r.em).toLocaleDateString("pt-BR")}</td><td class="num">${r.acertos}/${r.total}</td><td class="num">${r.pct}%</td><td class="num">${r.liquida} de ${r.totalCE}</td><td class="num">${r.min} min</td></tr>`).join("")}</tbody></table></div>` : ""}
+    </div>`; }).join("")}</div>`;
+}
+
+/* ---------- simulado em andamento ---------- */
+let prova = null, relogio = null;
+function iniciarProva(id){
+  if (prova && prova.id === id) return;
+  let resp = {};
+  try { resp = JSON.parse(sessionStorage.getItem("prova-" + id) || "{}"); } catch(_) {}
+  prova = {id, resp, ini: Date.now()};
+}
+function vFazer(id){
+  const sim = SIMS[id]; if (!sim) return vSimulados();
+  iniciarProva(id);
+  const resp = prova.resp; let txtAtual = null;
+  const qs = sim.questoes.map((q, i) => {
+    let base = "";
+    if (q.texto && q.texto !== txtAtual){ txtAtual = q.texto; const t = sim.textos[q.texto];
+      base = `<div class="texto-base"><div class="eyebrow">${esc(t.titulo)}</div><p style="margin:.5em 0 0">${esc(t.corpo)}</p></div>`; }
+    const r = resp[q.id];
+    const corpo = q.tipo === "ce"
+      ? `<div class="ce">${[["C","Certo"],["E","Errado"]].map(([v, rot]) => `<button class="bub" data-q="${q.id}" data-v="${v}" aria-pressed="${r === v}"><span class="o">${v}</span><span>${rot}</span></button>`).join("")}</div>`
+      : `<div class="alts">${q.alternativas.map((alt, k) => { const v = "ABCDE"[k]; return `<button class="bub" data-q="${q.id}" data-v="${v}" aria-pressed="${r === v}"><span class="o">${v}</span><span>${esc(alt)}</span></button>`; }).join("")}</div>`;
+    return `${base}<div class="q"><div class="qh"><span class="qn">${String(i+1).padStart(2, "0")}</span><span class="tag ${q.materia}">${esc(M[q.materia].curto)}</span><span class="small muted">${q.tipo === "ce" ? "Certo ou Errado" : "Múltipla escolha"}</span></div>
+      <p class="en">${esc(q.enunciado)}</p>${corpo}</div>`;
+  }).join("");
+  const n = Object.keys(resp).length;
+  return `
+  <div class="aula-head"><a href="#simulados" class="small">‹ Simulados</a><h1>${esc(sim.titulo)}</h1>
+  <span class="muted">Clique de novo numa resposta marcada para deixar a questão em branco. Em branco não pontua nem desconta.</span></div>
+  <div class="stack">${qs}</div>
+  <div class="simbar"><div class="wrap"><span class="num" id="cron">00:00</span><span class="small muted">de ${sim.tempo_min} min sugeridos</span>
+    <span class="small" id="resp-n" style="margin-left:auto"><span class="num">${n}</span>/${sim.questoes.length} respondidas</span>
+    <button class="btn primary" data-fim="${id}">Corrigir simulado</button></div></div>`;
+}
+document.addEventListener("click", ev => {
+  const b = ev.target.closest("button"); if (!b) return;
+  if (b.dataset.q && prova){
+    const atual = prova.resp[b.dataset.q];
+    if (atual === b.dataset.v) delete prova.resp[b.dataset.q]; else prova.resp[b.dataset.q] = b.dataset.v;
+    try { sessionStorage.setItem("prova-" + prova.id, JSON.stringify(prova.resp)); } catch(_) {}
+    b.parentElement.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", String(prova.resp[b.dataset.q] === x.dataset.v)));
+    const rn = $("#resp-n .num"); if (rn) rn.textContent = Object.keys(prova.resp).length;
+  }
+  if (b.dataset.fim) corrigir(b.dataset.fim);
+  if (b.dataset.sem){ estado.semanaAtual = Math.min(16, Math.max(1, estado.semanaAtual + Number(b.dataset.sem))); salvar(); render(); }
+  if (b.dataset.setsem){ estado.semanaAtual = Number(b.dataset.setsem); salvar(); render(); }
+});
+function corrigir(id){
+  const sim = SIMS[id], resp = prova ? prova.resp : {};
+  let ac = 0, er = 0, ceA = 0, ceE = 0, totalCE = 0; const porM = {};
+  for (const q of sim.questoes){
+    const r = resp[q.id], pm = porM[q.materia] = porM[q.materia] || {a:0, n:0};
+    pm.n++; if (q.tipo === "ce") totalCE++;
+    if (!r) continue;
+    if (r === q.gabarito){ ac++; pm.a++; if (q.tipo === "ce") ceA++; } else { er++; if (q.tipo === "ce") ceE++; }
+  }
+  const total = sim.questoes.length;
+  const reg = {em: new Date().toISOString(), acertos: ac, erros: er, brancos: total - ac - er, total, pct: Math.round(100*ac/total),
+    liquida: ceA - ceE, totalCE, min: Math.max(1, Math.round((Date.now() - (prova ? prova.ini : Date.now()))/60000)), porMateria: porM, respostas: Object.assign({}, resp)};
+  (estado.simulados[id] = (estado.simulados[id] || []).slice()).push(reg);
+  const s = S.find(x => x.simulado === id); if (s) estado.tarefas[`s${s.n}-dom`] = 1;
+  salvar();
+  try { sessionStorage.removeItem("prova-" + id); } catch(_) {}
+  prova = null;
+  location.hash = "resultado-" + id;
+}
+function vResultado(id){
+  const sim = SIMS[id], h = estado.simulados[id] || [], r = h[h.length - 1];
+  if (!sim || !r) return vSimulados();
+  const meta = r.pct >= 60 ? `<span class="verdict ok">Meta da Fase 1 atingida (60%)</span>` : `<span class="verdict bad">Abaixo da meta de 60%: revise as aulas das matérias com menor acerto</span>`;
+  const itens = sim.questoes.map((q, i) => {
+    const u = r.respostas[q.id], st = !u ? "blank" : u === q.gabarito ? "ok" : "bad";
+    const rot = v => q.tipo === "ce" ? ({C:"Certo", E:"Errado"}[v]) : v;
+    return `<div class="q res-${st}"><div class="qh"><span class="qn">${String(i+1).padStart(2, "0")}</span><span class="tag ${q.materia}">${esc(M[q.materia].curto)}</span>
+      <span class="verdict ${st}">${st === "ok" ? "Acertou" : st === "bad" ? "Errou" : "Em branco"}</span></div>
+      <p class="en">${esc(q.enunciado)}</p>
+      ${q.tipo === "me" ? `<ol type="A" class="small" style="margin:0 0 8px">${q.alternativas.map(a => `<li>${esc(a)}</li>`).join("")}</ol>` : ""}
+      <div class="small">Sua resposta: <b>${u ? esc(rot(u)) : "—"}</b> · Gabarito: <b>${esc(rot(q.gabarito))}</b></div>
+      <div class="coment">${esc(q.comentario)}</div></div>`; }).join("");
+  return `
+  <div class="aula-head"><a href="#simulados" class="small">‹ Simulados</a><span class="eyebrow">Resultado</span><h1>${esc(sim.titulo)}</h1>${meta}</div>
+  <div class="grid g4" style="margin:12px 0 16px">
+    <div class="panel stat"><div class="eyebrow">Acertos</div><div class="v">${r.acertos}/${r.total}</div><div class="small muted">${r.pct}% · ${r.brancos} em branco</div></div>
+    <div class="panel stat"><div class="eyebrow">Nota líquida C/E</div><div class="v">${r.liquida}</div><div class="small muted">de ${r.totalCE} itens (acertos − erros)</div></div>
+    <div class="panel stat"><div class="eyebrow">Erros</div><div class="v">${r.erros}</div><div class="small muted">anote no caderno de erros</div></div>
+    <div class="panel stat"><div class="eyebrow">Tempo</div><div class="v">${r.min} min</div><div class="small muted">sugerido: ${sim.tempo_min} min</div></div>
+  </div>
+  <section class="panel stack" style="margin-bottom:16px"><h2>Desempenho por matéria</h2><div class="mbars">
+    ${Object.entries(r.porMateria).map(([m, v]) => { const p = Math.round(100*v.a/v.n); return `<div class="mbar"><span>${esc(M[m].curto)}</span><div class="bar"><i style="width:${p}%;background:${p >= 60 ? "var(--ok)" : "var(--bad)"}"></i></div><span class="num">${v.a}/${v.n}</span></div>`; }).join("")}
+  </div></section>
+  <div class="row" style="margin-bottom:16px"><a class="btn primary" href="#fazer-${id}">Refazer</a><a class="btn" href="#simulados">Histórico</a></div>
+  <h2 style="margin-bottom:12px">Gabarito comentado</h2><div class="stack">${itens}</div>`;
+}
+
+function vVideoaulas(){
+  const d = DADOS.docs.materiais;
+  return `
+  <section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">Curadoria</span><h1>Videoaulas por tópico</h1>
+  <span class="muted">Cada botão abre a busca do tópico no YouTube. Prefira aulas de 2023 em diante e que terminem resolvendo questões.</span></div></section>
+  <div class="tw" style="margin-bottom:28px"><table><thead><tr><th>Sem</th>${Object.values(M).map(m => `<th>${esc(m.curto)}</th>`).join("")}</tr></thead><tbody>
+  ${S.map(s => `<tr><td class="num">${s.n}</td>${Object.keys(M).map(m => `<td><a href="${esc(s[m].video)}" target="_blank" rel="noopener">${esc(s[m].topico)}</a></td>`).join("")}</tr>`).join("")}
+  </tbody></table></div>
+  <article class="read doc-wide">${d.html}</article>`;
+}
+function vDoc(chave, eyebrow){
+  const d = DADOS.docs[chave];
+  return `<section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">${eyebrow}</span><h1>${esc(d.titulo)}</h1></div></section><article class="read doc-wide">${d.html}</article>`;
+}
+
+/* ---------- roteamento ---------- */
+function rota(){
+  const h = (location.hash || "#inicio").slice(1);
+  if (h.startsWith("aula-")) return {tab:"teoria", html:() => vAula(h.slice(5))};
+  if (h.startsWith("fazer-")) return {tab:"simulados", html:() => vFazer(h.slice(6)), prova:true};
+  if (h.startsWith("resultado-")) return {tab:"simulados", html:() => vResultado(h.slice(10))};
+  const mapa = {inicio:vInicio, cronograma:vCronograma, teoria:vTeoria, simulados:vSimulados, videoaulas:vVideoaulas,
+    concursos:() => vDoc("concursos", "Seus alvos"), metodo:() => vDoc("metodo", "Método e fases")};
+  return {tab: mapa[h] ? h : "inicio", html: mapa[h] || vInicio};
+}
+function render(){
+  const r = rota();
+  $("#app").innerHTML = r.html();
+  document.querySelectorAll("#tabs a").forEach(a => { if (a.dataset.v === r.tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+  clearInterval(relogio);
+  if (r.prova && prova){ const tick = () => { const el = $("#cron"); if (!el) return; const s = Math.floor((Date.now() - prova.ini)/1000);
+    el.textContent = String(Math.floor(s/60)).padStart(2, "0") + ":" + String(s%60).padStart(2, "0"); }; tick(); relogio = setInterval(tick, 1000); }
+}
+window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
+render();
+(function esperarClaude(t){ if (window.claude && window.claude.use) iniciarConta(); else if (t < 30) setTimeout(() => esperarClaude(t + 1), 100); })(0);
+</script>

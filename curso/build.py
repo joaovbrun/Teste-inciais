@@ -1,0 +1,175 @@
+#!/usr/bin/env python3
+"""Gera os documentos derivados e a plataforma interativa do curso.
+
+Fontes (editáveis à mão):
+  curso/dados/fase1.json        cronograma semana a semana da Fase 1
+  curso/teoria/*.md             aulas teóricas
+  curso/simulados/*.json        simulados (questões, gabarito e comentários)
+  curso/0*.md                   documentos gerais
+
+Saídas (geradas, não editar à mão):
+  curso/02-fase1-semana-a-semana.md
+  curso/simulados/<id>.md
+  curso/plataforma/index.html
+
+Uso: python3 curso/build.py   (requer: pip install markdown)
+"""
+import json
+import re
+from pathlib import Path
+from urllib.parse import quote_plus
+
+import markdown
+
+RAIZ = Path(__file__).resolve().parent
+LETRAS = "ABCDE"
+TAREFAS_DIA = {
+    "pt": "Segunda + sábado",
+    "dc": "Terça + sábado",
+    "da": "Quarta + sábado",
+    "rl": "Quinta + domingo",
+}
+
+
+def youtube(busca: str) -> str:
+    return "https://www.youtube.com/results?search_query=" + quote_plus(busca)
+
+
+def md_para_html(texto: str) -> str:
+    html = markdown.markdown(texto, extensions=["tables", "sane_lists"])
+    html = html.replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>")
+    html = re.sub(r"<li>\[ \]\s*", '<li class="todo">', html)
+    html = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', html)
+    return html
+
+
+def titulo_md(texto: str) -> str:
+    m = re.search(r"^#\s+(.+)$", texto, re.M)
+    return m.group(1).strip() if m else ""
+
+
+def sem_titulo(texto: str) -> str:
+    return re.sub(r"^#\s+.+\n", "", texto, count=1)
+
+
+def carregar_aulas():
+    aulas = {}
+    for arq in sorted((RAIZ / "teoria").glob("*.md")):
+        texto = arq.read_text(encoding="utf-8")
+        aula_id = "-".join(arq.stem.split("-")[:2])
+        titulo = titulo_md(texto)
+        aulas[aula_id] = {
+            "id": aula_id,
+            "materia": aula_id.split("-")[0],
+            "titulo": titulo.split("·", 1)[-1].strip(),
+            "arquivo": f"teoria/{arq.name}",
+            "html": md_para_html(sem_titulo(texto)),
+        }
+    return aulas
+
+
+def gerar_md_fase1(fase1, aulas, simulados):
+    linhas = [
+        "# Fase 1 · Fundamentos: semana a semana",
+        "",
+        "> Arquivo gerado por `build.py` a partir de `dados/fase1.json`. Edite o JSON, não este arquivo.",
+        "",
+        "Cada semana tem 4 matérias. Para cada uma: **teoria** (aula do curso e/ou videoaula) e **questões**. "
+        "Toda sexta-feira é dia de revisão e todo domingo, de bloco de questões ou simulado.",
+        "",
+        "| Matéria | Dias | Horas/semana |",
+        "|---|---|---|",
+    ]
+    for mid, m in fase1["materias"].items():
+        linhas.append(f"| {m['nome']} | {TAREFAS_DIA[mid]} | {str(m['horas']).replace('.', ',')}h |")
+    linhas.append("")
+    for s in fase1["semanas"]:
+        linhas += [f"## Semana {s['n']}", "", "| Matéria | Tópico | Aula do curso | Videoaulas |", "|---|---|---|---|"]
+        for mid, m in fase1["materias"].items():
+            t = s[mid]
+            aula = aulas.get(t.get("aula") or "")
+            aula_txt = f"[{aula['id'].upper()}]({aula['arquivo']})" if aula else "em breve"
+            linhas.append(f"| {m['curto']} | {t['topico']} | {aula_txt} | [buscar no YouTube]({youtube(t['busca'])}) |")
+        linhas.append("")
+        linhas.append("- [ ] Revisão de sexta: resumos, caderno de erros e revisões de 7 e 30 dias")
+        if s.get("simulado"):
+            sim = simulados.get(s["simulado"])
+            alvo = f"[{sim['titulo']}](simulados/{sim['id']}.md)" if sim else f"Simulado {s['simulado'][-2:]} (em breve)"
+            linhas.append(f"- [ ] Domingo: **{alvo}** + correção no caderno de erros")
+        else:
+            linhas.append("- [ ] Domingo: bloco de 30 questões misturando as 4 matérias + correção")
+        linhas.append("")
+    (RAIZ / "02-fase1-semana-a-semana.md").write_text("\n".join(linhas), encoding="utf-8")
+
+
+def gerar_md_simulado(sim):
+    nomes = {"pt": "Língua Portuguesa", "dc": "Direito Constitucional", "da": "Direito Administrativo", "rl": "Raciocínio Lógico"}
+    linhas = [
+        f"# {sim['titulo']}",
+        "",
+        "> Arquivo gerado por `build.py`. Na plataforma interativa, este simulado tem correção automática e histórico de notas.",
+        "",
+        sim["descricao"],
+        "",
+        f"**Tempo sugerido:** {sim['tempo_min']} minutos. Nos itens Certo/Errado, cada erro anula um acerto (padrão Cebraspe).",
+        "",
+    ]
+    for tid, t in sim.get("textos", {}).items():
+        linhas += [f"### {t['titulo']}", "", "> " + t["corpo"], ""]
+    atual = None
+    for i, q in enumerate(sim["questoes"], 1):
+        if q["materia"] != atual:
+            atual = q["materia"]
+            linhas += [f"## {nomes[atual]}", ""]
+        ref = f" *(com base no {sim['textos'][q['texto']]['titulo']})*" if q.get("texto") else ""
+        if q["tipo"] == "ce":
+            linhas.append(f"**{i}.**{ref} {q['enunciado']} — ( ) Certo ( ) Errado")
+        else:
+            linhas.append(f"**{i}.**{ref} {q['enunciado']}")
+            linhas.append("")
+            for L, alt in zip(LETRAS, q["alternativas"]):
+                linhas.append(f"- ({L}) {alt}")
+        linhas.append("")
+    linhas += ["---", "", "## Gabarito comentado", ""]
+    for i, q in enumerate(sim["questoes"], 1):
+        g = {"C": "CERTO", "E": "ERRADO"}.get(q["gabarito"], q["gabarito"])
+        linhas.append(f"**{i}. {g}.** {q['comentario']}")
+        linhas.append("")
+    (RAIZ / "simulados" / f"{sim['id']}.md").write_text("\n".join(linhas), encoding="utf-8")
+
+
+def main():
+    fase1 = json.loads((RAIZ / "dados" / "fase1.json").read_text(encoding="utf-8"))
+    aulas = carregar_aulas()
+    simulados = {}
+    for arq in sorted((RAIZ / "simulados").glob("*.json")):
+        sim = json.loads(arq.read_text(encoding="utf-8"))
+        simulados[sim["id"]] = sim
+        gerar_md_simulado(sim)
+    gerar_md_fase1(fase1, aulas, simulados)
+
+    for s in fase1["semanas"]:
+        for mid in fase1["materias"]:
+            s[mid]["video"] = youtube(s[mid]["busca"])
+
+    docs = {}
+    for nome, chave in [("00-concursos-alvo.md", "concursos"), ("01-cronograma-geral.md", "metodo"), ("03-videoaulas-e-materiais.md", "materiais")]:
+        texto = (RAIZ / nome).read_text(encoding="utf-8")
+        docs[chave] = {"titulo": titulo_md(texto), "html": md_para_html(sem_titulo(texto))}
+
+    dados = {
+        "materias": fase1["materias"],
+        "semanas": fase1["semanas"],
+        "aulas": list(aulas.values()),
+        "simulados": list(simulados.values()),
+        "docs": docs,
+    }
+    blob = json.dumps(dados, ensure_ascii=False).replace("<", "\\u003c")
+    modelo = (RAIZ / "plataforma" / "modelo.html").read_text(encoding="utf-8")
+    saida = modelo.replace("/*__DADOS__*/null", blob)
+    (RAIZ / "plataforma" / "index.html").write_text(saida, encoding="utf-8")
+    print(f"ok: {len(aulas)} aulas, {len(simulados)} simulado(s), {len(fase1['semanas'])} semanas -> plataforma/index.html")
+
+
+if __name__ == "__main__":
+    main()
