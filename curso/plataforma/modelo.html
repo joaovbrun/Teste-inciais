@@ -150,6 +150,22 @@ li.todo::before{content:"";position:absolute;left:-1.4em;top:.35em;width:.9em;he
 .hist td.num{white-space:nowrap}
 .empty{border:1px dashed var(--line);border-radius:var(--r);padding:16px;color:var(--muted)}
 .soon{opacity:.6}
+/* radar de editais */
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:.75rem;font-weight:600;padding:3px 10px;border-radius:999px;white-space:nowrap;border:1px solid currentColor}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.st-aberto{color:var(--ok);background:var(--ok-soft)}
+.st-edital{color:var(--accent);background:var(--accent-soft)}
+.st-previsto{color:var(--warn);background:color-mix(in srgb,var(--warn) 12%,transparent)}
+.st-realizado,.st-sem{color:var(--muted);background:transparent}
+.radar-card{display:flex;flex-direction:column;gap:10px}
+.radar-card .top-line{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.radar-card .ord{font-family:var(--f-mono);color:var(--muted);font-size:.8rem}
+.novo{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;background:var(--mark);color:var(--mark-ink);padding:2px 7px;border-radius:5px}
+.kv{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.85rem}
+.kv b{font-weight:600}
+.next{font-size:.9rem;padding:10px 12px;border-radius:8px;background:var(--paper);border:1px solid var(--line)}
+.fontes{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem}
+.hist-list{margin:0;padding-left:1.1em;font-size:.82rem;color:var(--muted)}
 @media (prefers-reduced-motion:no-preference){.bar i{transition:width .4s ease}}
 </style>
 
@@ -161,6 +177,7 @@ li.todo::before{content:"";position:absolute;left:-1.4em;top:.35em;width:.9em;he
   <nav class="tabs" aria-label="Seções">
     <div class="wrap" id="tabs">
       <a href="#inicio" data-v="inicio">Painel</a>
+      <a href="#radar" data-v="radar">Radar de editais</a>
       <a href="#cronograma" data-v="cronograma">Cronograma</a>
       <a href="#teoria" data-v="teoria">Teoria</a>
       <a href="#simulados" data-v="simulados">Simulados</a>
@@ -217,11 +234,26 @@ function marcarSync(conta, erro){
   el.textContent = erro ? "Falha ao salvar na conta (salvo neste navegador)" : conta ? "Progresso salvo na sua conta" : "Salvo neste navegador";
   el.classList.toggle("ok", !!conta && !erro);
 }
+/* ---------- radar de editais (lido do banco do artifact, escrito pela tarefa agendada) ---------- */
+const radar = {itens: [], meta: null, estado: "carregando"};
+function ouvirRadar(db){
+  const limite = setTimeout(() => { if (radar.estado === "carregando"){ radar.estado = "lento"; if (rota().tab === "radar" || rota().tab === "inicio") render(); } }, 10000);
+  try {
+    db.collection("radar").onSnapshot(snap => {
+      clearTimeout(limite);
+      radar.itens = snap.docs.map(d => Object.assign({id: d.id}, d.data()));
+      radar.estado = "ok";
+      const t = rota().tab; if ((t === "radar" || t === "inicio") && !prova) render();
+    }, () => { clearTimeout(limite); radar.estado = "erro"; });
+    db.doc("radar_info/execucao").onSnapshot(s => { radar.meta = s.exists ? s.data() : null; if (rota().tab === "radar") render(); }, () => {});
+  } catch(_) { radar.estado = "erro"; }
+}
 async function iniciarConta(){
   const c = window.claude;
-  if (!c || !c.use) return;
+  if (!c || !c.use) { radar.estado = "indisponivel"; render(); return; }
   try {
     const [db, user] = await Promise.all([c.use("db"), c.use("user")]);
+    if (db) ouvirRadar(db); else { radar.estado = "indisponivel"; render(); }
     if (!db || !user) return;
     const id = await user.id();
     if (!id) return;
@@ -311,6 +343,7 @@ function vInicio(){
       <ul class="tasks">${tarefasDaSemana(s).map(htmlTarefa).join("")}</ul>
     </section>
     <div class="stack">
+      ${painelRadar()}
       <section class="panel stack">
         <h2>Roteiro do curso</h2>
         <div class="phases">${FASES.map((f, i) => `<div class="phase${i === 0 ? " on" : ""}"><b>${f.n}</b><span>${f.t}</span><br><span>${f.s}</span></div>`).join("")}</div>
@@ -496,6 +529,54 @@ function vVideoaulas(){
   </tbody></table></div>
   <article class="read doc-wide">${d.html}</article>`;
 }
+const STATUS = {
+  aberto: {rot: "Inscrições abertas", p: 0}, edital: {rot: "Edital publicado", p: 1}, previsto: {rot: "Autorizado / previsto", p: 2},
+  realizado: {rot: "Concurso recente já realizado", p: 3}, sem: {rot: "Sem previsão", p: 4}
+};
+const urlSegura = u => typeof u === "string" && u.startsWith("https://");
+const dataBR = iso => { const d = new Date(iso); return isNaN(d) ? "" : d.toLocaleDateString("pt-BR"); };
+const recente = iso => { const d = new Date(iso); return !isNaN(d) && (Date.now() - d) < 7*864e5; };
+function radarOrdenado(){
+  return radar.itens.slice().sort((a, b) => ((STATUS[a.status] || STATUS.sem).p - (STATUS[b.status] || STATUS.sem).p) || ((a.ordem || 99) - (b.ordem || 99)));
+}
+function msgRadar(){
+  if (radar.estado === "indisponivel") return "O radar aparece quando a plataforma é aberta no Claude (claude.ai ou app), com sua conta.";
+  if (radar.estado === "erro") return "Não foi possível ler o radar agora. Tente recarregar a página mais tarde.";
+  if (radar.estado === "lento") return "O radar está demorando para responder. Os dados aparecem assim que a conexão voltar.";
+  if (radar.estado === "carregando") return "Carregando o radar…";
+  return "O radar ainda não tem dados. A primeira verificação diária preenche esta lista.";
+}
+function cardRadar(r){
+  const st = STATUS[r.status] ? r.status : "sem";
+  const datas = Array.isArray(r.datas) ? r.datas : [], fontes = Array.isArray(r.fontes) ? r.fontes : [], hist = Array.isArray(r.historico) ? r.historico : [];
+  return `<article class="panel radar-card">
+    <div class="top-line"><span class="ord">#${esc(r.ordem || "–")}</span><h3 style="flex:1;min-width:0">${esc(r.nome || r.id)}</h3>
+      ${recente(r.novidadeEm) ? `<span class="novo">Novidade</span>` : ""}<span class="pill st-${st}">${esc(r.statusTexto || STATUS[st].rot)}</span></div>
+    ${r.resumo ? `<p style="margin:0">${esc(r.resumo)}</p>` : ""}
+    ${datas.length ? `<div class="kv">${datas.map(d => `<span><b>${esc(d.rotulo || "")}:</b> ${esc(d.valor || "")}</span>`).join("")}</div>` : ""}
+    ${r.proximoPasso ? `<div class="next"><b>O que fazer:</b> ${esc(r.proximoPasso)}</div>` : ""}
+    ${fontes.filter(f => urlSegura(f && f.url)).length ? `<div class="fontes"><span class="muted">Fontes:</span>${fontes.filter(f => urlSegura(f && f.url)).map(f => `<a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.titulo || "link")} ↗</a>`).join("")}</div>` : ""}
+    ${hist.length ? `<details><summary class="small muted">Histórico (${hist.length})</summary><ul class="hist-list">${hist.slice().reverse().map(h => `<li><span class="num">${esc(dataBR(h.data) || h.data || "")}</span> · ${esc(h.texto || "")}</li>`).join("")}</ul></details>` : ""}
+    <span class="small muted">Atualizado em ${esc(dataBR(r.atualizadoEm) || "—")}</span>
+  </article>`;
+}
+function vRadar(){
+  const itens = radarOrdenado(), m = radar.meta;
+  return `
+  <section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">Radar de editais</span><h1>Previsões e editais dos seus concursos</h1>
+  <span class="muted">Verificado todos os dias à noite. Quando há novidade, você recebe uma notificação no celular. Confirme sempre no edital oficial.</span></div>
+  ${m && m.ultimaVerificacao ? `<span class="chip">Última verificação: ${esc(dataBR(m.ultimaVerificacao))}</span>` : ""}</section>
+  ${m && m.resumo ? `<div class="panel" style="margin-bottom:16px"><div class="eyebrow">Resumo da última verificação</div><p style="margin:.4em 0 0">${esc(m.resumo)}</p></div>` : ""}
+  ${itens.length ? `<div class="grid g2">${itens.map(cardRadar).join("")}</div>` : `<div class="empty">${esc(msgRadar())}</div>`}
+  <p class="small muted" style="margin-top:20px">Legenda: <span class="pill st-aberto">Inscrições abertas</span> <span class="pill st-edital">Edital publicado</span> <span class="pill st-previsto">Autorizado / previsto</span> <span class="pill st-sem">Sem previsão ou já realizado</span></p>`;
+}
+function painelRadar(){
+  const top = radarOrdenado().filter(r => ["aberto", "edital", "previsto"].includes(r.status)).slice(0, 4);
+  return `<section class="panel stack"><div class="row" style="justify-content:space-between"><h2>Radar de editais</h2><a href="#radar" class="small">Ver todos</a></div>
+    ${top.length ? `<ul class="tasks">${top.map(r => `<li class="task" style="flex-direction:column;gap:4px"><div class="row"><b style="flex:1;min-width:0">${esc(r.nome || r.id)}</b>${recente(r.novidadeEm) ? `<span class="novo">Novidade</span>` : ""}</div>
+      <span class="pill st-${STATUS[r.status] ? r.status : "sem"}" style="align-self:flex-start">${esc(r.statusTexto || "")}</span></li>`).join("")}</ul>` : `<div class="empty small">${esc(msgRadar())}</div>`}
+  </section>`;
+}
 function vDoc(chave, eyebrow){
   const d = DADOS.docs[chave];
   return `<section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">${eyebrow}</span><h1>${esc(d.titulo)}</h1></div></section><article class="read doc-wide">${d.html}</article>`;
@@ -507,7 +588,7 @@ function rota(){
   if (h.startsWith("aula-")) return {tab:"teoria", html:() => vAula(h.slice(5))};
   if (h.startsWith("fazer-")) return {tab:"simulados", html:() => vFazer(h.slice(6)), prova:true};
   if (h.startsWith("resultado-")) return {tab:"simulados", html:() => vResultado(h.slice(10))};
-  const mapa = {inicio:vInicio, cronograma:vCronograma, teoria:vTeoria, simulados:vSimulados, videoaulas:vVideoaulas,
+  const mapa = {inicio:vInicio, radar:vRadar, cronograma:vCronograma, teoria:vTeoria, simulados:vSimulados, videoaulas:vVideoaulas,
     concursos:() => vDoc("concursos", "Seus alvos"), metodo:() => vDoc("metodo", "Método e fases")};
   return {tab: mapa[h] ? h : "inicio", html: mapa[h] || vInicio};
 }
@@ -521,5 +602,5 @@ function render(){
 }
 window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
 render();
-(function esperarClaude(t){ if (window.claude && window.claude.use) iniciarConta(); else if (t < 30) setTimeout(() => esperarClaude(t + 1), 100); })(0);
+(function esperarClaude(t){ if (window.claude && window.claude.use) iniciarConta(); else if (t < 30) setTimeout(() => esperarClaude(t + 1), 100); else { radar.estado = "indisponivel"; render(); } })(0);
 </script>

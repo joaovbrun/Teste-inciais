@@ -21,6 +21,12 @@ Curso montado para um engenheiro (Controle e Automação + Segurança do Trabalh
 | [simulados/](simulados/) | Simulados com gabarito comentado |
 | [plataforma/index.html](plataforma/index.html) | A plataforma interativa (gerada) |
 
+## Radar de editais
+
+A aba **Radar de editais** da plataforma mostra a situação de cada concurso-alvo: inscrições abertas, edital publicado, autorizado/previsto, realizado ou sem previsão. Para cada um, traz datas, o que fazer e as fontes.
+
+Uma tarefa agendada roda **todos os dias às 18h45 (horário de Brasília)**: pesquisa novidades, atualiza o radar e envia uma **notificação no celular** quando há algo relevante. Os dados do radar ficam no banco da plataforma, e não neste repositório.
+
 ## O que já está liberado
 
 - ✅ Cronograma completo das 4 fases + Fase 1 detalhada semana a semana (16 semanas)
