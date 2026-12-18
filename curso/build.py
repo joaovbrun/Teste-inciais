@@ -151,6 +151,121 @@ def gerar_md_simulado(sim):
     (RAIZ / "simulados" / f"{sim['id']}.md").write_text("\n".join(linhas), encoding="utf-8")
 
 
+def data_br(iso: str) -> str:
+    return datetime.date.fromisoformat(iso).strftime("%d/%m")
+
+
+def horas_txt(h) -> str:
+    h = float(h)
+    return (f"{int(h)}h" if h.is_integer() else f"{int(h)}h{int(round((h % 1) * 60)):02d}")
+
+
+def carregar_receita(fase1):
+    """Missão Receita 2027: plano de 13 semanas + edital verticalizado (cargo escolhido)."""
+    plano = json.loads((RAIZ / "dados" / "receita2027.json").read_text(encoding="utf-8"))
+    edital = json.loads((RAIZ / "dados" / "receita2027-edital.json").read_text(encoding="utf-8"))
+    discs = edital["cargos"][plano["cargo"]]
+    ids_edital = {i["id"] for d in discs for i in d["itens"]}
+    assert [d["id"] for d in discs] == list(plano["materias"]), "matérias do plano e do edital divergem"
+    for d in discs:
+        assert d["questoes"] == plano["materias"][d["id"]]["q"], d["id"]
+    fase1_por_sem = {s["n"]: s for s in fase1["semanas"]}
+    cobertura = {}
+    for s in plano["semanas"]:
+        for k, t in enumerate(s["tarefas"]):
+            t["id"] = f"r{s['n']}-{k}"
+            assert t["mat"] in plano["materias"] or t["mat"] in plano["extras"], t["mat"]
+            for e in t.get("edital", []):
+                assert e in ids_edital, f"item do edital inexistente: {e}"
+                cobertura.setdefault(e, [])
+                if s["n"] not in cobertura[e]:
+                    cobertura[e].append(s["n"])
+            if t.get("videos_de"):
+                n, mid = t.pop("videos_de").split(".")
+                t["videos"] = [dict(v) for v in fase1_por_sem[int(n)][mid].get("videos", [])]
+            for v in t.get("videos", []):
+                v["url"] = VIDEO + v["id"]
+    for d in discs:
+        for i in d["itens"]:
+            i["semanas"] = cobertura.get(i["id"], [])
+    return plano, discs, edital
+
+
+def gerar_md_receita(plano, discs, edital, aulas):
+    M = plano["materias"]
+    rot = lambda mid: M[mid]["curto"] if mid in M else plano["extras"][mid]
+    horas = {}
+    for s in plano["semanas"]:
+        for t in s["tarefas"]:
+            if t["mat"] in M:
+                horas[t["mat"]] = horas.get(t["mat"], 0) + t["h"]
+    pasta = RAIZ / "receita-2027"
+    L = [
+        f"# {plano['titulo']} · plano de 13 semanas",
+        "",
+        "> Arquivo gerado por `build.py` a partir de `dados/receita2027.json`. Edite o JSON, não este arquivo.",
+        "",
+        f"Prova em **{datetime.date.fromisoformat(plano['prova']).strftime('%d/%m/%Y')}** (data provável). "
+        f"Inscrição até **{datetime.date.fromisoformat(plano['inscricao_ate']).strftime('%d/%m/%Y')}**. "
+        "Cerca de 14 horas por semana: 1h30 nos dias úteis e 3h30 no sábado e no domingo. "
+        "Entenda as regras da prova no [Raio-X do edital](00-raio-x-do-edital.md).",
+        "",
+        "**Videoaulas:** nas semanas 1 e 2, os vídeos foram escolhidos pelo curso. Assista primeiro à **aula principal**. "
+        f"Vídeos conferidos em {datetime.date.fromisoformat(plano['videos_verificados_em']).strftime('%d/%m/%Y')}. "
+        "As semanas seguintes recebem curadoria junto com as próximas entregas.",
+        "",
+        "## Horas de teoria e questões por disciplina",
+        "",
+        "| Disciplina | Questões na prova | Pontos | Horas no plano |",
+        "|---|---|---|---|",
+    ]
+    for mid, m in M.items():
+        pts = m["q"] * (2 if m["modulo"] == "especificos" else 1)
+        L.append(f"| {m['nome']} | {m['q']} | {pts} | {horas_txt(horas.get(mid, 0))} |")
+    outras = sum(t["h"] for s in plano["semanas"] for t in s["tarefas"] if t["mat"] not in M and s["n"] < 13)
+    L += [f"| Questões mistas, 6 discursivas, 2 simulados e revisões | | | {horas_txt(outras)} |", ""]
+    for s in plano["semanas"]:
+        L += [f"## Semana {s['n']} · {data_br(s['de'])} a {data_br(s['ate'])}", "", f"**Foco:** {s['foco']}", ""]
+        if s.get("nota"):
+            L += [f"> {s['nota']}", ""]
+        L += ["| Dia | Disciplina | Tarefa | Tempo | Videoaulas |", "|---|---|---|---|---|"]
+        for t in s["tarefas"]:
+            txt = t["txt"]
+            if t.get("aula") and t["aula"] in aulas:
+                txt += f" · [{t['aula'].upper()}](../{aulas[t['aula']]['arquivo']})"
+            if t.get("disc"):
+                txt += f" · [tema e espelho](03-discursivas.md)"
+            vids = "<br>".join(f"**{v['tipo']}:** [{v['titulo']}]({v['url']}) ({v['canal']})" for v in t.get("videos", [])) or "—"
+            L.append(f"| {t['d']} | {rot(t['mat'])} | {txt} | {horas_txt(t['h'])} | {vids} |")
+        L.append("")
+    (pasta / "01-plano-13-semanas.md").write_text("\n".join(L), encoding="utf-8")
+
+    V = [
+        "# Edital verticalizado · Analista-Tributário",
+        "",
+        "> Arquivo gerado por `build.py` a partir de `dados/receita2027-edital.json`, extraído do "
+        f"[Anexo I do edital]({edital['url']}). Na plataforma, cada item tem caixas de **T** (teoria feita) e **Q** (questões feitas).",
+        "",
+        "A coluna \"semana\" mostra em que semana do plano o item é estudado.",
+        "",
+    ]
+    for d in discs:
+        pts = d["questoes"] * (2 if d["modulo"] == "especificos" else 1)
+        V += [f"## {d['nome']} · {d['questoes']} questões ({pts} pontos)", ""]
+        if d.get("observacao"):
+            V += [f"> Observação do edital: {d['observacao']}", ""]
+        grupo = None
+        for i in d["itens"]:
+            if i["grupo"] and i["grupo"] != grupo:
+                grupo = i["grupo"]
+                V += [f"**{grupo.rstrip('.')}**", ""]
+            sem = ", ".join(str(n) for n in i["semanas"]) or "revisão"
+            det = f" {i['detalhe']}" if i["detalhe"] else ""
+            V.append(f"- [ ] **{i['n']}** {i['titulo']}{det} *(semana {sem})*")
+        V.append("")
+    (pasta / "02-edital-verticalizado.md").write_text("\n".join(V), encoding="utf-8")
+
+
 def main():
     fase1 = json.loads((RAIZ / "dados" / "fase1.json").read_text(encoding="utf-8"))
     aulas = carregar_aulas()
@@ -160,6 +275,8 @@ def main():
         simulados[sim["id"]] = sim
         gerar_md_simulado(sim)
     gerar_md_fase1(fase1, aulas, simulados)
+    plano, discs, edital = carregar_receita(fase1)
+    gerar_md_receita(plano, discs, edital, aulas)
 
     for s in fase1["semanas"]:
         for mid in fase1["materias"]:
@@ -172,12 +289,19 @@ def main():
         texto = (RAIZ / nome).read_text(encoding="utf-8")
         docs[chave] = {"titulo": titulo_md(texto), "html": md_para_html(sem_titulo(texto))}
 
+    for nome, chave in [("receita-2027/00-raio-x-do-edital.md", "raiox"), ("receita-2027/03-discursivas.md", "discursivas")]:
+        texto = (RAIZ / nome).read_text(encoding="utf-8")
+        texto = re.sub(r"\]\((0\d-[^)]+\.md)\)", lambda m: "](#receita-" + {"02": "edital", "03": "discursivas", "01": "plano", "00": "raiox"}[m.group(1)[:2]] + ")", texto)
+        docs[chave] = {"titulo": titulo_md(texto), "html": md_para_html(sem_titulo(texto))}
+
     dados = {
         "materias": fase1["materias"],
         "semanas": fase1["semanas"],
         "aulas": list(aulas.values()),
         "simulados": list(simulados.values()),
         "docs": docs,
+        "receita": {k: plano[k] for k in ("titulo", "cargo", "prova", "inicio", "inscricao_ate", "materias", "extras", "semanas")}
+                   | {"edital": discs, "edital_url": edital["url"]},
     }
     blob = json.dumps(dados, ensure_ascii=False).replace("<", "\\u003c")
     modelo = (RAIZ / "plataforma" / "modelo.html").read_text(encoding="utf-8")

@@ -4,6 +4,19 @@ Curso montado para um engenheiro (Controle e Automação + Segurança do Trabalh
 
 **Alvos, em ordem:** Câmara/Senado → Receita Federal e CGU → ICMS GO/DF → TCE-GO/TCM-GO/TCDF → TCU → Perito PF → Banco Central → AFT → BNDES.
 
+## 🎯 Missão Receita 2027 (ativa até 21/03/2027)
+
+O edital da Receita Federal saiu em 18/12/2026. Até a prova, o estudo segue o plano de **13 semanas para Analista-Tributário** (banca FGV, prova em 21/03/2027). O cronograma da Fase 1 fica em pausa, e as aulas de Português, Constitucional, Administrativo e Lógica da Fase 1 fazem parte do plano da Missão.
+
+| Arquivo | Conteúdo |
+|---|---|
+| [receita-2027/00-raio-x-do-edital.md](receita-2027/00-raio-x-do-edital.md) | Regras da prova, pontos por disciplina, mínimos, metas e por que Analista |
+| [receita-2027/01-plano-13-semanas.md](receita-2027/01-plano-13-semanas.md) | O plano dia a dia, de 21/12 a 21/03, com videoaulas escolhidas nas semanas 1 e 2 |
+| [receita-2027/02-edital-verticalizado.md](receita-2027/02-edital-verticalizado.md) | Os 178 itens do conteúdo programático, com a semana em que cada um é estudado |
+| [receita-2027/03-discursivas.md](receita-2027/03-discursivas.md) | Como a FGV corrige + 6 temas de discursiva com espelho |
+
+Na plataforma, tudo isso fica na aba **Missão Receita**: contagem regressiva, tarefas da semana, edital verticalizado com marcação T/Q e metas.
+
 ## Duas formas de estudar (formato C)
 
 1. **Plataforma interativa:** painel da semana, checklist de tarefas, aulas, videoaulas por tópico e simulados com correção automática, nota no padrão Cebraspe e histórico. O progresso fica salvo na sua conta.
@@ -36,11 +49,11 @@ Uma tarefa agendada roda **todos os dias às 18h45 (horário de Brasília)**: pe
 
 ## Para quem mantém o curso
 
-As fontes editáveis são `dados/fase1.json`, `teoria/*.md`, `simulados/*.json` e os documentos `0*.md`. Depois de editar, rode:
+As fontes editáveis são `dados/fase1.json`, `dados/receita2027.json`, `teoria/*.md`, `simulados/*.json`, os documentos `0*.md` e `receita-2027/00-*.md` e `03-*.md`. O arquivo `dados/receita2027-edital.json` foi extraído do Anexo I do edital por `ferramentas/parse_edital_receita.py`. Depois de editar, rode:
 
 ```bash
 pip install markdown
 python3 curso/build.py
 ```
 
-O script gera `02-fase1-semana-a-semana.md`, `simulados/<id>.md` e `plataforma/index.html`.
+O script gera `02-fase1-semana-a-semana.md`, `simulados/<id>.md`, `receita-2027/01-*.md`, `receita-2027/02-*.md` e `plataforma/index.html`.

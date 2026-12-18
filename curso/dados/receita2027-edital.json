@@ -1,0 +1,3310 @@
+{
+ "fonte": "Edital nº 1/2026 – RFB, de 18/12/2026, Anexo I",
+ "url": "https://conhecimento.fgv.br/sites/default/files/concursos/rfb_concuro_edital_2026_minuta_rev_mw_17_12_26-1-1_0.pdf",
+ "cargos": {
+  "afrfb": [
+   {
+    "id": "lp",
+    "nome": "Língua Portuguesa",
+    "modulo": "basicos",
+    "questoes": 10,
+    "observacao": "os conteúdos deste programa serão abordados sob a perspectiva textual, considerando-se sua função na organização, na compreensão e na construção dos sentidos dos textos, sem ênfase em nomenclaturas, classificações ou exceções gramaticais descontextualizadas.",
+    "itens": [
+     {
+      "id": "lp-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Compreensão e interpretação de textos de gêneros variados.",
+      "detalhe": ""
+     },
+     {
+      "id": "lp-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Tipos ou modos de organização textual.",
+      "detalhe": "2.1. Narração. 2.2. Descrição. 2.3. Argumentação."
+     },
+     {
+      "id": "lp-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Organização e estruturação do texto.",
+      "detalhe": "3.1. Coerência e coesão textual. 3.1.1. Referenciação, substituição e repetição. 3.1.2. Emprego de conectores e relações de sentido por eles estabelecidas. 3.1.3. Encadeamento e progressão das ideias no texto."
+     },
+     {
+      "id": "lp-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Semântica.",
+      "detalhe": "4.1. Significado e emprego de palavras e expressões no contexto. 4.2. Sinonímia, antonímia e polissemia. 4.3. Sentido literal e figurado."
+     },
+     {
+      "id": "lp-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Morfologia.",
+      "detalhe": "5.1. Reconhecimento, emprego e sentido das classes de palavras. 5.2. Processos de formação e flexão de palavras. 5.3. Emprego de tempos e modos verbais."
+     },
+     {
+      "id": "lp-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Sintaxe.",
+      "detalhe": "6.1. Frase, oração e período. 6.2. Termos da oração. 6.3. Relações de coordenação e subordinação. 6.4. Concordância nominal e verbal. 6.5. Transitividade verbal e regência nominal e verbal. 6.6. Colocação dos pronomes átonos."
+     },
+     {
+      "id": "lp-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Ortografia e acentuação gráfica.",
+      "detalhe": "7.1. Ortografia. 7.2. Acentuação gráfica."
+     },
+     {
+      "id": "lp-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Emprego do sinal indicativo de crase.",
+      "detalhe": ""
+     },
+     {
+      "id": "lp-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Pontuação.",
+      "detalhe": "9.1. Emprego dos sinais de pontuação. 9.2. Efeitos de sentido decorrentes da pontuação."
+     },
+     {
+      "id": "lp-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Reescrita de frases, períodos e parágrafos.",
+      "detalhe": "10.1. Substituição de palavras e trechos. 10.2. Deslocamento e reorganização de estruturas. 10.3. Paralelismo. 10.4. Preservação e alteração de sentidos."
+     },
+     {
+      "id": "lp-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Variação linguística.",
+      "detalhe": "11.1. Níveis de formalidade. 11.2. Adequação à norma-padrão."
+     }
+    ]
+   },
+   {
+    "id": "li",
+    "nome": "Língua Inglesa",
+    "modulo": "basicos",
+    "questoes": 6,
+    "observacao": "os conhecimentos de vocabulário e de estruturas gramaticais serão avaliados de forma contextualizada, em função de sua contribuição para a compreensão e a construção dos sentidos dos textos.",
+    "itens": [
+     {
+      "id": "li-1-1",
+      "n": "1.1",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Vocabulário e estruturas gramaticais relevantes à construção dos sentidos do texto.",
+      "detalhe": ""
+     },
+     {
+      "id": "li-1-2",
+      "n": "1.2",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Identificação de ideias principais e secundárias.",
+      "detalhe": ""
+     },
+     {
+      "id": "li-1-3",
+      "n": "1.3",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Identificação de informações explícitas e implícitas e realização de inferências.",
+      "detalhe": ""
+     },
+     {
+      "id": "li-1-4",
+      "n": "1.4",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Relações entre informações e ideias apresentadas em um mesmo texto ou em textos distintos.",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "rlm",
+    "nome": "Raciocínio Lógico-Matemático e Estatística",
+    "modulo": "basicos",
+    "questoes": 6,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "rlm-1-1",
+      "n": "1.1",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Lógica.",
+      "detalhe": "1.1.1. Proposições. 1.1.2. Conectivos. 1.1.3. Equivalências lógicas. 1.1.4. Quantificadores. 1.1.5. Predicados."
+     },
+     {
+      "id": "rlm-1-2",
+      "n": "1.2",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Conjuntos e suas operações.",
+      "detalhe": "1.2.1. Diagramas."
+     },
+     {
+      "id": "rlm-1-3",
+      "n": "1.3",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Números inteiros, racionais e reais, suas operações, porcentagem e juros.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-4",
+      "n": "1.4",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Proporcionalidade direta e inversa.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-5",
+      "n": "1.5",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Medidas de comprimento.",
+      "detalhe": "1.5.1. Área. 1.5.2. Volume. 1.5.3. Massa. 1.5.4. Tempo."
+     },
+     {
+      "id": "rlm-1-6",
+      "n": "1.6",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios.",
+      "detalhe": "1.6.1. Dedução de novas informações das relações fornecidas. 1.6.2. Avaliação das condições usadas para estabelecer a estrutura das relações fornecidas."
+     },
+     {
+      "id": "rlm-1-7",
+      "n": "1.7",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Compreensão e análise da lógica de uma situação, utilizando as funções intelectuais.",
+      "detalhe": "1.7.1. Raciocínio verbal. 1.7.2. Raciocínio matemático. 1.7.3. Raciocínio sequencial. 1.7.4. Orientação espacial. 1.7.5. Orientação temporal. 1.7.6. Formação de conceitos. 1.7.7. Discriminação de elementos."
+     },
+     {
+      "id": "rlm-1-8",
+      "n": "1.8",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Compreensão de dados apresentados em gráficos e tabelas.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-9",
+      "n": "1.9",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-10",
+      "n": "1.10",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Problemas de contagem e noções de probabilidade.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-11",
+      "n": "1.11",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Geometria básica.",
+      "detalhe": "1.11.1. Ângulos. 1.11.2. Triângulos. 1.11.3. Polígonos. 1.11.4. Distâncias. 1.11.5. Proporcionalidade. 1.11.6. Perímetro. 1.11.7. Área."
+     },
+     {
+      "id": "rlm-1-12",
+      "n": "1.12",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Plano cartesiano.",
+      "detalhe": "1.12.1. Sistema de coordenadas. 1.12.2. Distância."
+     },
+     {
+      "id": "rlm-1-13",
+      "n": "1.13",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Problemas de lógica e raciocínio.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-2-1",
+      "n": "2.1",
+      "grupo": "Estatística.",
+      "titulo": "Estatística descritiva.",
+      "detalhe": "2.1.1. Tabelas. 2.1.2. Gráficos. 2.1.3. Medidas de tendência central. 2.1.4. Dispersão. 2.1.5. Posição."
+     },
+     {
+      "id": "rlm-2-2",
+      "n": "2.2",
+      "grupo": "Estatística.",
+      "titulo": "Probabilidade.",
+      "detalhe": "2.2.1. Probabilidade condicional. 2.2.2. Independência. 2.2.3. Teorema de Bayes. 2.2.4. Distribuições de probabilidade. 2.2.4.1. Binomial. 2.2.4.2. Poisson. 2.2.4.3. Normal. 2.2.4.4. Exponencial."
+     },
+     {
+      "id": "rlm-2-3",
+      "n": "2.3",
+      "grupo": "Estatística.",
+      "titulo": "Inferência estatística.",
+      "detalhe": "2.3.1. Amostragem. 2.3.2. Estimação pontual. 2.3.3. Estimação intervalar. 2.3.4. Testes de hipóteses. 2.3.5. Valor-p. 2.3.6. Poder do teste."
+     },
+     {
+      "id": "rlm-2-4",
+      "n": "2.4",
+      "grupo": "Estatística.",
+      "titulo": "Correlação.",
+      "detalhe": "2.4.1. Regressão linear simples. 2.4.2. Regressão linear múltipla. 2.4.3. Regressão logística. 2.4.3.1. Predição. 2.4.3.2. Classificação."
+     },
+     {
+      "id": "rlm-2-5",
+      "n": "2.5",
+      "grupo": "Estatística.",
+      "titulo": "Séries temporais.",
+      "detalhe": "2.5.1. Tendência. 2.5.2. Sazonalidade. 2.5.3. Previsão."
+     }
+    ]
+   },
+   {
+    "id": "dcon",
+    "nome": "Direito Constitucional",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dcon-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Teoria Geral do Estado.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Os Poderes do Estado e as respectivas funções.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Teoria geral da Constituição.",
+      "detalhe": "3.1. Conceito. 3.2. Origens. 3.3. Conteúdo e elementos. 3.4. Estrutura. 3.5. Classificação. 3.6. Hermenêutica e interpretação constitucional."
+     },
+     {
+      "id": "dcon-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Supremacia da Constituição.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Aplicabilidade e eficácia das normas constitucionais.",
+      "detalhe": "5.1. Normas de eficácia plena, contida e limitada. 5.2. Normas programáticas."
+     },
+     {
+      "id": "dcon-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Poder constituinte.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Os princípios constitucionais.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Controle de constitucionalidade.",
+      "detalhe": "8.1. Conceito, espécies e modelos de controle de constitucionalidade. 8.2. Inconstitucionalidade por ação e por omissão. 8.3. Controle difuso e controle concentrado. 8.4. Competência dos tribunais. 8.5. Efeitos das decisões no controle de constitucionalidade."
+     },
+     {
+      "id": "dcon-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Emenda, reforma e revisão constitucional.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Hierarquia das normas jurídicas.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Dos princípios fundamentais da Constituição da República Federativa do Brasil.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Dos direitos e garantias fundamentais.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios.",
+      "detalhe": "13.1. Repartição constitucional de competências. 13.2. Da Administração Pública: princípios e disposições gerais. 13.3. Dos servidores públicos."
+     },
+     {
+      "id": "dcon-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "A organização dos Poderes.",
+      "detalhe": "14.1. O Poder Legislativo. 14.1.1. A fiscalização contábil, financeira e orçamentária. 14.1.2. Controle externo e sistemas de controle interno. 14.1.3. Tribunal de Contas da União. 14.1.4. Processo legislativo. 14.2. O Poder Executivo. 14.2.1. O Presidente e o Vice-Presidente da República. 14.2.2. As atribuições do Presidente da República. 14.2.3. A responsabilidade do Presidente da República. 14.2.4. Os Ministros de Estado. 14.3. O Poder Judiciário. 14.3.1. Disposições gerais. 14.3.2. O Supremo Tribunal Federal. 14.3.3. O Superior Tribunal de Justiça. 14.3.4. Os Tribunais Regionais Federais e os Juízes Federais."
+     },
+     {
+      "id": "dcon-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Funções essenciais à Justiça: Ministério Público, Advocacia Pública, Advocacia e Defensoria Pública.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "A defesa do Estado e das instituições democráticas.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Da tributação e do orçamento.",
+      "detalhe": "17.1. Sistema Tributário Nacional. 17.1.1. Disposições gerais. 17.1.2. Repartição das receitas tributárias. 17.2. Das finanças públicas. 17.2.1. Do orçamento."
+     },
+     {
+      "id": "dcon-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Da ordem econômica e financeira.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Da ordem social.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-20",
+      "n": "20",
+      "grupo": "",
+      "titulo": "Das disposições constitucionais gerais e do Ato das Disposições Constitucionais Transitórias (ADCT).",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "dadm",
+    "nome": "Direito Administrativo",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dadm-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Administração pública: princípios básicos.",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Poderes administrativos.",
+      "detalhe": "2.1. Poder hierárquico. 2.2. Poder disciplinar. 2.3. Poder regulamentar. 2.4. Poder de polícia. 2.5. Uso e abuso do poder."
+     },
+     {
+      "id": "dadm-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Ato administrativo.",
+      "detalhe": "3.1. Conceito, requisitos e atributos. 3.2. Anulação, revogação e convalidação. 3.3. Discricionariedade e vinculação."
+     },
+     {
+      "id": "dadm-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Organização administrativa.",
+      "detalhe": "4.1. Administração direta e indireta. 4.2. Administração centralizada e descentralizada. 4.2.1. Autarquias. 4.2.2. Fundações. 4.2.3. Empresas públicas. 4.2.4. Sociedades de economia mista."
+     },
+     {
+      "id": "dadm-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Consórcios públicos (Lei nº 11.107/2005).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Órgãos públicos.",
+      "detalhe": "6.1. Conceito. 6.2. Natureza. 6.3. Classificação."
+     },
+     {
+      "id": "dadm-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Servidores públicos.",
+      "detalhe": "7.1. Cargo. 7.2. Emprego público. 7.3. Função pública."
+     },
+     {
+      "id": "dadm-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).",
+      "detalhe": "8.1. Disposições preliminares. 8.1.1. Provimento. 8.1.2. Vacância. 8.1.3. Remoção. 8.1.4. Redistribuição. 8.1.5. Substituição. 8.2. Direitos e vantagens. 8.2.1. Vencimento. 8.2.2. Remuneração. 8.2.3. Vantagens. 8.2.4. Férias. 8.2.5. Licenças. 8.2.6. Afastamentos. 8.2.7. Direito de petição. 8.3. Regime disciplinar. 8.3.1. Deveres e proibições. 8.3.2. Acumulação. 8.3.3. Responsabilidades. 8.3.4. Penalidades. 8.4. Processo administrativo disciplinar."
+     },
+     {
+      "id": "dadm-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Processo administrativo (Lei nº 9.784/1999).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Controle e responsabilização da administração.",
+      "detalhe": "10.1. Controle administrativo. 10.2. Controle judicial. 10.3. Controle legislativo."
+     },
+     {
+      "id": "dadm-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Responsabilidade extracontratual do Estado.",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Improbidade Administrativa (Lei nº 8.429/1992).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Lei de Licitações e Contratos da Administração Pública (Lei nº 14.133/2021).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Serviços públicos.",
+      "detalhe": "14.1. Disposições Preliminares. 14.1.1. Conceito. 14.1.2. Pressupostos constitucionais. 14.1.3. Regime jurídico. 14.1.4. Princípios do serviço público. 14.1.5. Usuário. 14.1.6. Titularidade. 14.2. Delegação de serviço público. 14.2.1. Autorização. 14.2.2. Permissão. 14.2.3. Concessão."
+     },
+     {
+      "id": "dadm-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Bens públicos.",
+      "detalhe": "15.1. Disposições Preliminares. 15.1.1. Regime jurídico. 15.1.2. Classificação. 15.1.3. Administração. 15.1.4. Aquisição. 15.1.5. Alienação. 15.2. Utilização por terceiros. 15.2.1. Autorização de uso. 15.2.2. Permissão de uso. 15.2.3. Concessão de uso. 15.2.4. Concessão de direito real de uso. 15.2.5. Cessão de uso."
+     },
+     {
+      "id": "dadm-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "Intervenção do Estado na propriedade.",
+      "detalhe": "16.1. Desapropriação. 16.2. Servidão administrativa. 16.3. Tombamento. 16.4. Requisição administrativa. 16.5. Ocupação temporária. 16.6. Limitação administrativa."
+     },
+     {
+      "id": "dadm-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Terceiro Setor.",
+      "detalhe": "17.1. Entes paraestatais."
+     },
+     {
+      "id": "dadm-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Lei de Acesso à Informação (Lei nº 12.527/2011).",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "eco",
+    "nome": "Economia e Finanças Públicas",
+    "modulo": "basicos",
+    "questoes": 6,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "eco-1-1",
+      "n": "1.1",
+      "grupo": "Microeconomia.",
+      "titulo": "Conceitos básicos: problema econômico fundamental, mercado, fluxos econômicos em uma economia de mercado, variáveis-fluxo e variáveis-estoque.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-2",
+      "n": "1.2",
+      "grupo": "Microeconomia.",
+      "titulo": "Demanda e oferta; deslocamentos das curvas de demanda e oferta.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-3",
+      "n": "1.3",
+      "grupo": "Microeconomia.",
+      "titulo": "Elasticidades da demanda e da oferta.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-4",
+      "n": "1.4",
+      "grupo": "Microeconomia.",
+      "titulo": "Teoria do consumidor: restrição orçamentária, preferências, utilidade, curvas de indiferença, escolha do consumidor, efeitos renda e substituição, demanda de mercado e excedente do consumidor.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-5",
+      "n": "1.5",
+      "grupo": "Microeconomia.",
+      "titulo": "Teoria da produção e dos custos: fatores de produção, função de produção, produtividade, rendimentos de escala, rendimentos marginais decrescentes, custos de produção e excedente do produtor.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-6",
+      "n": "1.6",
+      "grupo": "Microeconomia.",
+      "titulo": "Mercados competitivos: concorrência perfeita, maximização de lucros, oferta da firma e equilíbrio de mercado.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-7",
+      "n": "1.7",
+      "grupo": "Microeconomia.",
+      "titulo": "Poder de mercado: monopólio, monopsônio e oligopólio.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-8",
+      "n": "1.8",
+      "grupo": "Microeconomia.",
+      "titulo": "Eficiência econômica: eficiência nas trocas, livre comércio, vantagem comparativa e fronteira de possibilidades de produção.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-9",
+      "n": "1.9",
+      "grupo": "Microeconomia.",
+      "titulo": "Falhas de mercado: assimetria de informação, risco moral, seleção adversa, papel do governo, bens públicos e externalidades.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-1-10",
+      "n": "1.10",
+      "grupo": "Microeconomia.",
+      "titulo": "Economia comportamental: conceito, Sistema 1 e Sistema 2, heurísticas e vieses cognitivos, nudges, aversão à perda, comportamento de manada, sobrecarga de opções e viés do status quo.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-1",
+      "n": "2.1",
+      "grupo": "Macroeconomia.",
+      "titulo": "Contas nacionais: agregados macroeconômicos, produto, renda e despesa, diferentes conceitos de produto, consumo, investimento e poupança.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-2",
+      "n": "2.2",
+      "grupo": "Macroeconomia.",
+      "titulo": "Setor externo: exportações e importações; balanço de pagamentos; transações correntes; contas de capital e financeira; erros e omissões; taxas e regimes cambiais.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-3",
+      "n": "2.3",
+      "grupo": "Macroeconomia.",
+      "titulo": "Inflação e índices de preços.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-4",
+      "n": "2.4",
+      "grupo": "Macroeconomia.",
+      "titulo": "Moeda: funções, oferta e demanda de moeda e agregados monetários.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-5",
+      "n": "2.5",
+      "grupo": "Macroeconomia.",
+      "titulo": "Política monetária: objetivos, metas de inflação, taxa básica de juros, operações de mercado aberto, recolhimentos compulsórios, redesconto e mecanismos de transmissão.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-6",
+      "n": "2.6",
+      "grupo": "Macroeconomia.",
+      "titulo": "Política fiscal: tributos, gastos públicos e efeitos sobre a atividade econômica.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-7",
+      "n": "2.7",
+      "grupo": "Macroeconomia.",
+      "titulo": "Ciclos econômicos e estabilização econômica.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-8",
+      "n": "2.8",
+      "grupo": "Macroeconomia.",
+      "titulo": "Modelo IS-LM.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-9",
+      "n": "2.9",
+      "grupo": "Macroeconomia.",
+      "titulo": "Planos de estabilização econômica no Brasil: Planos Cruzado, Bresser, Verão, Collor I, Collor II e Real.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-10",
+      "n": "2.10",
+      "grupo": "Macroeconomia.",
+      "titulo": "Resultados fiscais: resultados primário, nominal e operacional; dívida pública e sustentabilidade fiscal.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-2-11",
+      "n": "2.11",
+      "grupo": "Macroeconomia.",
+      "titulo": "Regras fiscais e regime fiscal sustentável.",
+      "detalhe": ""
+     },
+     {
+      "id": "eco-3-1",
+      "n": "3.1",
+      "grupo": "Finanças Públicas.",
+      "titulo": "Funções econômicas do Estado.",
+      "detalhe": "3.1.1. Função alocativa. 3.1.2. Função distributiva. 3.1.3. Função estabilizadora."
+     },
+     {
+      "id": "eco-3-2",
+      "n": "3.2",
+      "grupo": "Finanças Públicas.",
+      "titulo": "Financiamento da atuação estatal.",
+      "detalhe": "3.2.1. Ingressos e receitas públicos: conceitos, distinções e classificações fundamentais. 3.2.2. Fontes tributárias e não tributárias de financiamento público. 3.2.3. Tributação como instrumento de financiamento do Estado e de atuação econômica e social."
+     }
+    ]
+   },
+   {
+    "id": "agp",
+    "nome": "Administração Geral e Pública",
+    "modulo": "basicos",
+    "questoes": 6,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "agp-1-1",
+      "n": "1.1",
+      "grupo": "Administração Geral.",
+      "titulo": "Fundamentos da Administração e das Organizações.",
+      "detalhe": "1.1.1. Evolução das teorias da administração e das organizações. 1.1.1.1. Abordagem clássica. 1.1.1.2. Abordagem burocrática. 1.1.1.3. Abordagem das relações humanas. 1.1.1.4. Abordagem sistêmica. 1.1.1.5. Abordagem contingencial. 1.1.2. Funções da administração. 1.1.2.1. Planejamento. 1.1.2.2. Organização. 1.1.2.3. Direção. 1.1.2.4. Controle. 1.1.3. Níveis de planejamento. 1.1.3.1. Planejamento estratégico. 1.1.3.2. Planejamento tático. 1.1.3.3. Planejamento operacional."
+     },
+     {
+      "id": "agp-1-2",
+      "n": "1.2",
+      "grupo": "Administração Geral.",
+      "titulo": "Comportamento Organizacional e Gestão de Pessoas.",
+      "detalhe": "1.2.1. Comportamento organizacional. 1.2.1.1. Cultura organizacional. 1.2.1.2. Liderança. 1.2.1.3. Comunicação organizacional. 1.2.1.4. Trabalho em equipe. 1.2.2. Gestão de pessoas. 1.2.2.1. Planejamento da força de trabalho. 1.2.2.2. Gestão por competências. 1.2.2.3. Gestão do desempenho."
+     },
+     {
+      "id": "agp-1-3",
+      "n": "1.3",
+      "grupo": "Administração Geral.",
+      "titulo": "Gestão Organizacional.",
+      "detalhe": "1.3.1. Gestão por resultados. 1.3.1.1. Objetivos e metas. 1.3.1.2. Indicadores de desempenho. 1.3.1.3. Monitoramento e avaliação de resultados. 1.3.2. Gestão de processos. 1.3.2.1. Abordagem por processos. 1.3.2.2. Mapeamento e análise de processos. 1.3.2.3. Racionalização e melhoria de processos. 1.3.3. Gestão de riscos. 1.3.3.1. Identificação de riscos. 1.3.3.2. Avaliação de riscos. 1.3.3.3. Tratamento de riscos. 1.3.3.4. Monitoramento de riscos."
+     },
+     {
+      "id": "agp-2-1",
+      "n": "2.1",
+      "grupo": "Administração Pública.",
+      "titulo": "Administração e Governança Públicas.",
+      "detalhe": "2.1.1. Evolução da Administração Pública. 2.1.1.1. Modelo patrimonial. 2.1.1.2. Modelo burocrático. 2.1.1.3. Modelo gerencial. 2.1.2. Governança e gestão públicas. 2.1.2.1. Conceitos, distinções e relações. 2.1.2.2. Funções da governança pública: avaliar, direcionar e monitorar. 2.1.2.3. Mecanismos de governança pública: liderança, estratégia e controle. 2.1.2.4. Entregas, resultados e geração de valor público. 2.1.3. Transparência, accountability, participação e controle social."
+     },
+     {
+      "id": "agp-2-2",
+      "n": "2.2",
+      "grupo": "Administração Pública.",
+      "titulo": "Governo Digital, Serviços Públicos e Inovação.",
+      "detalhe": "2.2.1. Princípios e diretrizes do governo digital e da eficiência pública. 2.2.2. Transformação digital e integração de serviços e canais de atendimento. 2.2.3. Prestação de serviços públicos com foco no usuário. 2.2.3.1. Simplificação e acessibilidade. 2.2.3.2. Experiência e satisfação dos usuários. 2.2.4. Inovação e transformação de processos e serviços públicos. 2.2.4.1. Redesenho e melhoria de processos e serviços. 2.2.4.2. Incorporação de tecnologias aos processos de trabalho."
+     }
+    ]
+   },
+   {
+    "id": "fd",
+    "nome": "Fluência em Dados",
+    "modulo": "basicos",
+    "questoes": 10,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "fd-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Conceitos.",
+      "detalhe": "1.1. Atributos. 1.2. Métricas. 1.3. Transformação de dados."
+     },
+     {
+      "id": "fd-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Análise de Dados.",
+      "detalhe": "2.1. Conceitos de analytics. 2.2. Agrupamentos. 2.3. Tendências. 2.4. Projeções."
+     },
+     {
+      "id": "fd-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Visualização de dados.",
+      "detalhe": "3.1. Microsoft Fabric. 3.2. Bibliotecas de visualização de dados para Python, R e Javascript."
+     },
+     {
+      "id": "fd-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Governança de Dados.",
+      "detalhe": "4.1. Conceitos. 4.2. Papéis. 4.3. Tipos (centralizada, compartilhada e federada)."
+     },
+     {
+      "id": "fd-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Qualidade de Dados.",
+      "detalhe": "5.1. Conceitos. 5.2. Dimensões."
+     },
+     {
+      "id": "fd-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Versionamento de códigos.",
+      "detalhe": "6.1. Ferramentas. 6.2. Comandos."
+     },
+     {
+      "id": "fd-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Linguagens de programação.",
+      "detalhe": "7.1. SQL. 7.2. Python. 7.3. R."
+     },
+     {
+      "id": "fd-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Bancos de dados.",
+      "detalhe": "8.1. Bancos de dados relacionais. 8.2. Bancos de dados não relacionais. 8.3. Modelagem de dados. 8.4. Principais SGBDs relacionais. 8.5. Principais SGBDs não relacionais (NoSQL)."
+     },
+     {
+      "id": "fd-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Big Data.",
+      "detalhe": "9.1. Soluções para Big Data. 9.2. Big Data em relação a outras disciplinas. 9.3. Arquitetura de Big Data. 9.4. Modelos de entrega e distribuição de serviços de Big Data."
+     },
+     {
+      "id": "fd-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Computação em nuvens.",
+      "detalhe": "10.1. Plataformas de computação em nuvem para Big Data."
+     },
+     {
+      "id": "fd-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Ciência de dados.",
+      "detalhe": "11.1. Importância da informação. 11.2. Ciclo de vida do processo de ciência de dados. 11.3. Papéis dos envolvidos em projetos de ciência de dados."
+     },
+     {
+      "id": "fd-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Inteligência Artificial.",
+      "detalhe": "12.1. Conceitos e aplicações de inteligência artificial e de aprendizado de máquina."
+     },
+     {
+      "id": "fd-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Inteligência artificial generativa.",
+      "detalhe": "13.1. Modelos de linguagem de grande escala (LLMs). 13.2. Capacidades e limitações. 13.3. Erro probabilístico, alucinação e viés algorítmico. 13.4. Conceitos básicos de engenharia de prompts e de verificação de resultados gerados."
+     },
+     {
+      "id": "fd-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Ética, riscos e governança da inteligência artificial.",
+      "detalhe": "14.1. Transparência e explicabilidade. 14.2. Mitigação de vieses. 14.3. Supervisão humana e responsabilidade decisória do agente público. 14.4. Proteção de dados pessoais e protegidos por sigilo legal em sistemas de inteligência artificial. 14.5. Política de Inteligência Artificial no âmbito da Secretaria Especial da Receita Federal do Brasil (Portaria RFB nº 647/2026)."
+     },
+     {
+      "id": "fd-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Processamento de linguagem natural.",
+      "detalhe": ""
+     },
+     {
+      "id": "fd-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "Segurança da informação aplicada à fluência em dados.",
+      "detalhe": "16.1. Conceitos fundamentais de confidencialidade, integridade, disponibilidade e autenticidade. 16.2. Classificação da informação. 16.3. Privacidade e proteção de dados. 16.4. Controle de acesso. 16.5. Principais riscos em projetos orientados por dados: vazamento, alteração indevida, acesso não autorizado, perda de dados e uso inadequado. 16.6. Compartilhamento seguro de arquivos, pastas, dashboards e relatórios."
+     },
+     {
+      "id": "fd-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Criptografia e proteção técnica básica.",
+      "detalhe": "17.1. Noções de criptografia em repouso e em trânsito. 17.2. HTTPS, VPN e armazenamento criptografado."
+     },
+     {
+      "id": "fd-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Riscos humanos e engenharia social: phishing, smishing, golpes por e-mail e mensagens falsas.",
+      "detalhe": "18.1. Manipulação para obtenção de dados."
+     },
+     {
+      "id": "fd-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Segurança em dados usados por IA e automação.",
+      "detalhe": "19.1. Riscos ao inserir dados sensíveis em ferramentas de IA e vazamento de informações em prompts. 19.2. Cuidados com bases usadas para treinamento, teste e validação."
+     }
+    ]
+   },
+   {
+    "id": "cont",
+    "nome": "Contabilidade Geral e Avançada",
+    "modulo": "especificos",
+    "questoes": 12,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "cont-1-1",
+      "n": "1.1",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Patrimônio: componentes patrimoniais, ativo, passivo e situação líquida. Equação fundamental do patrimônio.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-2",
+      "n": "1.2",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Características fundamentais e de melhoria da informação contábil.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-3",
+      "n": "1.3",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Entidade que reporta versus Pessoa Jurídica.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-4",
+      "n": "1.4",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Ativos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-5",
+      "n": "1.5",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Passivos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-6",
+      "n": "1.6",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Patrimônio líquido: capital social, adiantamentos para aumento de capital, ajustes de avaliação patrimonial, ações em tesouraria, prejuízos acumulados, reservas de capital e de lucros, cálculos, constituição, utilização, reversão, registros contábeis e formas de evidenciação.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Fatos contábeis e respectivas variações patrimoniais.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Sistema de contas, contas patrimoniais, de resultado e plano de contas.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Escrituração: conceito e métodos, partidas dobradas, lançamento contábil, rotina, fórmulas, processos de escrituração.",
+      "detalhe": "4.1. Livros Contábeis Obrigatórios, SPED Contábil."
+     },
+     {
+      "id": "cont-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Balancete de verificação: conceito, forma, apresentação, finalidade, elaboração.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Instrumentos financeiros: definições, classificação, reconhecimento e mensuração (NBC TG 48).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Tratamento das Participações Societárias, conceito de coligadas e controladas, definição de influência significativa, métodos de avaliação, cálculos, apuração do resultado de equivalência patrimonial, tratamento dos lucros não realizados, recebimento de lucros ou dividendos de coligadas e controladas, contabilização (Lei nº 6.404/1976, NBC TG 18 (R4), Interpretação Técnica Geral - ITG 09 (R2) e NBC TG 36 (R3)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Combinação de negócios: definições, mensuração ao valor justo dos ativos líquidos, cálculo do goodwill e do ganho por compra vantajosa e a sua contabilização (NBC TG 15 (R4), ITG 09 (R2) e NBC TG 36 (R3)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Redução ao valor recuperável, mensuração, registro contábil, reversão (NBC TG 01 (R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da vida útil, forma de cálculo e registros (NBC TG 27 (R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Tratamentos de Reparo e conservação de bens do ativo, gastos de capital versus gastos do período (NBC TG 27 (R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Debêntures, conceito, avaliação e tratamento contábil.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Tratamento das partes beneficiárias.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Operações financeiras ativas e passivas, tratamento contábil e cálculo das variações monetárias, das receitas e despesas financeiras, empréstimos e financiamentos: apropriação de principal, juros transcorridos e a transcorrer e tratamento técnico dos ajustes a valor presente.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "Despesas antecipadas e receitas antecipadas.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Folha de pagamentos: cálculos, tratamento de encargos e contabilização.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Operações com mercadorias, fatores que alteram valores de compra e venda, forma de registro e apuração do custo das mercadorias ou dos serviços vendidos (NBC TG 16 (R2)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Tratamento de operações de arrendamento mercantil (NBC TG 06 (R3)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-20",
+      "n": "20",
+      "grupo": "",
+      "titulo": "Ativo Não Circulante Mantido para Venda, Operação Descontinuada e Propriedade para Investimento, conceitos e tratamento contábil (NBC TG 31 (R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-21",
+      "n": "21",
+      "grupo": "",
+      "titulo": "Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (NBC TG 04 (R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-22",
+      "n": "22",
+      "grupo": "",
+      "titulo": "Apuração do Resultado, incorporação e distribuição do resultado, compensação de prejuízos, tratamento dos dividendos e juros sobre capital próprio, transferência do lucro líquido para reservas, forma de cálculo, utilização e reversão de Reservas (Lei n. 6.404/76 e NBC).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-23",
+      "n": "23",
+      "grupo": "",
+      "titulo": "Mensuração a Valor justo e apuração dos ativos líquidos: conceitos envolvidos, cálculos e apuração e tratamento contábil (NBC TG 46 (R2)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-24",
+      "n": "24",
+      "grupo": "",
+      "titulo": "Subvenção e Assistência Governamentais: conceitos, tratamento contábil, avaliação e evidenciação (NBC TG 07 (R2)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-25",
+      "n": "25",
+      "grupo": "",
+      "titulo": "Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.404/76 e NBC).",
+      "detalhe": "25.1. Balanço Patrimonial: obrigatoriedade, apresentação, conteúdo dos grupos e subgrupos. 25.2. Demonstração do Resultado do Exercício: estrutura, evidenciação, características e elaboração. 25.3. Demonstração do Resultado Abrangente: conceito, conteúdo e forma de apresentação. 25.4. Demonstração de Mutações do Patrimônio Líquido: conceito, conteúdo e forma de apresentação. 25.5. Demonstração do Fluxo de Caixa: obrigatoriedade, conceito, métodos de elaboração e forma de apresentação. 25.6. Demonstração do Valor Adicionado: conceito, forma de apresentação e elaboração."
+     },
+     {
+      "id": "cont-26",
+      "n": "26",
+      "grupo": "",
+      "titulo": "Políticas Contábeis, Mudança de Estimativa e Retificação de Erro (NBC TG 23 (R2)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-27",
+      "n": "27",
+      "grupo": "",
+      "titulo": "Análise das Demonstrações. Análise horizontal e indicadores de evolução. Índices e quocientes financeiros de estrutura, liquidez, rentabilidade e econômicos.",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "aud",
+    "nome": "Auditoria",
+    "modulo": "especificos",
+    "questoes": 10,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "aud-1-1",
+      "n": "1.1",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Normas Brasileiras de Contabilidade (NBC TA e NBC PA).",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-2",
+      "n": "1.2",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Amostragem em Auditoria (NBC TA 530).",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-3",
+      "n": "1.3",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Testes de observância.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-4",
+      "n": "1.4",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Testes substantivos.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-5",
+      "n": "1.5",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Testes para subavaliação e testes para superavaliação.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-6",
+      "n": "1.6",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Evidências de auditoria.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-7",
+      "n": "1.7",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Procedimentos de auditoria.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-8",
+      "n": "1.8",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Documentação de auditoria.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-1-9",
+      "n": "1.9",
+      "grupo": "Conceitos, definições e aspectos gerais dos procedimentos de auditoria.",
+      "titulo": "Relatório de auditoria.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-2-1",
+      "n": "2.1",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Identificação de fraudes na escrita contábil.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-2-2",
+      "n": "2.2",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Auditoria no ativo circulante.",
+      "detalhe": "2.2.1. Recomposição contábil do fluxo de caixa da empresa. 2.2.2. Identificação de saldo credor na conta caixa por falta de emissão de documentos fiscais. 2.2.3. Suprimento das disponibilidades sem que haja comprovação quanto à efetiva entrega dos recursos financeiros: aumento do capital social, adiantamentos de clientes, empréstimos de sócios ou de terceiros, operações, prestações ou recebimentos sem origem, alienação de investimentos e bens do ativo imobilizado. 2.2.4. Aquisições de mercadorias, bens, serviços e outros ativos não contabilizados e sem comprovação da origem do numerário. 2.2.5. Baixa fictícia de títulos não recebidos. 2.2.6. Cotejamento de recebíveis com os registros contábeis de receitas. 2.2.7. Superavaliação na formação dos custos de estoque."
+     },
+     {
+      "id": "aud-2-3",
+      "n": "2.3",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Auditoria no ativo não circulante.",
+      "detalhe": "2.3.1. Auditoria em investimentos. 2.3.1.1. Classificação e mensuração de participações societárias. 2.3.1.2. Classificação e mensuração de propriedades para investimento. 2.3.2. Auditoria no ativo imobilizado. 2.3.2.1. Ativos ocultos. 2.3.2.2. Alienação fictícia de bens. 2.3.2.3. Superestimação ou subestimação de depreciação. 2.3.2.4. Superestimação ou subestimação de perdas por desvalorização (Teste de Recuperabilidade). 2.3.3. Auditoria no ativo intangível. 2.3.3.1. Classificação e mensuração de intangíveis."
+     },
+     {
+      "id": "aud-2-4",
+      "n": "2.4",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Auditoria no passivo circulante e no passivo não circulante.",
+      "detalhe": "2.4.1. Falta de registro contábil dos passivos de curto prazo. 2.4.2. Passivos fictícios. 2.4.3. Identificação de passivos já pagos e não baixados."
+     },
+     {
+      "id": "aud-2-5",
+      "n": "2.5",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Auditoria no patrimônio líquido.",
+      "detalhe": "2.5.1. Aumento do capital social sem comprovação quanto à efetiva entrega dos recursos financeiros. 2.5.2. Contabilização de reservas. 2.5.3. Contabilização indevida de subvenções governamentais em reserva de incentivos fiscais."
+     },
+     {
+      "id": "aud-2-6",
+      "n": "2.6",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Auditoria em contas de resultado.",
+      "detalhe": "2.6.1. Registro de receitas e despesas. 2.6.2. Ocultação de receitas. 2.6.3. Subavaliação de receitas. 2.6.4. Superavaliação de custos e despesas."
+     },
+     {
+      "id": "aud-2-7",
+      "n": "2.7",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Distribuição disfarçada de lucros ou dividendos.",
+      "detalhe": "2.7.1. Distribuição de lucros ou dividendos in natura por valor superior ao de mercado. 2.7.2. Distribuição de lucros ou dividendos em contrapartida à liquidação de obrigações."
+     },
+     {
+      "id": "aud-2-8",
+      "n": "2.8",
+      "grupo": "Tópicos específicos de auditoria.",
+      "titulo": "Auditoria em operações de importação.",
+      "detalhe": ""
+     },
+     {
+      "id": "aud-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Sigilo das operações de instituições financeiras (LC nº 105/2001).",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "dt",
+    "nome": "Direito Tributário",
+    "modulo": "especificos",
+    "questoes": 12,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dt-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Competência tributária.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Limitações constitucionais ao poder de tributar.",
+      "detalhe": "2.1. Imunidades. 2.2. Princípios constitucionais tributários."
+     },
+     {
+      "id": "dt-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Tributos: conceito, espécies, elementos e classificação.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Tributos de competência da União.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Tributos de competência dos Estados e do Distrito Federal.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Tributos de competência dos Municípios.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Legislação tributária.",
+      "detalhe": "7.1. Fontes do Direito Tributário. 7.2. Vigência da legislação tributária. 7.3. Aplicação da legislação tributária. 7.4. Interpretação e integração da legislação tributária."
+     },
+     {
+      "id": "dt-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Obrigação tributária principal e acessória.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Fato gerador da obrigação tributária.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Sujeição ativa e passiva.",
+      "detalhe": "10.1. Solidariedade. 10.2. Capacidade tributária."
+     },
+     {
+      "id": "dt-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Domicílio tributário.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Responsabilidade tributária.",
+      "detalhe": "12.1. Conceito. 12.2. Responsabilidade dos sucessores. 12.3. Responsabilidade de terceiros. 12.4. Responsabilidade por infrações. 12.5. Substituição tributária."
+     },
+     {
+      "id": "dt-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Crédito tributário.",
+      "detalhe": "13.1. Conceito. 13.2. Constituição do crédito tributário. 13.3. Lançamento. 13.3.1. Modalidades de lançamento. 13.3.2. Hipóteses de alteração do lançamento. 13.4. Suspensão da exigibilidade do crédito tributário. 13.4.1. Modalidades. 13.5. Extinção do crédito tributário. 13.5.1. Modalidades. 13.6. Exclusão do crédito tributário. 13.6.1. Modalidades."
+     },
+     {
+      "id": "dt-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Pagamento indevido, repetição do indébito e compensação.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Garantias e privilégios do crédito tributário.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "Administração tributária.",
+      "detalhe": "16.1. Fiscalização. 16.2. Dívida ativa. 16.3. Certidões negativas."
+     },
+     {
+      "id": "dt-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Sigilo fiscal.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Código de Defesa do Contribuinte (Lei Complementar nº 225/2026).",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Processo Administrativo Fiscal (Decreto nº 70.235/1972).",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-20",
+      "n": "20",
+      "grupo": "",
+      "titulo": "Ilícito tributário: ilícito administrativo tributário, ilícito penal tributário e crimes contra a ordem tributária (Lei nº 8.137/1990 e Lei nº 4.729/1965).",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-21",
+      "n": "21",
+      "grupo": "",
+      "titulo": "Ação Cautelar Fiscal (Lei nº 8.397/1992).",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-22",
+      "n": "22",
+      "grupo": "",
+      "titulo": "Tributação no regime falimentar.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-23",
+      "n": "23",
+      "grupo": "",
+      "titulo": "Planejamento tributário.",
+      "detalhe": "23.1. Elisão e evasão tributária. 23.2. Abuso de formas. 23.3. Interpretação econômica do Direito Tributário."
+     }
+    ]
+   },
+   {
+    "id": "dp",
+    "nome": "Direito Previdenciário",
+    "modulo": "especificos",
+    "questoes": 10,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dp-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Aspectos teóricos e conceituais da Seguridade Social e Previdência Social.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Seguridade Social.",
+      "detalhe": "2.1. Origem e evolução legislativa no Brasil. 2.2. Conceituação e distinções: saúde, previdência e assistência. 2.3. Organização e princípios constitucionais."
+     },
+     {
+      "id": "dp-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Legislação previdenciária.",
+      "detalhe": "3.1. Conteúdo, fontes e autonomia. 3.2. Aplicação das normas previdenciárias. 3.2.1. Vigência, hierarquia, interpretação, integração e eficácia das normas. 3.2.2. Direito intertemporal, direito adquirido, expectativa de direito e proteção da confiança. 3.3. Orientação dos tribunais superiores."
+     },
+     {
+      "id": "dp-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Previdência Social: modelos, noções sobre Regime Geral, Regimes Próprios, Regimes Especiais e Previdência Complementar.",
+      "detalhe": "4.1. Problemas estruturais da Previdência Social."
+     },
+     {
+      "id": "dp-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Regime Geral de Previdência Social.",
+      "detalhe": "5.1. Princípios e objetivos. 5.2. O Conselho Nacional de Previdência Social (CNPS). 5.3. Organização da Seguridade Social e Plano de Custeio (Lei nº 8.212/1991). 5.4. Relação Jurídica de Previdência Social. 5.4.1. Filiação e inscrição. 5.4.2. Período de carência. 5.5. Segurados obrigatórios. 5.6. Conceito, características e abrangência de: empregado, empregado doméstico, empresário, contribuinte individual, equiparado ao contribuinte individual, microempreendedor individual (MEI), trabalhador avulso e segurado especial e segurado facultativo. 5.7. Qualidade de segurado: manutenção e perda. 5.7.1. Período de graça. 5.8. Dependentes: conceito, características, filiação e inscrição."
+     },
+     {
+      "id": "dp-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Trabalhadores excluídos do Regime Geral.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Empresa e empregador doméstico: conceito previdenciário.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-8-1",
+      "n": "8.1",
+      "grupo": "Financiamento da seguridade social.",
+      "titulo": "Fontes de custeio.",
+      "detalhe": "8.1.1. Contribuições sociais: natureza e espécies."
+     },
+     {
+      "id": "dp-8-2",
+      "n": "8.2",
+      "grupo": "Financiamento da seguridade social.",
+      "titulo": "Receitas da União.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-8-3",
+      "n": "8.3",
+      "grupo": "Financiamento da seguridade social.",
+      "titulo": "Receitas das contribuições sociais: dos segurados, das empresas, do empregador doméstico, do produtor rural, do clube de futebol profissional, de concursos de prognósticos e de outras fontes.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-8-4",
+      "n": "8.4",
+      "grupo": "Financiamento da seguridade social.",
+      "titulo": "Prescrição e decadência.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-8-5",
+      "n": "8.5",
+      "grupo": "Financiamento da seguridade social.",
+      "titulo": "Salário de contribuição.",
+      "detalhe": "8.5.1. Conceito. 8.5.2. Parcelas integrantes e parcelas não integrantes. 8.5.3. Limites mínimo e máximo. 8.5.4. Salário-base: enquadramento, fracionamento, progressão e regressão. 8.5.5. Proporcionalidade. 8.5.6. Reajustamento."
+     },
+     {
+      "id": "dp-8-6",
+      "n": "8.6",
+      "grupo": "Financiamento da seguridade social.",
+      "titulo": "Arrecadação e recolhimento das contribuições destinadas à seguridade social.",
+      "detalhe": "8.6.1. Obrigações da empresa e demais contribuintes. 8.6.2. Prazo de recolhimento."
+     },
+     {
+      "id": "dp-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Responsabilidade solidária: conceito, natureza jurídica e características.",
+      "detalhe": "9.1. Aplicação na construção civil, na cessão de mão de obra e em grupo econômico."
+     },
+     {
+      "id": "dp-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Isenções e parcelamentos de contribuições: requisitos, manutenção e perda.",
+      "detalhe": ""
+     },
+     {
+      "id": "dp-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Ilícito tributário: ilícito administrativo tributário; infrações à legislação previdenciária; ilícito penal previdenciário; crimes contra a seguridade social.",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "lt",
+    "nome": "Legislação Tributária",
+    "modulo": "especificos",
+    "questoes": 12,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "lt-1-1",
+      "n": "1.1",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Princípios e regras constitucionais aplicáveis ao imposto.",
+      "detalhe": ""
+     },
+     {
+      "id": "lt-1-2",
+      "n": "1.2",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Critérios orientadores.",
+      "detalhe": "1.2.1. Renda e Proventos. Conceito. 1.2.2. Disponibilidade econômica ou jurídica. 1.2.3. Acréscimo patrimonial."
+     },
+     {
+      "id": "lt-1-3",
+      "n": "1.3",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Tributação das Pessoas Físicas.",
+      "detalhe": "1.3.1. Fato Gerador. 1.3.2. Sujeição Passiva. 1.3.3. Base de Cálculo. 1.3.4. Deduções. 1.3.5. Tributação exclusiva. 1.3.6. Sistema de bases correntes. 1.3.7. Recolhimento mensal obrigatório (carnê-leão). 1.3.8. Tributação definitiva. 1.3.9. Ajuste anual."
+     },
+     {
+      "id": "lt-1-4",
+      "n": "1.4",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Tributação das Pessoas Jurídicas.",
+      "detalhe": "1.4.1. Fato Gerador. 1.4.2. Sujeição Passiva. 1.4.3. Base de Cálculo. 1.4.4. Despesas dedutíveis e indedutíveis. 1.4.5. Lucro Real. 1.4.6. Lucro Presumido. 1.4.7. Lucro Arbitrado. 1.4.8. Lucros, rendimentos e ganhos de capital obtidos no exterior. 1.4.9. Preços de transferência. 1.4.10. Investimentos em sociedades coligadas e controladas avaliados pelo método do patrimônio líquido. 1.4.11. Reorganizações societárias. 1.4.12. Tributação na fonte. 1.4.13. Regime de caixa e regime de competência. 1.4.14. Apuração."
+     },
+     {
+      "id": "lt-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Contribuição Social sobre o Lucro Líquido.",
+      "detalhe": "2.1. Princípios e regras constitucionais aplicáveis à contribuição. 2.2. Fato Gerador. 2.3. Sujeição Passiva. 2.4. Base de Cálculo. 2.5. Apuração."
+     },
+     {
+      "id": "lt-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Contribuições Sociais.",
+      "detalhe": "3.1. Princípios e regras constitucionais aplicáveis às contribuições sociais. 3.2. Contribuição para o PIS/Pasep e Contribuição para o Financiamento da Seguridade Social – COFINS. 3.2.1. Princípios e regras constitucionais aplicáveis às contribuições. 3.2.2. Regime de apuração cumulativa. 3.2.2.1. Fato Gerador. 3.2.2.2. Sujeição Passiva. 3.2.2.3. Base de Cálculo. 3.2.2.4. Apuração. 3.2.3. Regime de apuração não cumulativa. 3.2.3.1. Fato Gerador. 3.2.3.2. Sujeição Passiva. 3.2.3.3. Créditos. 3.2.3.4. Base de Cálculo. 3.2.3.5. Apuração."
+     },
+     {
+      "id": "lt-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Imposto sobre Produtos Industrializados.",
+      "detalhe": "4.1. Princípios e regras constitucionais aplicáveis ao imposto. 4.2. Fato Gerador. 4.3. Sujeição Passiva. 4.4. Base de Cálculo. 4.5. Apuração."
+     },
+     {
+      "id": "lt-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários.",
+      "detalhe": "5.1. Princípios e regras constitucionais aplicáveis ao imposto. 5.2. Fato Gerador. 5.3. Sujeição Passiva. 5.4. Base de Cálculo. 5.5. Apuração."
+     },
+     {
+      "id": "lt-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Imposto sobre a Propriedade Territorial Rural.",
+      "detalhe": "6.1. Princípios e regras constitucionais aplicáveis ao imposto. 6.2. Fato Gerador. 6.3. Sujeição Passiva. 6.4. Base de Cálculo. 6.5. Apuração."
+     },
+     {
+      "id": "lt-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Contribuição de Intervenção no Domínio Econômico incidente sobre a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível.",
+      "detalhe": "7.1. Princípios e regras constitucionais aplicáveis à contribuição. 7.2. Fato Gerador. 7.3. Sujeição Passiva. 7.4. Base de Cálculo. 7.5. Apuração."
+     },
+     {
+      "id": "lt-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Contribuição Social sobre Bens e Serviços nas Operações sobre Bens e Serviços.",
+      "detalhe": "8.1. Princípios e regras constitucionais aplicáveis à contribuição. 8.2. Hipóteses de Incidência. 8.3. Imunidades. 8.4. Fato Gerador. 8.5. Local da operação. 8.6. Base de Cálculo. 8.7. Alíquotas. 8.8. Sujeição passiva. 8.9. Modalidades de extinção dos débitos. 8.10. Pagamento indevido ou a maior. 8.11. Ressarcimento. 8.12. Regimes de Apuração. 8.13. Não Cumulatividade. 8.14. Devolução e Cancelamento. 8.15. Correção do valor do débito. 8.16. Bens e Serviços de uso ou consumo pessoal."
+     },
+     {
+      "id": "lt-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Imposto Seletivo.",
+      "detalhe": "9.1. Princípios e regras constitucionais aplicáveis ao imposto. 9.2. Fato Gerador. 9.3. Sujeição Passiva. 9.4. Base de Cálculo. 9.5. Apuração."
+     },
+     {
+      "id": "lt-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Simples Nacional.",
+      "detalhe": "10.1. Definição de Microempresa e Empresa de Pequeno Porte. 10.2. Inscrição e Baixa. 10.3. Tributos e Contribuições. 10.3.1. Instituição e Abrangência. 10.3.2. Vedações ao ingresso. 10.3.3. Alíquotas e Base de Cálculo. 10.3.4. Recolhimento dos tributos devidos. 10.3.5. Repasse da arrecadação. 10.3.6. Créditos. 10.3.7. Obrigações Fiscais Acessórias. 10.3.8. Exclusão. 10.3.9. Fiscalização. 10.3.10. Omissão de receita. 10.3.11. Acréscimos legais. 10.3.12. Processo Administrativo. 10.3.13. Processo Judicial."
+     }
+    ]
+   },
+   {
+    "id": "ci",
+    "nome": "Comércio Internacional",
+    "modulo": "especificos",
+    "questoes": 12,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "ci-1-1",
+      "n": "1.1",
+      "grupo": "Fundamentos Econômicos do Comércio Internacional.",
+      "titulo": "Principais Teorias do Comércio Internacional.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-1-2",
+      "n": "1.2",
+      "grupo": "Fundamentos Econômicos do Comércio Internacional.",
+      "titulo": "Política Econômica em Economias Abertas.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-1-3",
+      "n": "1.3",
+      "grupo": "Fundamentos Econômicos do Comércio Internacional.",
+      "titulo": "Mercados Internacionais.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-1-4",
+      "n": "1.4",
+      "grupo": "Fundamentos Econômicos do Comércio Internacional.",
+      "titulo": "Balanço de Pagamentos.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-1-5",
+      "n": "1.5",
+      "grupo": "Fundamentos Econômicos do Comércio Internacional.",
+      "titulo": "Evolução do Sistema Monetário Internacional.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-2-1",
+      "n": "2.1",
+      "grupo": "Fundamentos Normativos do Comércio Internacional.",
+      "titulo": "Conceitos Básicos de Comércio Internacional.",
+      "detalhe": "2.1.1. GATT. 2.1.2. Protecionismo. 2.1.3. Barreiras Comerciais e Desenvolvimento."
+     },
+     {
+      "id": "ci-2-2",
+      "n": "2.2",
+      "grupo": "Fundamentos Normativos do Comércio Internacional.",
+      "titulo": "Integração Econômica.",
+      "detalhe": "2.2.1. Zona de Preferência Tarifária, Área de Livre Comércio e União Aduaneira. 2.2.2. Exemplos de Acordos de Integração Econômica na América Latina. 2.2.3. Mercosul. 2.2.3.1. Estrutura Institucional, Composição e Objetivos. 2.2.3.2. Tratado de Assunção para a Constituição de um Mercado Comum. 2.2.3.3. Protocolo de Ouro Preto (Adicional ao Tratado de Assunção sobre a Estrutura Institucional do Mercosul). 2.2.3.4. Protocolo de Olivos para a Solução de Controvérsias no Mercosul. 2.2.3.5. Tarifa Externa Comum. 2.2.3.6. Regime de Origem do Mercosul. 2.2.4. Acordo entre Mercosul e União Europeia."
+     },
+     {
+      "id": "ci-2-3",
+      "n": "2.3",
+      "grupo": "Fundamentos Normativos do Comércio Internacional.",
+      "titulo": "Acordos no Âmbito da OMC.",
+      "detalhe": "2.3.1. Acordo Constitutivo da OMC. 2.3.2. Acordo Geral sobre Tarifas e Comércio – 1994. 2.3.3. Acordo sobre Barreiras Técnicas ao Comércio. 2.3.4. Acordo sobre a Implementação do Artigo VI do Acordo Geral – Antidumping. 2.3.5. Acordo sobre a Implementação do Artigo VII do Acordo Geral – Valoração Aduaneira. 2.3.6. Acordo sobre Inspeção Pré-embarque. 2.3.7. Acordo sobre Regras de Origem. 2.3.8. Acordo sobre Procedimentos para o Licenciamento de Importações. 2.3.9. Acordo sobre Subsídios e Medidas Compensatórias. 2.3.10. Acordo de Salvaguardas. 2.3.11. Acordo sobre Facilitação de Comércio. 2.3.12. Desafios Institucionais Contemporâneos da OMC."
+     },
+     {
+      "id": "ci-2-4",
+      "n": "2.4",
+      "grupo": "Fundamentos Normativos do Comércio Internacional.",
+      "titulo": "Acordos e Instrumentos no Âmbito da OMA.",
+      "detalhe": "2.4.1. Classificação de Mercadorias no Sistema Harmonizado. 2.4.2. Convenção de Quioto Revisada. 2.4.3. Marco SAFE."
+     },
+     {
+      "id": "ci-3-1",
+      "n": "3.1",
+      "grupo": "Políticas de Comércio Exterior e Tratamento Administrativo.",
+      "titulo": "Políticas de Comércio Exterior do Brasil.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-3-2",
+      "n": "3.2",
+      "grupo": "Políticas de Comércio Exterior e Tratamento Administrativo.",
+      "titulo": "Órgãos Nacionais Intervenientes do Comércio Exterior do Brasil.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-3-3",
+      "n": "3.3",
+      "grupo": "Políticas de Comércio Exterior e Tratamento Administrativo.",
+      "titulo": "Aspectos Administrativos na Exportação e Importação.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-1",
+      "n": "4.1",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Pagamentos Internacionais e Mercado de Câmbio Brasileiro.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-2",
+      "n": "4.2",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Fatores e Determinação da Taxa de Câmbio.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-3",
+      "n": "4.3",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Modalidades ou Métodos de Pagamento.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-4",
+      "n": "4.4",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Comissão de Agentes.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-5",
+      "n": "4.5",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Disponibilidades no Exterior.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-6",
+      "n": "4.6",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Pagamentos Usados na Exportação e na Importação.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-4-7",
+      "n": "4.7",
+      "grupo": "Câmbio, Pagamento e Seguros no Comércio Internacional.",
+      "titulo": "Seguros Internacionais.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-5-1",
+      "n": "5.1",
+      "grupo": "Logística Internacional.",
+      "titulo": "Sistema de Transporte Internacional.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-5-2",
+      "n": "5.2",
+      "grupo": "Logística Internacional.",
+      "titulo": "Termos Comerciais Internacionais – Incoterms.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-5-3",
+      "n": "5.3",
+      "grupo": "Logística Internacional.",
+      "titulo": "Tipos de Carga.",
+      "detalhe": ""
+     },
+     {
+      "id": "ci-5-4",
+      "n": "5.4",
+      "grupo": "Logística Internacional.",
+      "titulo": "Operadores Logísticos Internacionais.",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "la",
+    "nome": "Legislação Aduaneira",
+    "modulo": "especificos",
+    "questoes": 12,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "la-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Jurisdição Aduaneira.",
+      "detalhe": "1.1. Território Aduaneiro. 1.2. Locais e Recintos Alfandegados. 1.3. Sujeitos de Comércio Exterior. 1.3.1. Administração Aduaneira. 1.3.2. Órgãos Públicos Intervenientes no Comércio Exterior. 1.3.3. Pessoas Intervenientes no Comércio Exterior. 1.3.4. Coordenação e Cooperação dos Sujeitos de Comércio Exterior."
+     },
+     {
+      "id": "la-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Controle Aduaneiro de Veículos.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Controle Aduaneiro de Mercadorias.",
+      "detalhe": "3.1. Despacho Aduaneiro. 3.1.1. Despacho Aduaneiro de Importação. 3.1.2. Despacho Aduaneiro de Exportação. 3.1.3. Novos Procedimentos de Importação e Exportação - Portal Único de Comércio Exterior. 3.1.4. Casos Especiais. 3.1.5. Auditorias Posteriores à Liberação. 3.2. Normas Especiais. 3.2.1. Abandono de Mercadoria. 3.2.2. Mercadorias Presumidas Idênticas. 3.2.3. Tráfego Postal. 3.2.4. Mercadoria de Importação não Autorizada."
+     },
+     {
+      "id": "la-4-1",
+      "n": "4.1",
+      "grupo": "Regimes Aduaneiros Especiais e Aplicados em Áreas Especiais.",
+      "titulo": "Regimes Aduaneiros Especiais.",
+      "detalhe": "4.1.1. Trânsito Aduaneiro. 4.1.2. Regimes de Permanência Temporária. 4.1.2.1. Admissão Temporária. 4.1.2.2. Exportação Temporária. 4.1.3. Regimes de Depósito Aduaneiro. 4.1.3.1. Entreposto Aduaneiro. 4.1.3.2. Depósito Especial. 4.1.3.3. Depósito Afiançado. 4.1.3.4. Depósito Franco. 4.1.3.5. Depósito Alfandegado Certificado. 4.1.3.6. Loja Franca. 4.1.3.7. Entreposto Industrial da Zona Franca de Manaus. 4.1.4. Regimes de Aperfeiçoamento. 4.1.4.1. Drawback Suspensão. 4.1.4.2. Regime de Entreposto Aduaneiro sob Controle Aduaneiro Informatizado – Recof. 4.1.4.3. Admissão Temporária para Aperfeiçoamento Ativo. 4.1.4.4. Exportação Temporária para Aperfeiçoamento Passivo. 4.1.5. Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e Lavra das Jazidas de Petróleo e Gás Natural – Repetro."
+     },
+     {
+      "id": "la-4-2",
+      "n": "4.2",
+      "grupo": "Regimes Aduaneiros Especiais e Aplicados em Áreas Especiais.",
+      "titulo": "Regimes Aduaneiros Aplicados em Áreas Especiais.",
+      "detalhe": "4.2.1. Zona Franca de Manaus. 4.2.2. Áreas de Livre Comércio. 4.2.3. Zonas de Processamento de Exportação (ZPE)."
+     },
+     {
+      "id": "la-5-1",
+      "n": "5.1",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Imposto de Importação.",
+      "detalhe": "5.1.1. Incidência e Fato Gerador. 5.1.2. Sujeição Passiva. 5.1.3. Cálculo e Pagamento. 5.1.4. Imunidades, Isenções e Reduções."
+     },
+     {
+      "id": "la-5-2",
+      "n": "5.2",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Imposto de Exportação.",
+      "detalhe": "5.2.1. Incidência e Fato Gerador. 5.2.2. Sujeição Passiva. 5.2.3. Cálculo e Pagamento. 5.2.4. Isenções e Incentivos Fiscais na Exportação."
+     },
+     {
+      "id": "la-5-3",
+      "n": "5.3",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Demais Tributos nas Operações de Comércio Exterior.",
+      "detalhe": "5.3.1. Imposto sobre Produtos Industrializados Vinculados à Importação. 5.3.1.1. Incidência e Fato Gerador. 5.3.1.2. Sujeição Passiva. 5.3.1.3. Cálculo e Pagamento. 5.3.1.4. Imunidades, Isenções e Suspensões. 5.3.1.5. Impactos da Reforma Tributária. 5.3.2. Imposto Seletivo Vinculado à Importação. 5.3.2.1. Incidência e Fato Gerador. 5.3.2.2. Sujeição Passiva. 5.3.2.3. Cálculo e Pagamento. 5.3.2.4. Isenções. 5.3.3. Contribuição Social sobre Bens e Serviços na Importação e na Exportação. 5.3.3.1. Contribuição Social sobre Bens e Serviços na Importação. 5.3.3.1.1. Incidência e Fato Gerador. 5.3.3.1.2. Sujeição Passiva. 5.3.3.1.3. Cálculo e Pagamento. 5.3.3.1.4. Isenções. 5.3.3.1.5. Regimes Aduaneiros Especiais, Zonas de Processamento de Exportação (ZPE) e Bens de Capital. 5.3.3.2. Contribuição Social sobre Bens e Serviços na Exportação. 5.3.4. Contribuição de Intervenção no Domínio Econômico – Combustíveis na Importação (CIDE-Combustíveis Importação). 5.3.4.1. Incidência e Fato Gerador. 5.3.4.2. Sujeição Passiva. 5.3.4.3. Cálculo e Pagamento. 5.3.4.4. Isenções. 5.3.5. Adicional ao Frete para Renovação da Marinha Mercante (AFRMM). 5.3.5.1. Incidência e Fato Gerador. 5.3.5.2. Sujeição Passiva. 5.3.5.3. Cálculo e Pagamento. 5.3.5.4. Isenções. 5.3.6. Taxa de Utilização do Siscomex. 5.3.7. Taxa de Utilização do Mercante."
+     },
+     {
+      "id": "la-5-4",
+      "n": "5.4",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Regimes de Tributação Diferenciada.",
+      "detalhe": "5.4.1. Regime de Tributação Especial (RTE). 5.4.2. Regime de Tributação Simplificada (RTS). 5.4.3. Regime de Tributação Unificada (RTU). 5.4.4. Tributação das Mercadorias não Identificadas."
+     },
+     {
+      "id": "la-5-5",
+      "n": "5.5",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Extravio e Acréscimo.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-5-6",
+      "n": "5.6",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Restituição e Compensação.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Infrações e Penalidades Aduaneiras.",
+      "detalhe": "6.1. Definição de Infração e Aplicação e Graduação das Penalidades. 6.2. Denúncia Espontânea e Autorregularização. 6.3. Penalidade de Perdimento de Mercadoria, de Veículo e de Moeda. 6.4. Multas. 6.5. Sanções Administrativas. 6.6. Relevação de Penalidades. 6.7. Representação Fiscal para Fins Penais. 6.8. Infrações Praticadas pelos Órgãos da Administração Pública."
+     },
+     {
+      "id": "la-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Decadência e Prescrição em Matéria Aduaneira.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Processos e Procedimentos Administrativos Específicos da Área Aduaneira.",
+      "detalhe": "8.1. Processo de Determinação e Exigência de Salvaguardas. 8.2. Processo de Perdimento. 8.3. Processo de Aplicação de Penalidade pelo Transporte Rodoviário de Mercadoria Sujeita à Pena de Perdimento. 8.4. Processo de Aplicação de Sanções Administrativas aos Intervenientes nas Operações de Comércio Exterior. 8.5. Processos de Aplicação e de Exigências dos Direitos Antidumping e Compensatórios. 8.6. Processos de Consulta em Matéria Aduaneira. 8.7. Procedimentos de Verificação de Origem não Preferencial."
+     },
+     {
+      "id": "la-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Atividades Relacionadas aos Serviços Aduaneiros.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Programas de Conformidade na Área Aduaneira.",
+      "detalhe": "10.1. Operador Econômico Autorizado (OEA). 10.2. Programa Remessa Conforme (PRC)."
+     }
+    ]
+   }
+  ],
+  "atrfb": [
+   {
+    "id": "lp",
+    "nome": "Língua Portuguesa",
+    "modulo": "basicos",
+    "questoes": 10,
+    "observacao": "os conteúdos deste programa serão abordados sob a perspectiva textual, considerando-se sua função na organização, na compreensão e na construção dos sentidos dos textos, sem ênfase em nomenclaturas, classificações ou exceções gramaticais descontextualizadas.",
+    "itens": [
+     {
+      "id": "lp-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Compreensão e interpretação de textos de gêneros variados.",
+      "detalhe": ""
+     },
+     {
+      "id": "lp-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Tipos ou modos de organização textual.",
+      "detalhe": "2.1. Narração. 2.2. Descrição. 2.3. Argumentação."
+     },
+     {
+      "id": "lp-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Organização e estruturação do texto.",
+      "detalhe": "3.1. Coerência e coesão textual. 3.1.1. Referenciação, substituição e repetição. 3.1.2. Emprego de conectores e relações de sentido por eles estabelecidas. 3.1.3. Encadeamento e progressão das ideias no texto."
+     },
+     {
+      "id": "lp-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Semântica.",
+      "detalhe": "4.1. Significado e emprego de palavras e expressões no contexto. 4.2. Sinonímia, antonímia e polissemia. 4.3. Sentido literal e figurado."
+     },
+     {
+      "id": "lp-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Morfologia.",
+      "detalhe": "5.1. Reconhecimento, emprego e sentido das classes de palavras. 5.2. Processos de formação e flexão de palavras. 5.3. Emprego de tempos e modos verbais."
+     },
+     {
+      "id": "lp-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Sintaxe.",
+      "detalhe": "6.1. Frase, oração e período. 6.2. Termos da oração. 6.3. Relações de coordenação e subordinação. 6.4. Concordância nominal e verbal. 6.5. Transitividade verbal e regência nominal e verbal. 6.6. Colocação dos pronomes átonos."
+     },
+     {
+      "id": "lp-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Ortografia e acentuação gráfica.",
+      "detalhe": "7.1. Ortografia. 7.2. Acentuação gráfica."
+     },
+     {
+      "id": "lp-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Emprego do sinal indicativo de crase.",
+      "detalhe": ""
+     },
+     {
+      "id": "lp-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Pontuação.",
+      "detalhe": "9.1. Emprego dos sinais de pontuação. 9.2. Efeitos de sentido decorrentes da pontuação."
+     },
+     {
+      "id": "lp-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Reescrita de frases, períodos e parágrafos.",
+      "detalhe": "10.1. Substituição de palavras e trechos. 10.2. Deslocamento e reorganização de estruturas. 10.3. Paralelismo. 10.4. Preservação e alteração de sentidos."
+     },
+     {
+      "id": "lp-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Variação linguística.",
+      "detalhe": "11.1. Níveis de formalidade. 11.2. Adequação à norma-padrão."
+     }
+    ]
+   },
+   {
+    "id": "li",
+    "nome": "Língua Inglesa",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "os conhecimentos de vocabulário e de estruturas gramaticais serão avaliados de forma contextualizada, em função de sua contribuição para a compreensão e a construção dos sentidos dos textos.",
+    "itens": [
+     {
+      "id": "li-1-1",
+      "n": "1.1",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Vocabulário e estruturas gramaticais relevantes à construção dos sentidos do texto.",
+      "detalhe": ""
+     },
+     {
+      "id": "li-1-2",
+      "n": "1.2",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Identificação de ideias principais e secundárias.",
+      "detalhe": ""
+     },
+     {
+      "id": "li-1-3",
+      "n": "1.3",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Identificação de informações explícitas e implícitas e realização de inferências.",
+      "detalhe": ""
+     },
+     {
+      "id": "li-1-4",
+      "n": "1.4",
+      "grupo": "Compreensão e interpretação de textos em língua inglesa.",
+      "titulo": "Relações entre informações e ideias apresentadas em um mesmo texto ou em textos distintos.",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "rlm",
+    "nome": "Raciocínio Lógico-Matemático e Estatística",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "rlm-1-1",
+      "n": "1.1",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Lógica.",
+      "detalhe": "1.1.1. Proposições. 1.1.2. Conectivos. 1.1.3. Equivalências lógicas. 1.1.4. Quantificadores. 1.1.5. Predicados."
+     },
+     {
+      "id": "rlm-1-2",
+      "n": "1.2",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Conjuntos e suas operações.",
+      "detalhe": "1.2.1. Diagramas."
+     },
+     {
+      "id": "rlm-1-3",
+      "n": "1.3",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Números inteiros, racionais e reais, suas operações, porcentagem e juros.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-4",
+      "n": "1.4",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Proporcionalidade direta e inversa.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-5",
+      "n": "1.5",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Medidas.",
+      "detalhe": "1.5.1. Comprimento. 1.5.2. Área. 1.5.3. Volume. 1.5.4. Massa. 1.5.5. Tempo."
+     },
+     {
+      "id": "rlm-1-6",
+      "n": "1.6",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios.",
+      "detalhe": "1.6.1. Dedução de novas informações das relações fornecidas. 1.6.2. Avaliação das condições usadas para estabelecer a estrutura das relações fornecidas."
+     },
+     {
+      "id": "rlm-1-7",
+      "n": "1.7",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Compreensão e análise da lógica de uma situação, utilizando as funções intelectuais.",
+      "detalhe": "1.7.1. Raciocínio verbal. 1.7.2. Raciocínio matemático. 1.7.3. Raciocínio sequencial. 1.7.4. Orientação espacial. 1.7.5. Orientação temporal. 1.7.6. Formação de conceitos. 1.7.7. Discriminação de elementos."
+     },
+     {
+      "id": "rlm-1-8",
+      "n": "1.8",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Compreensão de dados apresentados em gráficos e tabelas.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-9",
+      "n": "1.9",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Raciocínio lógico envolvendo problemas aritméticos, geométricos e matriciais.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-10",
+      "n": "1.10",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Problemas de contagem e noções de probabilidade.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-1-11",
+      "n": "1.11",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Geometria básica.",
+      "detalhe": "1.11.1. Ângulos. 1.11.2. Triângulos. 1.11.3. Polígonos. 1.11.4. Distâncias. 1.11.5. Proporcionalidade. 1.11.6. Perímetro. 1.11.7. Área."
+     },
+     {
+      "id": "rlm-1-12",
+      "n": "1.12",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Plano cartesiano.",
+      "detalhe": "1.12.1. Sistema de coordenadas. 1.12.2. Distância."
+     },
+     {
+      "id": "rlm-1-13",
+      "n": "1.13",
+      "grupo": "Raciocínio Lógico-Matemático.",
+      "titulo": "Problemas de lógica e raciocínio.",
+      "detalhe": ""
+     },
+     {
+      "id": "rlm-2-1",
+      "n": "2.1",
+      "grupo": "Estatística.",
+      "titulo": "Estatística descritiva.",
+      "detalhe": "2.1.1. Tabelas. 2.1.2. Gráficos. 2.1.3. Medidas de tendência central. 2.1.4. Dispersão. 2.1.5. Posição."
+     },
+     {
+      "id": "rlm-2-2",
+      "n": "2.2",
+      "grupo": "Estatística.",
+      "titulo": "Probabilidade.",
+      "detalhe": "2.2.1. Probabilidade condicional. 2.2.2. Independência. 2.2.3. Teorema de Bayes. 2.2.4. Distribuições de probabilidade. 2.2.4.1. Binomial. 2.2.4.2. Poisson. 2.2.4.3. Normal. 2.2.4.4. Exponencial."
+     },
+     {
+      "id": "rlm-2-3",
+      "n": "2.3",
+      "grupo": "Estatística.",
+      "titulo": "Inferência estatística.",
+      "detalhe": "2.3.1. Amostragem. 2.3.2. Estimação pontual. 2.3.3. Estimação intervalar. 2.3.4. Testes de hipóteses. 2.3.5. Valor-p. 2.3.6. Poder do teste."
+     },
+     {
+      "id": "rlm-2-4",
+      "n": "2.4",
+      "grupo": "Estatística.",
+      "titulo": "Correlação e regressão.",
+      "detalhe": "2.4.1. Correlação. 2.4.2. Regressão linear simples. 2.4.3. Regressão linear múltipla. 2.4.4. Regressão logística."
+     }
+    ]
+   },
+   {
+    "id": "dcon",
+    "nome": "Direito Constitucional",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dcon-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Teoria Geral do Estado.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Os Poderes do Estado e as respectivas funções.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Teoria geral da Constituição.",
+      "detalhe": "3.1. Conceito. 3.2. Origens. 3.3. Conteúdo e elementos. 3.4. Estrutura. 3.5. Classificação. 3.6. Hermenêutica e interpretação constitucional."
+     },
+     {
+      "id": "dcon-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Supremacia da Constituição.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Aplicabilidade e eficácia das normas constitucionais.",
+      "detalhe": "5.1. Normas de eficácia plena, contida e limitada. 5.2. Normas programáticas."
+     },
+     {
+      "id": "dcon-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Poder constituinte.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Os princípios constitucionais.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Controle de constitucionalidade.",
+      "detalhe": "8.1. Conceito, espécies e modelos de controle de constitucionalidade. 8.2. Inconstitucionalidade por ação e por omissão. 8.3. Controle difuso e controle concentrado. 8.4. Competência dos tribunais. 8.5. Efeitos das decisões no controle de constitucionalidade."
+     },
+     {
+      "id": "dcon-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Emenda, reforma e revisão constitucional.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Hierarquia das normas jurídicas.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Dos princípios fundamentais da Constituição da República Federativa do Brasil.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Dos direitos e garantias fundamentais.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Da organização político-administrativa do Estado: União, Estados, Distrito Federal e Municípios.",
+      "detalhe": "13.1. Repartição constitucional de competências. 13.2. Da Administração Pública: princípios e disposições gerais. 13.3. Dos servidores públicos."
+     },
+     {
+      "id": "dcon-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "A organização dos Poderes.",
+      "detalhe": "14.1. O Poder Legislativo. 14.1.1. A fiscalização contábil, financeira e orçamentária. 14.1.2. Controle externo e sistemas de controle interno. 14.1.3. Tribunal de Contas da União. 14.1.4. Processo legislativo. 14.2. O Poder Executivo. 14.2.1. O Presidente e o Vice-Presidente da República. 14.2.2. As atribuições do Presidente da República. 14.2.3. A responsabilidade do Presidente da República. 14.2.4. Os Ministros de Estado. 14.3. O Poder Judiciário. 14.3.1. Disposições gerais. 14.3.2. O Supremo Tribunal Federal. 14.3.3. O Superior Tribunal de Justiça. 14.3.4. Os Tribunais Regionais Federais e os Juízes Federais."
+     },
+     {
+      "id": "dcon-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Funções essenciais à Justiça: Ministério Público, Advocacia Pública, Advocacia e Defensoria Pública.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "A defesa do Estado e das instituições democráticas.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Da tributação e do orçamento.",
+      "detalhe": "17.1. Sistema Tributário Nacional. 17.1.1. Disposições gerais. 17.1.2. Repartição das receitas tributárias. 17.2. Das finanças públicas. 17.2.1. Do orçamento."
+     },
+     {
+      "id": "dcon-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Da ordem econômica e financeira.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Da ordem social.",
+      "detalhe": ""
+     },
+     {
+      "id": "dcon-20",
+      "n": "20",
+      "grupo": "",
+      "titulo": "Das disposições constitucionais gerais e do Ato das Disposições Constitucionais Transitórias (ADCT).",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "dadm",
+    "nome": "Direito Administrativo",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dadm-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Administração pública: princípios básicos.",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Poderes administrativos.",
+      "detalhe": "2.1. Poder hierárquico. 2.2. Poder disciplinar. 2.3. Poder regulamentar. 2.4. Poder de polícia. 2.5. Uso e abuso do poder."
+     },
+     {
+      "id": "dadm-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Ato administrativo.",
+      "detalhe": "3.1. Conceito, requisitos e atributos. 3.2. Anulação, revogação e convalidação. 3.3. Discricionariedade e vinculação."
+     },
+     {
+      "id": "dadm-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Organização administrativa.",
+      "detalhe": "4.1. Administração direta e indireta. 4.2. Administração centralizada e descentralizada. 4.2.1. Autarquias. 4.2.2. Fundações. 4.2.3. Empresas públicas. 4.2.4. Sociedades de economia mista."
+     },
+     {
+      "id": "dadm-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Consórcios públicos (Lei nº 11.107/2005).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Órgãos públicos.",
+      "detalhe": "6.1. Conceito. 6.2. Natureza. 6.3. Classificação."
+     },
+     {
+      "id": "dadm-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Servidores públicos.",
+      "detalhe": "7.1. Cargo. 7.2. Emprego público. 7.3. Função pública."
+     },
+     {
+      "id": "dadm-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Regime Jurídico dos Servidores Públicos Civis da União (Lei nº 8.112/1990).",
+      "detalhe": "8.1. Disposições preliminares. 8.1.1. Provimento. 8.1.2. Vacância. 8.1.3. Remoção. 8.1.4. Redistribuição. 8.1.5. Substituição. 8.2. Direitos e vantagens. 8.2.1. Vencimento. 8.2.2. Remuneração. 8.2.3. Vantagens. 8.2.4. Férias. 8.2.5. Licenças. 8.2.6. Afastamentos. 8.2.7. Direito de petição. 8.3. Regime disciplinar. 8.3.1. Deveres e proibições. 8.3.2. Acumulação. 8.3.3. Responsabilidades. 8.3.4. Penalidades. 8.4. Processo administrativo disciplinar."
+     },
+     {
+      "id": "dadm-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Processo administrativo (Lei nº 9.784/1999).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Controle e responsabilização da administração.",
+      "detalhe": "10.1. Controle administrativo. 10.2. Controle judicial. 10.3. Controle legislativo."
+     },
+     {
+      "id": "dadm-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Responsabilidade extracontratual do Estado.",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Improbidade Administrativa (Lei nº 8.429/1992).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Lei de Licitações e Contratos da Administração Pública (Lei nº 14.133/2021).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Serviços públicos.",
+      "detalhe": "14.1. Disposições Preliminares. 14.1.1. Conceito. 14.1.2. Pressupostos constitucionais. 14.1.3. Regime jurídico. 14.1.4. Princípios do serviço público. 14.1.5. Usuário. 14.1.6. Titularidade. 14.2. Delegação de serviço público. 14.2.1. Autorização. 14.2.2. Permissão. 14.2.3. Concessão."
+     },
+     {
+      "id": "dadm-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Bens públicos.",
+      "detalhe": "15.1. Disposições Preliminares. 15.1.1. Regime jurídico. 15.1.2. Classificação. 15.1.3. Administração. 15.1.4. Aquisição. 15.1.5. Alienação. 15.2. Utilização por terceiros. 15.2.1. Autorização de uso. 15.2.2. Permissão de uso. 15.2.3. Concessão de uso. 15.2.4. Concessão de direito real de uso. 15.2.5. Cessão de uso."
+     },
+     {
+      "id": "dadm-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "Intervenção do Estado na propriedade.",
+      "detalhe": "16.1. Desapropriação. 16.2. Servidão administrativa. 16.3. Tombamento. 16.4. Requisição administrativa. 16.5. Ocupação temporária. 16.6. Limitação administrativa."
+     },
+     {
+      "id": "dadm-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Terceiro Setor.",
+      "detalhe": "17.1. Entes paraestatais."
+     },
+     {
+      "id": "dadm-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Lei Geral de Proteção de Dados Pessoais (Lei nº 13.709/2018).",
+      "detalhe": ""
+     },
+     {
+      "id": "dadm-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Lei de Acesso à Informação (Lei nº 12.527/2011).",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "agp",
+    "nome": "Administração Geral e Pública e Finanças Públicas",
+    "modulo": "basicos",
+    "questoes": 8,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "agp-1-1",
+      "n": "1.1",
+      "grupo": "Administração Geral.",
+      "titulo": "Fundamentos da Administração e das Organizações.",
+      "detalhe": "1.1.1. Abordagem clássica. 1.1.2. Abordagem burocrática. 1.1.3. Abordagem das relações humanas. 1.1.4. Abordagem sistêmica. 1.1.5. Abordagem contingencial."
+     },
+     {
+      "id": "agp-1-2",
+      "n": "1.2",
+      "grupo": "Administração Geral.",
+      "titulo": "Funções da administração.",
+      "detalhe": "1.2.1. Planejamento. 1.2.2. Organização. 1.2.3. Direção. 1.2.4. Controle."
+     },
+     {
+      "id": "agp-1-3",
+      "n": "1.3",
+      "grupo": "Administração Geral.",
+      "titulo": "Níveis de planejamento.",
+      "detalhe": "1.3.1. Planejamento estratégico. 1.3.2. Planejamento tático. 1.3.3. Planejamento operacional."
+     },
+     {
+      "id": "agp-1-4",
+      "n": "1.4",
+      "grupo": "Administração Geral.",
+      "titulo": "Comportamento Organizacional e Gestão de Pessoas.",
+      "detalhe": "1.4.1. Comportamento organizacional. 1.4.1.1. Cultura organizacional. 1.4.1.2. Motivação. 1.4.1.3. Liderança. 1.4.1.4. Comunicação organizacional. 1.4.1.5. Trabalho em equipe. 1.4.1.6. Gestão de conflitos e negociação. 1.4.2. Gestão de pessoas. 1.4.2.1. Planejamento da força de trabalho. 1.4.2.2. Gestão por competências. 1.4.2.3. Gestão do desempenho."
+     },
+     {
+      "id": "agp-1-5",
+      "n": "1.5",
+      "grupo": "Administração Geral.",
+      "titulo": "Gestão Organizacional.",
+      "detalhe": "1.5.1. Gestão por resultados. 1.5.1.1. Objetivos e metas. 1.5.1.2. Indicadores de desempenho. 1.5.1.3. Monitoramento e avaliação de resultados. 1.5.2. Gestão de processos. 1.5.2.1. Abordagem por processos. 1.5.2.2. Mapeamento e análise de processos. 1.5.2.3. Racionalização e melhoria de processos. 1.5.2.4. Gerenciamento de Processos de Negócio (Business Process Management – BPM). 1.5.3. Gestão de projetos. 1.5.3.1. Ciclo de vida de projetos. 1.5.3.2. Planejamento, execução, monitoramento e encerramento de projetos. 1.5.4. Gestão de riscos. 1.5.4.1. Identificação de riscos. 1.5.4.2. Avaliação de riscos. 1.5.4.3. Tratamento de riscos. 1.5.4.4. Monitoramento de riscos."
+     },
+     {
+      "id": "agp-2-1",
+      "n": "2.1",
+      "grupo": "Administração Pública.",
+      "titulo": "Administração e Governança Públicas.",
+      "detalhe": "2.1.1. Evolução da Administração Pública. 2.1.1.1. Modelo patrimonial. 2.1.1.2. Modelo burocrático. 2.1.1.3. Modelo gerencial. 2.1.2. Nova Gestão Pública (New Public Management – NPM). 2.1.3. Governança e gestão públicas. 2.1.3.1. Conceitos, distinções e relações. 2.1.3.2. Funções da governança pública: avaliar, direcionar e monitorar. 2.1.3.3. Mecanismos de governança pública: liderança, estratégia e controle. 2.1.3.4. Entregas, resultados e geração de valor público. 2.1.4. Transparência, accountability, participação e controle social."
+     },
+     {
+      "id": "agp-2-2",
+      "n": "2.2",
+      "grupo": "Administração Pública.",
+      "titulo": "Governo Digital, Serviços Públicos e Inovação.",
+      "detalhe": "2.2.1. Princípios e diretrizes do governo digital e da eficiência pública. 2.2.2. Transformação digital e integração de serviços e canais de atendimento. 2.2.3. Prestação de serviços públicos com foco no usuário. 2.2.3.1. Simplificação e acessibilidade. 2.2.3.2. Experiência e satisfação dos usuários. 2.2.4. Inovação e transformação de processos e serviços públicos. 2.2.4.1. Redesenho e melhoria de processos e serviços. 2.2.4.2. Incorporação de tecnologias aos processos de trabalho."
+     },
+     {
+      "id": "agp-2-3",
+      "n": "2.3",
+      "grupo": "Administração Pública.",
+      "titulo": "Ciclo de políticas públicas.",
+      "detalhe": "2.3.1. Formação da agenda. 2.3.2. Formulação. 2.3.3. Implementação. 2.3.4. Monitoramento. 2.3.5. Avaliação."
+     },
+     {
+      "id": "agp-3-1",
+      "n": "3.1",
+      "grupo": "Finanças Públicas.",
+      "titulo": "Funções econômicas do Estado.",
+      "detalhe": "3.1.1. Função alocativa. 3.1.2. Função distributiva. 3.1.3. Função estabilizadora."
+     },
+     {
+      "id": "agp-3-2",
+      "n": "3.2",
+      "grupo": "Finanças Públicas.",
+      "titulo": "Financiamento da atuação estatal.",
+      "detalhe": "3.2.1. Ingressos e receitas públicos: conceitos, distinções e classificações fundamentais. 3.2.2. Fontes tributárias e não tributárias de financiamento público. 3.2.3. Tributação como instrumento de financiamento do Estado e de atuação econômica e social"
+     }
+    ]
+   },
+   {
+    "id": "fd",
+    "nome": "Fluência em Dados",
+    "modulo": "basicos",
+    "questoes": 10,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "fd-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Conceitos.",
+      "detalhe": "1.1. Atributos. 1.2. Métricas. 1.3. Transformação de dados."
+     },
+     {
+      "id": "fd-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Análise de Dados.",
+      "detalhe": "2.1. Conceitos de analytics. 2.2. Agrupamentos. 2.3. Tendências. 2.4. Projeções."
+     },
+     {
+      "id": "fd-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Visualização de dados.",
+      "detalhe": "3.1. Microsoft Fabric. 3.2. Bibliotecas de visualização de dados para Python, R e JavaScript."
+     },
+     {
+      "id": "fd-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Governança de Dados.",
+      "detalhe": "4.1. Conceitos. 4.2. Papéis. 4.3. Tipos: centralizada, compartilhada e federada."
+     },
+     {
+      "id": "fd-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Qualidade de Dados.",
+      "detalhe": "5.1. Conceitos. 5.2. Dimensões."
+     },
+     {
+      "id": "fd-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Versionamento de códigos.",
+      "detalhe": "6.1. Ferramentas. 6.2. Comandos."
+     },
+     {
+      "id": "fd-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Linguagens de programação.",
+      "detalhe": "7.1. SQL. 7.2. Python. 7.3. R."
+     },
+     {
+      "id": "fd-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Bancos de dados.",
+      "detalhe": "8.1. Bancos de dados relacionais. 8.2. Bancos de dados não relacionais. 8.3. Modelagem de dados. 8.4. Principais SGBDs relacionais. 8.5. Principais SGBDs não relacionais (NoSQL)."
+     },
+     {
+      "id": "fd-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Big Data.",
+      "detalhe": "9.1. Soluções para Big Data. 9.2. Big Data em relação a outras disciplinas. 9.3. Arquitetura de Big Data. 9.4. Modelos de entrega e distribuição de serviços de Big Data."
+     },
+     {
+      "id": "fd-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Computação em nuvens.",
+      "detalhe": "10.1. Plataformas de computação em nuvem para Big Data."
+     },
+     {
+      "id": "fd-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Ciência de dados.",
+      "detalhe": "11.1. Importância da informação. 11.2. Ciclo de vida do processo de ciência de dados. 11.3. Papéis dos envolvidos em projetos de ciência de dados."
+     },
+     {
+      "id": "fd-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Inteligência Artificial.",
+      "detalhe": "12.1. Conceitos e aplicações de inteligência artificial e de aprendizado de máquina."
+     },
+     {
+      "id": "fd-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Inteligência artificial generativa.",
+      "detalhe": "13.1. Modelos de linguagem de grande escala (LLMs). 13.2. Capacidades e limitações. 13.3. Erro probabilístico, alucinação e viés algorítmico. 13.4. Conceitos básicos de engenharia de prompts e de verificação de resultados gerados."
+     },
+     {
+      "id": "fd-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Ética, riscos e governança da inteligência artificial.",
+      "detalhe": "14.1. Transparência e explicabilidade. 14.2. Mitigação de vieses. 14.3. Supervisão humana e responsabilidade decisória do agente público. 14.4. Proteção de dados pessoais e protegidos por sigilo legal em sistemas de inteligência artificial. 14.5. Política de Inteligência Artificial no âmbito da Secretaria Especial da Receita Federal do Brasil (Portaria RFB nº 647/2026)."
+     },
+     {
+      "id": "fd-15",
+      "n": "15",
+      "grupo": "",
+      "titulo": "Processamento de linguagem natural.",
+      "detalhe": ""
+     },
+     {
+      "id": "fd-16",
+      "n": "16",
+      "grupo": "",
+      "titulo": "Segurança da informação aplicada à fluência em dados.",
+      "detalhe": "16.1. Conceitos fundamentais de confidencialidade, integridade, disponibilidade e autenticidade. 16.2. Classificação da informação. 16.3. Privacidade e proteção de dados. 16.4. Controle de acesso. 16.5. Principais riscos em projetos orientados por dados: vazamento, alteração indevida, acesso não autorizado, perda de dados e uso inadequado. 16.6. Compartilhamento seguro de arquivos, pastas, dashboards e relatórios."
+     },
+     {
+      "id": "fd-17",
+      "n": "17",
+      "grupo": "",
+      "titulo": "Criptografia e proteção técnica básica.",
+      "detalhe": "17.1. Noções de criptografia em repouso e em trânsito. 17.2. HTTPS, VPN e armazenamento criptografado."
+     },
+     {
+      "id": "fd-18",
+      "n": "18",
+      "grupo": "",
+      "titulo": "Riscos humanos e engenharia social: phishing, smishing, golpes por e-mail e mensagens falsas.",
+      "detalhe": "18.1. Manipulação para obtenção de dados."
+     },
+     {
+      "id": "fd-19",
+      "n": "19",
+      "grupo": "",
+      "titulo": "Segurança em dados usados por IA e automação.",
+      "detalhe": "19.1. Riscos ao inserir dados sensíveis em ferramentas de IA e vazamento de informações em prompts. 19.2. Cuidados com bases usadas para treinamento, teste e validação."
+     }
+    ]
+   },
+   {
+    "id": "cont",
+    "nome": "Contabilidade Geral",
+    "modulo": "especificos",
+    "questoes": 16,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "cont-1-1",
+      "n": "1.1",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Patrimônio: componentes patrimoniais, ativo, passivo e situação líquida. Equação fundamental do patrimônio.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-2",
+      "n": "1.2",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Características fundamentais e de melhoria da informação contábil.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-3",
+      "n": "1.3",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Entidade que Reporta versus Pessoa Jurídica.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-4",
+      "n": "1.4",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Ativos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-5",
+      "n": "1.5",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Passivos: conceitos, estrutura, classificações, contas, processos de avaliação, registros contábeis e evidenciações.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-1-6",
+      "n": "1.6",
+      "grupo": "Estrutura Conceitual para Elaboração e Divulgação de Relatório Contábil-Financeiro aprovado pelo Conselho Federal de Contabilidade (Normas Brasileiras de Contabilidade – Técnicas Gerais (NBC TG)).",
+      "titulo": "Patrimônio líquido: capital social, adiantamentos para aumento de capital, ajustes de avaliação patrimonial, ações em tesouraria, prejuízos acumulados, reservas de capital e de lucros, cálculos, constituição, utilização, reversão, registros contábeis e formas de evidenciação.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Fatos contábeis e respectivas variações patrimoniais.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Sistema de contas, contas patrimoniais, de resultado e plano de contas.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Escrituração: conceito e métodos, partidas dobradas, lançamento contábil, rotina, fórmulas, processos de escrituração.",
+      "detalhe": "4.1. Livros Contábeis Obrigatórios, SPED Contábil."
+     },
+     {
+      "id": "cont-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Balancete de verificação: conceito, forma, apresentação, finalidade, elaboração.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Provisões, Passivos Contingentes e Ativos Contingentes (NBC TG 25).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Tratamento das Depreciações, amortização e exaustão, conceitos, determinação da vida útil, forma de cálculo e registros (NBC TG 27 (R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Operações financeiras ativas e passivas, tratamento contábil e cálculo das variações monetárias, das receitas e despesas financeiras, empréstimos e financiamentos: apropriação de principal, juros transcorridos e a transcorrer e tratamento técnico dos ajustes a valor presente.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Despesas antecipadas e receitas antecipadas.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Folha de pagamentos: cálculos, tratamento de encargos e contabilização.",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-11",
+      "n": "11",
+      "grupo": "",
+      "titulo": "Operações com mercadorias, fatores que alteram valores de compra e venda, forma de registro e apuração do custo das mercadorias ou dos serviços vendidos (NBC TG 16 (R2)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-12",
+      "n": "12",
+      "grupo": "",
+      "titulo": "Ativos Intangíveis, conceito, apropriação, forma de avaliação e registros contábeis (NBC TG 04(R4)).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-13",
+      "n": "13",
+      "grupo": "",
+      "titulo": "Apuração do Resultado, incorporação e distribuição do resultado, compensação de prejuízos, tratamento dos dividendos e juros sobre capital próprio, transferência do lucro líquido para reservas, forma de cálculo, utilização e reversão de Reservas (Lei n. 6.404/76 e NBC).",
+      "detalhe": ""
+     },
+     {
+      "id": "cont-14",
+      "n": "14",
+      "grupo": "",
+      "titulo": "Demonstrações Contábeis, obrigatoriedade de apresentação e elaboração (Lei n. 6.404/76 e NBC).",
+      "detalhe": "14.1. Balanço Patrimonial: obrigatoriedade, apresentação, conteúdo dos grupos e subgrupos. 14.2. Demonstração do Resultado do Exercício: estrutura, evidenciação, características e elaboração. 14.3. Demonstração do Resultado Abrangente: conceito, conteúdo e forma de apresentação. 14.4. Demonstração de Mutações do Patrimônio Líquido: conceito, conteúdo e forma de apresentação. 14.5. Demonstração do Fluxo de Caixa: obrigatoriedade, conceito, métodos de elaboração e forma de apresentação. 14.6. Demonstração do Valor Adicionado: conceito, forma de apresentação e elaboração."
+     }
+    ]
+   },
+   {
+    "id": "dt",
+    "nome": "Direito Tributário e Previdenciário",
+    "modulo": "especificos",
+    "questoes": 20,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "dt-1-1",
+      "n": "1.1",
+      "grupo": "Direito Tributário.",
+      "titulo": "Competência tributária.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-2",
+      "n": "1.2",
+      "grupo": "Direito Tributário.",
+      "titulo": "Limitações constitucionais ao poder de tributar.",
+      "detalhe": "1.2.1. Imunidades. 1.2.2. Princípios constitucionais tributários."
+     },
+     {
+      "id": "dt-1-3",
+      "n": "1.3",
+      "grupo": "Direito Tributário.",
+      "titulo": "Tributos: conceito, espécies, elementos e classificação.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-4",
+      "n": "1.4",
+      "grupo": "Direito Tributário.",
+      "titulo": "Tributos de competência da União.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-5",
+      "n": "1.5",
+      "grupo": "Direito Tributário.",
+      "titulo": "Tributos de competência dos Estados e do Distrito Federal.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-6",
+      "n": "1.6",
+      "grupo": "Direito Tributário.",
+      "titulo": "Tributos de competência dos Municípios.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-7",
+      "n": "1.7",
+      "grupo": "Direito Tributário.",
+      "titulo": "Legislação tributária.",
+      "detalhe": "1.7.1. Fontes do Direito Tributário. 1.7.2. Vigência da legislação tributária. 1.7.3. Aplicação da legislação tributária. 1.7.4. Interpretação e integração da legislação tributária."
+     },
+     {
+      "id": "dt-1-8",
+      "n": "1.8",
+      "grupo": "Direito Tributário.",
+      "titulo": "Obrigação tributária principal e acessória.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-9",
+      "n": "1.9",
+      "grupo": "Direito Tributário.",
+      "titulo": "Fato gerador da obrigação tributária.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-10",
+      "n": "1.10",
+      "grupo": "Direito Tributário.",
+      "titulo": "Sujeição ativa e passiva.",
+      "detalhe": "1.10.1. Solidariedade. 1.10.2. Capacidade tributária."
+     },
+     {
+      "id": "dt-1-11",
+      "n": "1.11",
+      "grupo": "Direito Tributário.",
+      "titulo": "Domicílio tributário.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-12",
+      "n": "1.12",
+      "grupo": "Direito Tributário.",
+      "titulo": "Responsabilidade tributária.",
+      "detalhe": "1.12.1. Conceito. 1.12.2. Responsabilidade dos sucessores. 1.12.3. Responsabilidade de terceiros. 1.12.4. Responsabilidade por infrações. 1.12.5. Substituição tributária."
+     },
+     {
+      "id": "dt-1-13",
+      "n": "1.13",
+      "grupo": "Direito Tributário.",
+      "titulo": "Crédito tributário.",
+      "detalhe": "1.13.1. Conceito. 1.13.2. Constituição do crédito tributário. 1.13.3. Lançamento. 1.13.3.1. Modalidades de lançamento. 1.13.3.2. Hipóteses de alteração do lançamento. 1.13.4. Suspensão da exigibilidade do crédito tributário. 1.13.4.1. Modalidades. 1.13.5. Extinção do crédito tributário. 1.13.5.1. Modalidades. 1.13.6. Exclusão do crédito tributário. 1.13.6.1. Modalidades."
+     },
+     {
+      "id": "dt-1-14",
+      "n": "1.14",
+      "grupo": "Direito Tributário.",
+      "titulo": "Pagamento indevido, repetição do indébito e compensação.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-15",
+      "n": "1.15",
+      "grupo": "Direito Tributário.",
+      "titulo": "Garantias e privilégios do crédito tributário.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-16",
+      "n": "1.16",
+      "grupo": "Direito Tributário.",
+      "titulo": "Administração tributária.",
+      "detalhe": "1.16.1. Fiscalização. 1.16.2. Dívida ativa. 1.16.3. Certidões negativas."
+     },
+     {
+      "id": "dt-1-17",
+      "n": "1.17",
+      "grupo": "Direito Tributário.",
+      "titulo": "Sigilo fiscal.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-18",
+      "n": "1.18",
+      "grupo": "Direito Tributário.",
+      "titulo": "Código de Defesa do Contribuinte (Lei Complementar nº 225/2026).",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-1-19",
+      "n": "1.19",
+      "grupo": "Direito Tributário.",
+      "titulo": "Processo Administrativo Fiscal (Decreto nº 70.235/1972).",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2-1",
+      "n": "2.1",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Aspectos teóricos e conceituais da Seguridade Social e Previdência Social.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2-2",
+      "n": "2.2",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Seguridade Social.",
+      "detalhe": "2.2.1. Origem e evolução legislativa no Brasil. 2.2.2. Conceituação e distinções: saúde, previdência e assistência. 2.2.3. Organização e princípios constitucionais."
+     },
+     {
+      "id": "dt-2-3",
+      "n": "2.3",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Legislação previdenciária.",
+      "detalhe": "2.3.1. Conteúdo, fontes e autonomia. 2.3.2. Aplicação das normas previdenciárias. 2.3.2.1. Vigência, hierarquia, interpretação, integração e eficácia das normas. 2.3.2.2. Direito intertemporal, direito adquirido, expectativa de direito e proteção da confiança. 2.3.3. Orientação dos tribunais superiores."
+     },
+     {
+      "id": "dt-2-4",
+      "n": "2.4",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Previdência Social: modelos, noções sobre Regime Geral, Regimes Próprios, Regimes Especiais e Previdência Complementar.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2-5",
+      "n": "2.5",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Regime Geral de Previdência Social.",
+      "detalhe": "2.5.1. Princípios e objetivos. 2.5.2. O Conselho Nacional de Previdência Social (CNPS). 2.5.3. Organização da Seguridade Social e Plano de Custeio (Lei nº 8.212/1991). 2.5.4. Relação Jurídica de Previdência Social. 2.5.4.1. Filiação e inscrição. 2.5.4.2. Período de carência. 2.5.5. Segurados obrigatórios. 2.5.6. Conceito, características e abrangência de: empregado, empregado doméstico, empresário, contribuinte individual, equiparado ao contribuinte individual, microempreendedor individual (MEI), trabalhador avulso e segurado especial e segurado facultativo. 2.5.7. Qualidade de segurado: manutenção e perda. 2.5.7.1. Período de graça. 2.5.8. Dependentes: conceito, características, filiação e inscrição."
+     },
+     {
+      "id": "dt-2-6",
+      "n": "2.6",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Trabalhadores excluídos do Regime Geral.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2-7",
+      "n": "2.7",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Empresa e empregador doméstico: conceito previdenciário.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2-8",
+      "n": "2.8",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Financiamento da seguridade social.",
+      "detalhe": "2.8.1. Fontes de custeio. 2.8.1.1. Contribuições sociais: natureza e espécies. 2.8.2. Receitas da União. 2.8.3. Receitas das contribuições sociais: dos segurados, das empresas, do empregador doméstico, do produtor rural, do clube de futebol profissional, de concursos de prognósticos e de outras fontes. 2.8.4. Prescrição e decadência. 2.8.5. Salário de contribuição. 2.8.5.1. Conceito. 2.8.5.2. Parcelas integrantes e parcelas não integrantes. 2.8.5.3. Limites mínimo e máximo. 2.8.5.4. Salário-base: enquadramento, fracionamento, progressão e regressão. 2.8.5.5. Proporcionalidade. 2.8.5.6. Reajustamento. 2.8.6. Arrecadação e recolhimento das contribuições destinadas à seguridade social. 2.8.6.1. Obrigações da empresa e demais contribuintes. 2.8.6.2. Prazo de recolhimento."
+     },
+     {
+      "id": "dt-2-9",
+      "n": "2.9",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Responsabilidade solidária: conceito, natureza jurídica e características.",
+      "detalhe": "2.9.1. Aplicação na construção civil, na cessão de mão de obra e em grupo econômico."
+     },
+     {
+      "id": "dt-2-10",
+      "n": "2.10",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Isenções e parcelamentos de contribuições: requisitos, manutenção e perda.",
+      "detalhe": ""
+     },
+     {
+      "id": "dt-2-11",
+      "n": "2.11",
+      "grupo": "Direito Previdenciário.",
+      "titulo": "Ilícito tributário: ilícito administrativo tributário, infrações à legislação previdenciária, ilícito penal previdenciário, crimes contra a seguridade social.",
+      "detalhe": ""
+     }
+    ]
+   },
+   {
+    "id": "lt",
+    "nome": "Legislação Tributária",
+    "modulo": "especificos",
+    "questoes": 22,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "lt-1-1",
+      "n": "1.1",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Princípios e regras constitucionais aplicáveis ao imposto.",
+      "detalhe": ""
+     },
+     {
+      "id": "lt-1-2",
+      "n": "1.2",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Critérios orientadores.",
+      "detalhe": "1.2.1. Renda e Proventos. Conceito. 1.2.2. Disponibilidade econômica ou jurídica. 1.2.3. Acréscimo patrimonial."
+     },
+     {
+      "id": "lt-1-3",
+      "n": "1.3",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Tributação das Pessoas Físicas.",
+      "detalhe": "1.3.1. Fato Gerador. 1.3.2. Sujeição Passiva. 1.3.3. Base de Cálculo. 1.3.4. Deduções. 1.3.5. Tributação exclusiva. 1.3.6. Sistema de bases correntes. 1.3.7. Recolhimento mensal obrigatório (carnê-leão). 1.3.8. Tributação definitiva. 1.3.9. Ajuste anual."
+     },
+     {
+      "id": "lt-1-4",
+      "n": "1.4",
+      "grupo": "Imposto sobre a Renda e Proventos de Qualquer Natureza.",
+      "titulo": "Tributação das Pessoas Jurídicas.",
+      "detalhe": "1.4.1. Fato Gerador. 1.4.2. Sujeição Passiva. 1.4.3. Base de Cálculo. 1.4.4. Despesas dedutíveis e indedutíveis. 1.4.5. Lucro Real. 1.4.6. Lucro Presumido. 1.4.7. Lucro Arbitrado. 1.4.8. Lucros, rendimentos e ganhos de capital obtidos no exterior. 1.4.9. Preços de transferência. 1.4.10. Investimentos em sociedades coligadas e controladas avaliados pelo método do patrimônio líquido. 1.4.11. Reorganizações societárias. 1.4.12. Tributação na fonte. 1.4.13. Regime de caixa e regime de competência. 1.4.14. Apuração."
+     },
+     {
+      "id": "lt-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Contribuição Social sobre o Lucro Líquido.",
+      "detalhe": "2.1. Princípios e regras constitucionais aplicáveis à contribuição. 2.2. Fato Gerador. 2.3. Sujeição Passiva. 2.4. Base de Cálculo. 2.5. Apuração."
+     },
+     {
+      "id": "lt-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Contribuições Sociais.",
+      "detalhe": "3.1. Princípios e regras constitucionais aplicáveis às contribuições sociais. 3.2. Contribuição para o PIS/Pasep e Contribuição para o Financiamento da Seguridade Social – COFINS. 3.2.1. Princípios e regras constitucionais aplicáveis às contribuições. 3.2.2. Regime de apuração cumulativa. 3.2.2.1. Fato Gerador. 3.2.2.2. Sujeição Passiva. 3.2.2.3. Base de Cálculo. 3.2.2.4. Apuração. 3.2.3. Regime de apuração não cumulativa. 3.2.3.1. Fato Gerador. 3.2.3.2. Sujeição Passiva. 3.2.3.3. Créditos. 3.2.3.4. Base de Cálculo. 3.2.3.5. Apuração."
+     },
+     {
+      "id": "lt-4",
+      "n": "4",
+      "grupo": "",
+      "titulo": "Imposto sobre Produtos Industrializados.",
+      "detalhe": "4.1. Princípios e regras constitucionais aplicáveis ao imposto. 4.2. Fato Gerador. 4.3. Sujeição Passiva. 4.4. Base de Cálculo. 4.5. Apuração."
+     },
+     {
+      "id": "lt-5",
+      "n": "5",
+      "grupo": "",
+      "titulo": "Imposto sobre Operações de Crédito, Câmbio e Seguro, ou relativas a Títulos ou Valores Mobiliários.",
+      "detalhe": "5.1. Princípios e regras constitucionais aplicáveis ao imposto. 5.2. Fato Gerador. 5.3. Sujeição Passiva. 5.4. Base de Cálculo. 5.5. Apuração."
+     },
+     {
+      "id": "lt-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Imposto sobre a Propriedade Territorial Rural.",
+      "detalhe": "6.1. Princípios e regras constitucionais aplicáveis ao imposto. 6.2. Fato Gerador. 6.3. Sujeição Passiva. 6.4. Base de Cálculo. 6.5. Apuração."
+     },
+     {
+      "id": "lt-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Contribuição de Intervenção no Domínio Econômico incidente sobre a comercialização de petróleo e seus derivados, gás natural e seus derivados, e álcool etílico combustível.",
+      "detalhe": "7.1. Princípios e regras constitucionais aplicáveis à contribuição. 7.2. Fato Gerador. 7.3. Sujeição Passiva. 7.4. Base de Cálculo. 7.5. Apuração."
+     },
+     {
+      "id": "lt-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Contribuição Social sobre Bens e Serviços nas Operações sobre Bens e Serviços.",
+      "detalhe": "8.1. Princípios e regras constitucionais aplicáveis à contribuição. 8.2. Hipóteses de Incidência. 8.3. Imunidades. 8.4. Fato Gerador. 8.5. Local da operação. 8.6. Base de Cálculo. 8.7. Alíquotas. 8.8. Sujeição passiva. 8.9. Modalidades de extinção dos débitos. 8.10. Pagamento indevido ou a maior. 8.11. Ressarcimento. 8.12. Regimes de Apuração. 8.13. Não Cumulatividade. 8.14. Devolução e Cancelamento. 8.15. Correção do valor do débito. 8.16. Bens e Serviços de uso ou consumo pessoal."
+     },
+     {
+      "id": "lt-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Imposto Seletivo.",
+      "detalhe": "9.1. Princípios e regras constitucionais aplicáveis ao imposto. 9.2. Fato Gerador. 9.3. Sujeição Passiva. 9.4. Base de Cálculo. 9.5. Apuração."
+     },
+     {
+      "id": "lt-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Simples Nacional.",
+      "detalhe": "10.1. Definição de Microempresa e Empresa de Pequeno Porte. 10.2. Inscrição e Baixa. 10.3. Tributos e Contribuições. 10.3.1. Instituição e Abrangência. 10.3.2. Vedações ao ingresso. 10.3.3. Alíquotas e Base de Cálculo. 10.3.4. Recolhimento dos tributos devidos. 10.3.5. Repasse da arrecadação. 10.3.6. Créditos. 10.3.7. Obrigações Fiscais Acessórias. 10.3.8. Exclusão. 10.3.9. Fiscalização. 10.3.10. Omissão de receita. 10.3.11. Acréscimos legais. 10.3.12. Processo Administrativo. 10.3.13. Processo Judicial."
+     }
+    ]
+   },
+   {
+    "id": "la",
+    "nome": "Legislação Aduaneira",
+    "modulo": "especificos",
+    "questoes": 22,
+    "observacao": "",
+    "itens": [
+     {
+      "id": "la-1",
+      "n": "1",
+      "grupo": "",
+      "titulo": "Jurisdição Aduaneira.",
+      "detalhe": "1.1. Território Aduaneiro. 1.2. Locais e Recintos Alfandegados. 1.3. Sujeitos de Comércio Exterior. 1.3.1. Administração Aduaneira. 1.3.2. Órgãos Públicos Intervenientes no Comércio Exterior. 1.3.3. Pessoas Intervenientes no Comércio Exterior. 1.3.4. Coordenação e Cooperação dos Sujeitos de Comércio Exterior."
+     },
+     {
+      "id": "la-2",
+      "n": "2",
+      "grupo": "",
+      "titulo": "Controle Aduaneiro de Veículos.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-3",
+      "n": "3",
+      "grupo": "",
+      "titulo": "Controle Aduaneiro de Mercadorias.",
+      "detalhe": "3.1. Despacho Aduaneiro. 3.1.1. Despacho Aduaneiro de Importação. 3.1.2. Despacho Aduaneiro de Exportação. 3.1.3. Novos Procedimentos de Importação e Exportação - Portal Único de Comércio Exterior. 3.1.4. Casos Especiais. 3.2. Normas Especiais. 3.2.1. Abandono de Mercadoria. 3.2.2. Mercadorias Presumidas Idênticas. 3.2.3. Tráfego Postal. 3.2.4. Mercadoria de Importação não Autorizada."
+     },
+     {
+      "id": "la-4-1",
+      "n": "4.1",
+      "grupo": "Regimes Aduaneiros Especiais e Aplicados em Áreas Especiais.",
+      "titulo": "Regimes Aduaneiros Especiais.",
+      "detalhe": "4.1.1. Trânsito Aduaneiro. 4.1.2. Regimes de Permanência Temporária. 4.1.2.1. Admissão Temporária. 4.1.2.2. Exportação Temporária. 4.1.3. Regimes de Depósito Aduaneiro. 4.1.3.1. Entreposto Aduaneiro. 4.1.3.2. Depósito Especial. 4.1.3.3. Depósito Afiançado. 4.1.3.4. Depósito Franco. 4.1.3.5. Depósito Alfandegado Certificado. 4.1.3.6. Loja Franca. 4.1.3.7. Entreposto Industrial da Zona Franca de Manaus. 4.1.4. Regimes de Aperfeiçoamento. 4.1.4.1. Drawback Suspensão. 4.1.4.2. Regime de Entreposto Aduaneiro sob Controle Aduaneiro Informatizado – Recof. 4.1.4.3. Admissão Temporária para Aperfeiçoamento Ativo. 4.1.4.4. Exportação Temporária para Aperfeiçoamento Passivo. 4.1.5. Regime Aduaneiro Especial de Exportação e de Importação de Bens Destinados às Atividades de Pesquisa e Lavra das Jazidas de Petróleo e Gás Natural – Repetro."
+     },
+     {
+      "id": "la-4-2",
+      "n": "4.2",
+      "grupo": "Regimes Aduaneiros Especiais e Aplicados em Áreas Especiais.",
+      "titulo": "Regimes Aduaneiros Aplicados em Áreas Especiais.",
+      "detalhe": "4.2.1. Zona Franca de Manaus. 4.2.2. Áreas de Livre Comércio. 4.2.3. Zonas de Processamento de Exportação (ZPE)."
+     },
+     {
+      "id": "la-5-1",
+      "n": "5.1",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Imposto de Importação.",
+      "detalhe": "5.1.1. Incidência e Fato Gerador. 5.1.2. Sujeição Passiva. 5.1.3. Cálculo e Pagamento. 5.1.4. Imunidades, Isenções e Reduções."
+     },
+     {
+      "id": "la-5-2",
+      "n": "5.2",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Imposto de Exportação.",
+      "detalhe": "5.2.1. Incidência e Fato Gerador. 5.2.2. Sujeição Passiva. 5.2.3. Cálculo e Pagamento. 5.2.4. Isenções e Incentivos Fiscais na Exportação."
+     },
+     {
+      "id": "la-5-3",
+      "n": "5.3",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Demais Tributos nas Operações de Comércio Exterior.",
+      "detalhe": "5.3.1. Imposto sobre Produtos Industrializados Vinculados à Importação. 5.3.1.1. Incidência e Fato Gerador. 5.3.1.2. Sujeição Passiva. 5.3.1.3. Cálculo e Pagamento. 5.3.1.4. Imunidades, Isenções e Suspensões. 5.3.1.5. Impactos da Reforma Tributária. 5.3.2. Imposto Seletivo Vinculado à Importação. 5.3.2.1. Incidência e Fato Gerador. 5.3.2.2. Sujeição Passiva. 5.3.2.3. Cálculo e Pagamento. 5.3.2.4. Isenções. 5.3.3. Contribuição Social sobre Bens e Serviços na Importação e na Exportação. 5.3.3.1. Contribuição Social sobre Bens e Serviços na Importação. 5.3.3.1.1. Incidência e Fato Gerador. 5.3.3.1.2. Sujeição Passiva. 5.3.3.1.3. Cálculo e Pagamento. 5.3.3.1.4. Isenções. 5.3.3.1.5. Regimes Aduaneiros Especiais, Zonas de Processamento de Exportação (ZPE) e Bens de Capital. 5.3.3.2. Contribuição Social sobre Bens e Serviços na Exportação. 5.3.4. Contribuição de Intervenção no Domínio Econômico – Combustíveis na Importação (CIDE-Combustíveis Importação). 5.3.4.1. Incidência e Fato Gerador. 5.3.4.2. Sujeição Passiva. 5.3.4.3. Cálculo e Pagamento. 5.3.4.4. Isenções. 5.3.5. Adicional ao Frete para Renovação da Marinha Mercante (AFRMM). 5.3.5.1. Incidência e Fato Gerador. 5.3.5.2. Sujeição Passiva. 5.3.5.3. Cálculo e Pagamento. 5.3.5.4. Isenções. 5.3.6. Taxa de Utilização do Siscomex. 5.3.7. Taxa de Utilização do Mercante."
+     },
+     {
+      "id": "la-5-4",
+      "n": "5.4",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Regimes de Tributação Diferenciada.",
+      "detalhe": "5.4.1. Regime de Tributação Especial (RTE). 5.4.2. Regime de Tributação Simplificada (RTS). 5.4.3. Regime de Tributação Unificada (RTU). 5.4.4. Tributação das Mercadorias não Identificadas."
+     },
+     {
+      "id": "la-5-5",
+      "n": "5.5",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Extravio e Acréscimo.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-5-6",
+      "n": "5.6",
+      "grupo": "Tributos Incidentes sobre as Mercadorias nas Operações de Comércio Exterior.",
+      "titulo": "Restituição e Compensação.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-6",
+      "n": "6",
+      "grupo": "",
+      "titulo": "Noções sobre Infrações e Penalidades Aduaneiras.",
+      "detalhe": "6.1. Definição de Infração e Aplicação e Graduação das Penalidades. 6.2. Denúncia Espontânea e Autorregularização. 6.3. Espécies de Penalidades."
+     },
+     {
+      "id": "la-7",
+      "n": "7",
+      "grupo": "",
+      "titulo": "Noções sobre Processos Administrativos Específicos da Área Aduaneira.",
+      "detalhe": "7.1. Processo de Determinação e Exigência de Salvaguardas. 7.2. Processo de Perdimento. 7.3. Processo de Aplicação de Penalidade pelo Transporte Rodoviário de Mercadoria Sujeita à Pena de Perdimento. 7.4. Processo de Aplicação de Sanções Administrativas aos Intervenientes nas Operações de Comércio Exterior."
+     },
+     {
+      "id": "la-8",
+      "n": "8",
+      "grupo": "",
+      "titulo": "Atividades Relacionadas aos Serviços Aduaneiros.",
+      "detalhe": ""
+     },
+     {
+      "id": "la-9",
+      "n": "9",
+      "grupo": "",
+      "titulo": "Noções sobre Facilitação do Comércio.",
+      "detalhe": "9.1. Acordo sobre Facilitação de Comércio (AFC/OMC). 9.2. Convenção de Quioto Revisada (CQR/OMA)."
+     },
+     {
+      "id": "la-10",
+      "n": "10",
+      "grupo": "",
+      "titulo": "Programas de Conformidade na Área Aduaneira.",
+      "detalhe": "10.1. Operador Econômico Autorizado (OEA). 10.2. Programa Remessa Conforme (PRC)."
+     }
+    ]
+   }
+  ]
+ }
+}

@@ -172,6 +172,28 @@ li.todo::before{content:"";position:absolute;left:-1.4em;top:.35em;width:.9em;he
 .tag.soft{background:transparent;border:1px solid var(--line);color:var(--muted)}
 .btn.vid-main{border-color:var(--accent);color:var(--accent)}
 .hist-list{margin:0;padding-left:1.1em;font-size:.82rem;color:var(--muted)}
+/* missão receita */
+.tag.mb{background:color-mix(in srgb,#0f766e 16%,transparent);color:color-mix(in srgb,#0f766e 75%,var(--ink))}
+.tag.me{background:color-mix(in srgb,#b45309 16%,transparent);color:color-mix(in srgb,#b45309 75%,var(--ink))}
+.tag.mx{background:transparent;border:1px solid var(--line);color:var(--muted)}
+.subnav{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:18px}
+.subnav a{font-size:.85rem;padding:5px 12px;border-radius:999px;border:1px solid var(--line);text-decoration:none;color:var(--muted);background:var(--surface)}
+.subnav a[aria-current="page"]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.alerta{border:1px solid var(--mark);background:color-mix(in srgb,var(--mark) 35%,var(--surface));border-radius:var(--r);padding:12px 16px;margin-bottom:16px}
+.dia{font-family:var(--f-mono);font-size:.78rem;color:var(--muted);min-width:2.6em;display:inline-block}
+.meta-tab{width:100%;border-collapse:collapse;font-size:.88rem}
+.meta-tab td,.meta-tab th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+.meta-tab td.num,.meta-tab th.num{text-align:right}
+.ed-item{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid var(--line)}
+.ed-item:last-child{border-bottom:0}
+.ed-item .tq{display:flex;gap:6px;flex:none}
+.ed-item .tq label{display:inline-flex;align-items:center;gap:3px;font-family:var(--f-mono);font-size:.75rem;border:1px solid var(--line);border-radius:6px;padding:2px 6px;cursor:pointer}
+.ed-item .tq input{accent-color:var(--accent);margin:0}
+.ed-item .tq label:has(input:checked){border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.ed-item .n{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);min-width:2.4em;flex:none;padding-top:2px}
+.ed-item details summary{cursor:pointer;list-style:none}
+.ed-item details summary::-webkit-details-marker{display:none}
+.ed-grupo{font-size:.78rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.05em;margin:12px 0 2px}
 @media (prefers-reduced-motion:no-preference){.bar i{transition:width .4s ease}}
 </style>
 
@@ -183,6 +205,7 @@ li.todo::before{content:"";position:absolute;left:-1.4em;top:.35em;width:.9em;he
   <nav class="tabs" aria-label="Seções">
     <div class="wrap" id="tabs">
       <a href="#inicio" data-v="inicio">Painel</a>
+      <a href="#receita" data-v="receita">Missão Receita</a>
       <a href="#radar" data-v="radar">Radar de editais</a>
       <a href="#cronograma" data-v="cronograma">Cronograma</a>
       <a href="#teoria" data-v="teoria">Teoria</a>
@@ -213,9 +236,10 @@ const $ = (s, el=document) => el.querySelector(s);
 const esc = v => String(v).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 /* ---------- estado e persistência ---------- */
-function novoEstado(){ return {tarefas:{}, aulas:{}, semanaAtual:1, simulados:{}, atualizadoEm:""}; }
+function novoEstado(){ return {tarefas:{}, aulas:{}, semanaAtual:1, simulados:{}, edital:{}, receitaSem:null, atualizadoEm:""}; }
 function normal(e){ const b = novoEstado(); return Object.assign(b, e || {}, {
-  tarefas: Object.assign({}, e && e.tarefas), aulas: Object.assign({}, e && e.aulas), simulados: Object.assign({}, e && e.simulados)}); }
+  tarefas: Object.assign({}, e && e.tarefas), aulas: Object.assign({}, e && e.aulas), simulados: Object.assign({}, e && e.simulados),
+  edital: Object.assign({}, e && e.edital)}); }
 let estado = novoEstado();
 try { const raw = localStorage.getItem(KEY); if (raw) estado = normal(JSON.parse(raw)); } catch(_) {}
 let docRef = null, gravando = false, pendente = false, timer = null;
@@ -309,6 +333,12 @@ function htmlTarefa(t){
 }
 document.addEventListener("change", ev => {
   const el = ev.target;
+  if (el.dataset.ed){
+    const it = Object.assign({}, estado.edital[el.dataset.ed]);
+    if (el.checked) it[el.dataset.k] = 1; else delete it[el.dataset.k];
+    if (Object.keys(it).length) estado.edital[el.dataset.ed] = it; else delete estado.edital[el.dataset.ed];
+    salvar(); render(); return;
+  }
   if (el.dataset.task){ if (el.checked) estado.tarefas[el.dataset.task] = 1; else delete estado.tarefas[el.dataset.task]; salvar(); render(); }
   if (el.dataset.aula){
     const a = estado.aulas[el.dataset.aula] = Object.assign({}, estado.aulas[el.dataset.aula]);
@@ -325,7 +355,7 @@ function vInicio(){
   const estudadas = DADOS.aulas.filter(a => estado.aulas[a.id] && estado.aulas[a.id].estudada).length;
   const tent = Object.values(estado.simulados).flat();
   const media = tent.length ? Math.round(tent.reduce((x, r) => x + r.pct, 0) / tent.length) : null;
-  return `
+  return `${painelMissao()}
   <section class="hero">
     <div class="stack" style="gap:6px">
       <span class="eyebrow">Fase 1 · Fundamentos</span>
@@ -486,6 +516,8 @@ document.addEventListener("click", ev => {
   if (b.dataset.fim) corrigir(b.dataset.fim);
   if (b.dataset.sem){ estado.semanaAtual = Math.min(16, Math.max(1, estado.semanaAtual + Number(b.dataset.sem))); salvar(); render(); }
   if (b.dataset.setsem){ estado.semanaAtual = Number(b.dataset.setsem); salvar(); render(); }
+  if (b.dataset.rsem){ estado.receitaSem = Math.min(RS.length, Math.max(1, semanaVista() + Number(b.dataset.rsem))); if (estado.receitaSem === semanaHoje()) estado.receitaSem = null; salvar(); render(); }
+  if (b.dataset.rsemhoje){ estado.receitaSem = null; salvar(); render(); }
 });
 function corrigir(id){
   const sim = SIMS[id], resp = prova ? prova.resp : {};
@@ -600,12 +632,139 @@ function vDoc(chave, eyebrow){
   return `<section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">${eyebrow}</span><h1>${esc(d.titulo)}</h1></div></section><article class="read doc-wide">${d.html}</article>`;
 }
 
+/* ---------- missão receita 2027 ---------- */
+const R = DADOS.receita, RM = R.materias, RS = R.semanas;
+const ED_ITENS = R.edital.flatMap(d => d.itens.map(i => Object.assign({disc: d.id}, i)));
+const hojeISO = () => { const d = new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
+const diasAte = iso => Math.round((new Date(iso + "T00:00:00") - new Date(hojeISO() + "T00:00:00")) / 864e5);
+const dm = iso => iso.slice(8, 10) + "/" + iso.slice(5, 7);
+function semanaHoje(){ const h = hojeISO(); if (h < RS[0].de) return 1; const s = RS.find(x => h >= x.de && h <= x.ate); return s ? s.n : RS.length; }
+function semanaVista(){ const n = Number(estado.receitaSem); return n >= 1 && n <= RS.length ? n : semanaHoje(); }
+const rTag = mid => { const m = RM[mid]; return `<span class="tag ${m ? (m.modulo === "basicos" ? "mb" : "me") : "mx"}">${esc(m ? m.curto : R.extras[mid])}</span>`; };
+const hTxt = h => h % 1 ? `${Math.floor(h)}h${String(Math.round(h % 1 * 60)).padStart(2, "0")}` : `${h}h`;
+function feitasR(s){ return {f: s.tarefas.filter(t => estado.tarefas[t.id]).length, n: s.tarefas.length}; }
+function pctPlano(){ const l = RS.flatMap(s => s.tarefas), f = l.filter(t => estado.tarefas[t.id]).length; return {f, n: l.length, p: Math.round(100 * f / l.length)}; }
+function cobertura(disc){ const l = disc ? ED_ITENS.filter(i => i.disc === disc) : ED_ITENS;
+  const t = l.filter(i => estado.edital[i.id] && estado.edital[i.id].t).length, q = l.filter(i => estado.edital[i.id] && estado.edital[i.id].q).length;
+  return {t, q, n: l.length, p: Math.round(100 * t / l.length)}; }
+function htmlTarefaR(t){
+  const done = !!estado.tarefas[t.id], links = [];
+  if (t.aula && AULAS[t.aula]) links.push(`<a class="btn sm" href="#aula-${t.aula}">Abrir aula ${esc(t.aula.toUpperCase())}</a>`);
+  (t.videos || []).forEach((v, i) => links.push(`<a class="btn sm${i === 0 ? " vid-main" : ""}" href="${esc(v.url)}" target="_blank" rel="noopener" title="${esc(v.titulo + " · " + v.canal)}">▶ ${esc(v.tipo)} ↗</a>`));
+  if (t.disc) links.push(`<a class="btn sm" href="#receita-discursivas">Tema e espelho da discursiva ${t.disc}</a>`);
+  if (t.edital && t.edital.length) links.push(`<a class="btn sm" href="#receita-edital" title="Marque os itens no edital verticalizado">Edital: ${t.edital.length} ite${t.edital.length > 1 ? "ns" : "m"}</a>`);
+  return `<li class="task${done ? " done" : ""}"><input type="checkbox" id="tk-${t.id}" data-task="${t.id}"${done ? " checked" : ""}>
+    <label for="tk-${t.id}"><span class="dia">${esc(t.d)}</span> ${rTag(t.mat)} <span class="small muted num">${hTxt(t.h)}</span><br><span class="t">${esc(t.txt)}</span>${links.length ? `<div class="links">${links.join("")}</div>` : ""}</label></li>`;
+}
+function subnavR(atual){
+  const it = [["receita", "Semana"], ["receita-plano", "13 semanas"], ["receita-edital", "Edital verticalizado"], ["receita-raiox", "Raio-X do edital"], ["receita-discursivas", "Discursivas"]];
+  return `<nav class="subnav" aria-label="Missão Receita">${it.map(([h, r]) => `<a href="#${h}"${h === atual ? ' aria-current="page"' : ""}>${r}</a>`).join("")}</nav>`;
+}
+function alertaInscricao(){
+  const d = diasAte(R.inscricao_ate);
+  if (d < 0) return "";
+  return `<div class="alerta"><b>Inscrição para Analista-Tributário até ${dm(R.inscricao_ate)}/2027</b>${d <= 30 ? ` (faltam ${d} dia${d === 1 ? "" : "s"})` : ""}. A taxa é de R$ 130 e o pagamento vai até 05/02. Só vale uma inscrição por pessoa: a última paga.
+    <a href="https://conhecimento.fgv.br/concursos/rfb26" target="_blank" rel="noopener">Página do concurso na FGV ↗</a></div>`;
+}
+function heroR(){
+  const d = diasAte(R.prova);
+  const tit = d > 1 ? `Faltam <span class="num">${d}</span> dias para a prova` : d === 1 ? "A prova é amanhã" : d === 0 ? "Hoje é dia de prova" : "Prova realizada";
+  return `<section class="hero"><div class="stack" style="gap:6px"><span class="eyebrow">${esc(R.titulo)}</span><h1>${tit}</h1>
+    <span class="muted">Prova em 21/03/2027 (data provável): manhã das 8h às 12h e tarde das 15h às 19h, horário de Brasília. Banca FGV.</span></div></section>`;
+}
+function painelMetas(){
+  const lin = (rot, meta, min, max, obs) => `<tr><td>${rot}</td><td class="num">${meta}</td><td class="num">${min}</td><td class="num">${max}</td><td class="small muted">${obs}</td></tr>`;
+  return `<section class="panel stack"><h2>Metas e mínimos</h2>
+    <div class="tw" style="margin:0;border:0"><table class="meta-tab"><thead><tr><th>Parte</th><th class="num">Meta</th><th class="num">Mínimo</th><th class="num">Total</th><th></th></tr></thead><tbody>
+      ${lin("Básicas (acertos)", 38, 30, 60, "1 ponto cada")}${lin("Específicas (acertos)", 48, 40, 80, "2 pontos cada")}${lin("Discursiva (pontos)", 20, 15, 30, "Trib. e Prev.")}
+    </tbody></table></div>
+    <p class="small" style="margin:0">Nenhuma disciplina pode ficar com zero acertos. Errar não desconta: <mark>não deixe questão em branco</mark>.</p>
+    <a href="#receita-raiox" class="small">Entenda as regras no Raio-X do edital</a></section>`;
+}
+function painelCobertura(){
+  return `<section class="panel stack"><div class="row" style="justify-content:space-between"><h2>Edital estudado</h2><a href="#receita-edital" class="small">Marcar itens</a></div>
+    <div class="mbars">${R.edital.map(d => { const c = cobertura(d.id), m = RM[d.id];
+      return `<div class="mbar"><span title="${esc(d.nome)}">${esc(m.curto)} <span class="muted small">· ${m.q}q</span></span><div class="bar"><i style="width:${c.p}%"></i></div><span class="num">${c.t}/${c.n}</span></div>`; }).join("")}</div>
+    <span class="small muted">Itens com teoria feita (T). Específicas valem 2 pontos por questão.</span></section>`;
+}
+function vReceita(){
+  const n = semanaVista(), s = RS[n - 1], fs = feitasR(s), pp = pctPlano(), cb = cobertura(), hoje = semanaHoje();
+  return `${heroR()}${subnavR("receita")}${alertaInscricao()}
+  <div class="grid g4" style="margin-bottom:16px">
+    <div class="panel stat"><div class="eyebrow">Semana do plano</div><div class="v">${hoje}/${RS.length}</div><div class="small muted">${dm(RS[hoje - 1].de)} a ${dm(RS[hoje - 1].ate)}</div></div>
+    <div class="panel stat"><div class="eyebrow">Tarefas da semana ${n}</div><div class="v">${fs.f}/${fs.n}</div><div class="bar"><i style="width:${100 * fs.f / fs.n}%"></i></div></div>
+    <div class="panel stat"><div class="eyebrow">Plano completo</div><div class="v">${pp.p}%</div><div class="bar"><i style="width:${pp.p}%"></i></div></div>
+    <div class="panel stat"><div class="eyebrow">Edital com teoria</div><div class="v">${cb.p}%</div><div class="small muted">${cb.t} de ${cb.n} itens · ${cb.q} com questões</div></div>
+  </div>
+  <div class="grid g2">
+    <section class="panel stack">
+      <div class="row" style="justify-content:space-between">
+        <div><h2>Semana ${n} · ${dm(s.de)} a ${dm(s.ate)}</h2><span class="small muted">${esc(s.foco)}</span></div>
+        <div class="weeknav"><button class="btn" data-rsem="-1" ${n === 1 ? "disabled" : ""} aria-label="Semana anterior">‹</button><button class="btn" data-rsem="1" ${n === RS.length ? "disabled" : ""} aria-label="Próxima semana">›</button></div>
+      </div>
+      ${n !== hoje ? `<button class="btn sm" data-rsemhoje="1" style="align-self:flex-start">Voltar para a semana de hoje (${hoje})</button>` : ""}
+      ${s.nota ? `<div class="next small">${esc(s.nota)}</div>` : ""}
+      <ul class="tasks">${s.tarefas.map(htmlTarefaR).join("")}</ul>
+    </section>
+    <div class="stack">${painelMetas()}${painelCobertura()}
+      <section class="panel stack"><h2>Como estudar cada sessão</h2>
+        <ol class="small" style="margin:0;padding-left:1.3em"><li>Teoria curta (30 a 40 min) com a lei seca aberta: CTN, Regulamento Aduaneiro, Lei 8.212.</li><li>Questões da FGV no resto do tempo, filtrando por assunto. Dê prioridade às provas da Receita de 2023.</li><li>Cada erro vai para o caderno de erros, com o artigo da lei.</li><li>Marque T e Q no edital verticalizado.</li></ol></section>
+    </div>
+  </div>`;
+}
+function vReceitaPlano(){
+  const hoje = semanaHoje();
+  return `${heroR()}${subnavR("receita-plano")}${alertaInscricao()}
+  <div class="stack">${RS.map(s => { const fs = feitasR(s), cur = s.n === hoje;
+    return `<details class="week${cur ? " wk-cur" : ""}"${cur ? " open" : ""}>
+      <summary><span class="wk-n">Sem ${String(s.n).padStart(2, "0")}</span><span class="small muted num">${dm(s.de)}–${dm(s.ate)}</span>
+        <span style="flex:1;min-width:0">${esc(s.foco)}</span>${s.tarefas.some(t => t.sim) ? `<span class="tag">Simulado</span>` : ""}${s.tarefas.some(t => t.disc) ? `<span class="tag mx">Discursiva</span>` : ""}
+        <span class="num small muted">${fs.f}/${fs.n}</span></summary>
+      <div class="body">${s.nota ? `<div class="next small" style="margin-top:10px">${esc(s.nota)}</div>` : ""}<ul class="tasks">${s.tarefas.map(htmlTarefaR).join("")}</ul></div></details>`; }).join("")}</div>`;
+}
+function vReceitaEdital(){
+  const cb = cobertura();
+  const bloco = mod => R.edital.filter(d => d.modulo === mod).map(d => { const c = cobertura(d.id), m = RM[d.id]; let grupo = null;
+    return `<section class="panel stack" id="ed-${d.id}"><div class="row" style="justify-content:space-between"><div class="row">${rTag(d.id)}<h2>${esc(d.nome)}</h2></div>
+      <span class="small muted num">${m.q} questões · T ${c.t}/${c.n} · Q ${c.q}/${c.n}</span></div><div class="bar"><i style="width:${c.p}%"></i></div>
+      ${d.observacao ? `<p class="small muted" style="margin:0">Observação do edital: ${esc(d.observacao)}</p>` : ""}
+      <div>${d.itens.map(i => { const st = estado.edital[i.id] || {}, g = i.grupo && i.grupo !== grupo ? (grupo = i.grupo, `<div class="ed-grupo">${esc(i.grupo.replace(/\.$/, ""))}</div>`) : "";
+        const sem = i.semanas.length ? `semana ${i.semanas.join(", ")}` : "revisão";
+        const ck = (k, rot, tit) => `<label title="${tit}"><input type="checkbox" data-ed="${i.id}" data-k="${k}"${st[k] ? " checked" : ""}>${rot}</label>`;
+        return `${g}<div class="ed-item"><div class="tq">${ck("t", "T", "Teoria feita")}${ck("q", "Q", "Questões feitas")}</div><span class="n">${esc(i.n)}</span>
+          <div style="flex:1;min-width:0">${i.detalhe ? `<details><summary>${esc(i.titulo)} <span class="small muted">· ${sem} · ver subitens</span></summary><p class="small muted" style="margin:4px 0 0">${esc(i.detalhe)}</p></details>` : `${esc(i.titulo)} <span class="small muted">· ${sem}</span>`}</div></div>`; }).join("")}</div></section>`; }).join("");
+  return `${heroR()}${subnavR("receita-edital")}
+  <section class="panel stack" style="margin-bottom:16px"><div class="row" style="justify-content:space-between"><h2>Edital verticalizado · Analista-Tributário</h2><span class="num">${cb.t}/${cb.n} com teoria · ${cb.q}/${cb.n} com questões</span></div>
+    <p class="small muted" style="margin:0">Todos os itens do Anexo I do edital, na ordem oficial. Marque <b>T</b> quando terminar a teoria e <b>Q</b> quando tiver feito pelo menos 10 questões do item. "Semana" indica quando o plano estuda o item. <a href="${esc(R.edital_url)}" target="_blank" rel="noopener">Edital oficial (PDF) ↗</a></p></section>
+  <h2 style="margin:8px 0 12px">Conhecimentos básicos · 60 questões · peso 1</h2><div class="stack" style="margin-bottom:24px">${bloco("basicos")}</div>
+  <h2 style="margin:8px 0 12px">Conhecimentos específicos · 80 questões · peso 2</h2><div class="stack">${bloco("especificos")}</div>`;
+}
+function vReceitaDoc(chave){
+  const d = DADOS.docs[chave];
+  return `${heroR()}${subnavR("receita-" + chave)}<article class="read doc-wide">${d.html}</article>`;
+}
+function painelMissao(){
+  const n = semanaHoje(), s = RS[n - 1], fs = feitasR(s), d = diasAte(R.prova);
+  if (d < 0) return "";
+  const prox = s.tarefas.filter(t => !estado.tarefas[t.id]).slice(0, 3);
+  return `<section class="panel stack" style="margin-bottom:20px;border-color:var(--accent)">
+    <div class="row" style="justify-content:space-between"><div><span class="eyebrow">Missão Receita 2027 · Analista-Tributário</span><h2>Faltam <span class="num">${d}</span> dias · semana ${n} de ${RS.length}</h2></div>
+      <a class="btn primary" href="#receita">Abrir a Missão</a></div>
+    <div class="bar"><i style="width:${100 * fs.f / fs.n}%"></i></div>
+    ${prox.length ? `<ul class="tasks">${prox.map(htmlTarefaR).join("")}</ul>` : `<p style="margin:0">Semana ${n} concluída. 👏</p>`}
+    <p class="small muted" style="margin:0">Até a prova, o cronograma da Fase 1 fica em pausa. As aulas de Português, Constitucional, Administrativo e Lógica da Fase 1 já fazem parte do plano da Missão.</p>
+  </section>`;
+}
+
 /* ---------- roteamento ---------- */
 function rota(){
   const h = (location.hash || "#inicio").slice(1);
   if (h.startsWith("aula-")) return {tab:"teoria", html:() => vAula(h.slice(5))};
   if (h.startsWith("fazer-")) return {tab:"simulados", html:() => vFazer(h.slice(6)), prova:true};
   if (h.startsWith("resultado-")) return {tab:"simulados", html:() => vResultado(h.slice(10))};
+  const missao = {"receita": vReceita, "receita-plano": vReceitaPlano, "receita-edital": vReceitaEdital,
+    "receita-raiox": () => vReceitaDoc("raiox"), "receita-discursivas": () => vReceitaDoc("discursivas")};
+  if (missao[h]) return {tab:"receita", html: missao[h]};
   const mapa = {inicio:vInicio, radar:vRadar, cronograma:vCronograma, teoria:vTeoria, simulados:vSimulados, videoaulas:vVideoaulas,
     concursos:() => vDoc("concursos", "Seus alvos"), metodo:() => vDoc("metodo", "Método e fases")};
   return {tab: mapa[h] ? h : "inicio", html: mapa[h] || vInicio};

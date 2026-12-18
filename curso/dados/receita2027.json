@@ -1,0 +1,1295 @@
+{
+ "titulo": "Missão Receita 2027 · Analista-Tributário",
+ "cargo": "atrfb",
+ "prova": "2027-03-21",
+ "inicio": "2026-12-21",
+ "inscricao_ate": "2027-02-04",
+ "videos_verificados_em": "2026-12-18",
+ "materias": {
+  "lp": {
+   "nome": "Língua Portuguesa",
+   "curto": "Português",
+   "modulo": "basicos",
+   "q": 10,
+   "meta": 6
+  },
+  "li": {
+   "nome": "Língua Inglesa",
+   "curto": "Inglês",
+   "modulo": "basicos",
+   "q": 8,
+   "meta": 5
+  },
+  "rlm": {
+   "nome": "Raciocínio Lógico-Matemático e Estatística",
+   "curto": "RLM e Estatística",
+   "modulo": "basicos",
+   "q": 8,
+   "meta": 6
+  },
+  "dcon": {
+   "nome": "Direito Constitucional",
+   "curto": "Constitucional",
+   "modulo": "basicos",
+   "q": 8,
+   "meta": 5
+  },
+  "dadm": {
+   "nome": "Direito Administrativo",
+   "curto": "Administrativo",
+   "modulo": "basicos",
+   "q": 8,
+   "meta": 5
+  },
+  "agp": {
+   "nome": "Administração Geral e Pública e Finanças Públicas",
+   "curto": "Adm. e Finanças",
+   "modulo": "basicos",
+   "q": 8,
+   "meta": 3
+  },
+  "fd": {
+   "nome": "Fluência em Dados",
+   "curto": "Fluência em Dados",
+   "modulo": "basicos",
+   "q": 10,
+   "meta": 8
+  },
+  "cont": {
+   "nome": "Contabilidade Geral",
+   "curto": "Contabilidade",
+   "modulo": "especificos",
+   "q": 16,
+   "meta": 9
+  },
+  "dt": {
+   "nome": "Direito Tributário e Previdenciário",
+   "curto": "Trib. e Prev.",
+   "modulo": "especificos",
+   "q": 20,
+   "meta": 12
+  },
+  "lt": {
+   "nome": "Legislação Tributária",
+   "curto": "Leg. Tributária",
+   "modulo": "especificos",
+   "q": 22,
+   "meta": 13
+  },
+  "la": {
+   "nome": "Legislação Aduaneira",
+   "curto": "Leg. Aduaneira",
+   "modulo": "especificos",
+   "q": 22,
+   "meta": 14
+  }
+ },
+ "extras": {
+  "mix": "Questões",
+  "disc": "Discursiva",
+  "sim": "Simulado",
+  "rev": "Revisão",
+  "adm": "Inscrição e prova"
+ },
+ "semanas": [
+  {
+   "n": 1,
+   "de": "2026-12-21",
+   "ate": "2026-12-27",
+   "foco": "Arrancada: Direito Tributário, Contabilidade e Aduaneira do zero",
+   "nota": "Semana de Natal: se 24 e 25 ficarem tomados, passe as tarefas de quinta e sexta para sábado e domingo. Se tiver direito à isenção da taxa, peça até 05/01.",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Leia o Raio-X do edital (20 min). Depois: competência tributária (CF, arts. 145 a 149; CTN, arts. 6º a 8º)",
+     "edital": [
+      "dt-1-1"
+     ],
+     "videos": [
+      {
+       "id": "JqRy6SkJJH4",
+       "tipo": "Aula principal",
+       "titulo": "Sistema Tributário Nacional em 60 minutos",
+       "canal": "Alessandro Spilborghs"
+      }
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "cont",
+     "txt": "Patrimônio: ativo, passivo, patrimônio líquido e equação fundamental; fatos contábeis",
+     "edital": [
+      "cont-1-1",
+      "cont-2"
+     ],
+     "videos": [
+      {
+       "id": "6b0yn9s8L0k",
+       "tipo": "Aula principal",
+       "titulo": "Contabilidade Introdutória 02 · Patrimônio",
+       "canal": "Marcondes Fortaleza"
+      },
+      {
+       "id": "xBALQ1kLs-M",
+       "tipo": "Reforço",
+       "titulo": "Contas patrimoniais e básico de Balanço Patrimonial",
+       "canal": "Prof. Eugenio Montoto"
+      }
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Limitações ao poder de tributar: legalidade, anterioridade anual e nonagesimal, irretroatividade, isonomia, não confisco (CF, art. 150)",
+     "edital": [
+      "dt-1-2"
+     ],
+     "videos": [
+      {
+       "id": "f_-qU_pStrg",
+       "tipo": "Aula principal",
+       "titulo": "Tributário Esquematizado · Limitações constitucionais ao poder de tributar",
+       "canal": "GEN Jurídico"
+      }
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Jurisdição aduaneira: território aduaneiro, portos, aeroportos e recintos alfandegados, intervenientes (Regulamento Aduaneiro, Decreto 6.759/2009)",
+     "edital": [
+      "la-1"
+     ],
+     "videos": [
+      {
+       "id": "m5Co8z8M1io",
+       "tipo": "Aula principal",
+       "titulo": "Legislação Aduaneira · Aula 1 · Jurisdição aduaneira",
+       "canal": "Professor Tudão"
+      },
+      {
+       "id": "YAsOldDNkbU",
+       "tipo": "Continuação",
+       "titulo": "Legislação Aduaneira · Aula 2 · Alfandegamento",
+       "canal": "Professor Tudão"
+      },
+      {
+       "id": "cQLB8ucE1Bk",
+       "tipo": "Visão geral",
+       "titulo": "Legislação Aduaneira para Receita Federal (AFRFB e ATRFB)",
+       "canal": "Ponto dos Concursos"
+      }
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "lp",
+     "txt": "Compreensão e interpretação de textos (aula PT-01 do curso)",
+     "edital": [
+      "lp-1"
+     ],
+     "aula": "pt-01",
+     "videos_de": "1.pt"
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "cont",
+     "txt": "Contas, plano de contas, escrituração e partidas dobradas + 30 questões FGV de Contabilidade",
+     "edital": [
+      "cont-3",
+      "cont-4"
+     ],
+     "videos": [
+      {
+       "id": "oO9V2DPmOUE",
+       "tipo": "Aula principal",
+       "titulo": "Método das partidas dobradas (aula 01) · Débito e crédito",
+       "canal": "O Amigo da Contabilidade"
+      },
+      {
+       "id": "eol4Xy9SJN0",
+       "tipo": "Reforço",
+       "titulo": "Débito e crédito: entenda de uma vez por todas",
+       "canal": "AIO Contábil"
+      }
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 3.5,
+     "mat": "dt",
+     "txt": "Imunidades (CF, art. 150, VI) + 30 questões FGV de Direito Tributário (competência, princípios, imunidades) + caderno de erros",
+     "edital": [
+      "dt-1-2"
+     ],
+     "videos": [
+      {
+       "id": "a4zvyjlqKns",
+       "tipo": "Reforço",
+       "titulo": "Imunidade vs isenção tributária: diferenças fundamentais",
+       "canal": "Felipe Duque · Concursos"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "de": "2026-12-28",
+   "ate": "2027-01-03",
+   "foco": "Espécies tributárias, Imposto de Renda e operações com mercadorias",
+   "nota": "Semana de Ano-Novo: o domingo pode virar dia leve; mantenha pelo menos as questões de sábado.",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Tributo (CTN, art. 3º) e espécies: impostos, taxas, contribuição de melhoria, empréstimo compulsório e contribuições",
+     "edital": [
+      "dt-1-3"
+     ],
+     "videos": [
+      {
+       "id": "bYhFUPtiM1k",
+       "tipo": "Aula principal",
+       "titulo": "Espécies tributárias: teoria tripartite e pentapartite",
+       "canal": "Direito em Tópicos"
+      },
+      {
+       "id": "y1RacnZFrok",
+       "tipo": "Reforço",
+       "titulo": "Espécies · Contribuições especiais e empréstimos compulsórios",
+       "canal": "Professor Flávio Pedron"
+      },
+      {
+       "id": "W0WI6yzZgxA",
+       "tipo": "Reforço",
+       "titulo": "Impostos, taxas e contribuições de melhoria",
+       "canal": "Professora Camila Miranda"
+      }
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "Imposto de Renda: regras constitucionais, conceito de renda e proventos, disponibilidade econômica ou jurídica, acréscimo patrimonial (CTN, art. 43)",
+     "edital": [
+      "lt-1-1",
+      "lt-1-2"
+     ],
+     "videos": [
+      {
+       "id": "buxeZDWoVdw",
+       "tipo": "Aula principal",
+       "titulo": "Legislação Tributária · Receita Federal · Aula 1 · IR e IPI",
+       "canal": "Professor Tudão"
+      },
+      {
+       "id": "3NwsIYBeOV0",
+       "tipo": "Reforço",
+       "titulo": "Receita do Aprovado · Nível básico · Legislação Tributária",
+       "canal": "Gran Cursos Online"
+      }
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Tributos de cada ente: União, Estados/DF e Municípios (CF, arts. 153 a 156 e 195), incluindo IBS, CBS e Imposto Seletivo da reforma",
+     "edital": [
+      "dt-1-4",
+      "dt-1-5",
+      "dt-1-6"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "fd",
+     "txt": "Bancos de dados relacionais e não relacionais, modelagem e SQL (SELECT, WHERE, JOIN, GROUP BY)",
+     "edital": [
+      "fd-8",
+      "fd-7"
+     ],
+     "videos": [
+      {
+       "id": "RZcLFfQnVpA",
+       "tipo": "Aula principal",
+       "titulo": "Banco de Dados · Modelo relacional",
+       "canal": "Rodrigo Schaeffer"
+      },
+      {
+       "id": "XuEwf7Cw0CY",
+       "tipo": "Reforço",
+       "titulo": "Entendendo bancos de dados relacionais 01/02",
+       "canal": "VFXProducoes"
+      }
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Controle aduaneiro de veículos + leitura do sumário do Regulamento Aduaneiro (para saber onde está cada assunto)",
+     "edital": [
+      "la-2"
+     ],
+     "videos": [
+      {
+       "id": "jVV1wHru2i0",
+       "tipo": "Aula principal",
+       "titulo": "Legislação Aduaneira · Aula 3 · Controle aduaneiro de veículos",
+       "canal": "Professor Tudão"
+      },
+      {
+       "id": "1xsSugIo824",
+       "tipo": "Questões",
+       "titulo": "Controle aduaneiro de veículos esquematizado (com questões de prova)",
+       "canal": "Professor Luiz Miranda"
+      }
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "cont",
+     "txt": "Balancete de verificação; operações com mercadorias e apuração do CMV (inventário periódico e permanente, devoluções, fretes, tributos recuperáveis) + questões",
+     "edital": [
+      "cont-5",
+      "cont-11"
+     ],
+     "videos": [
+      {
+       "id": "WgckZca4aLs",
+       "tipo": "Aula principal",
+       "titulo": "Contabilidade Geral · Operações com mercadorias",
+       "canal": "JC Concursos"
+      },
+      {
+       "id": "wsnWROhC93I",
+       "tipo": "Reforço",
+       "titulo": "Inventário periódico · Cálculo do CMV",
+       "canal": "Jorge Eduardo Scarpin"
+      },
+      {
+       "id": "OvpSA2vFpoU",
+       "tipo": "Reforço",
+       "titulo": "Operações com mercadorias · Inventário permanente",
+       "canal": "Prof. Alípio Reis Firmo Filho"
+      }
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 3.5,
+     "mat": "lt",
+     "txt": "IRPF: fato gerador, contribuintes, base de cálculo, deduções, tributação exclusiva e definitiva, carnê-leão e ajuste anual + 20 questões",
+     "edital": [
+      "lt-1-3"
+     ],
+     "videos": [
+      {
+       "id": "wAv4OYU84KA",
+       "tipo": "Aula principal",
+       "titulo": "Curso gratuito de Imposto de Renda · Principais conceitos de IRPF · Aula 01",
+       "canal": "Diego Braga · Comunidade Contábil"
+      },
+      {
+       "id": "CPTFR_Cj1gM",
+       "tipo": "Questões",
+       "titulo": "Simulado sobre Legislação Tributária · Receita Federal",
+       "canal": "Professor Tudão"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "de": "2027-01-04",
+   "ate": "2027-01-10",
+   "foco": "CTN: legislação e obrigação tributária; despacho aduaneiro; IRPJ",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Legislação tributária: fontes, vigência, aplicação, interpretação e integração (CTN, arts. 96 a 112)",
+     "edital": [
+      "dt-1-7"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Despacho aduaneiro de importação: declaração, canais de parametrização, conferência e desembaraço",
+     "edital": [
+      "la-3"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Obrigação principal e acessória, fato gerador, sujeito ativo e passivo, solidariedade, capacidade e domicílio (CTN, arts. 113 a 127)",
+     "edital": [
+      "dt-1-8",
+      "dt-1-9",
+      "dt-1-10",
+      "dt-1-11"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "dcon",
+     "txt": "Princípios fundamentais e direitos fundamentais (aulas DC-01 e DC-02 do curso)",
+     "edital": [
+      "dcon-11",
+      "dcon-12"
+     ],
+     "aula": "dc-01",
+     "videos_de": "1.dc"
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Despacho de exportação, Portal Único de Comércio Exterior, casos especiais e normas especiais (abandono, mercadorias presumidas idênticas, tráfego postal)",
+     "edital": [
+      "la-3"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "lt",
+     "txt": "IRPJ (parte 1): fato gerador, contribuintes, base de cálculo, lucro real, despesas dedutíveis e indedutíveis + questões",
+     "edital": [
+      "lt-1-4"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 3.5,
+     "mat": "mix",
+     "txt": "40 questões FGV (Tributário 15, Leg. Tributária 15, Aduaneira 10) + revisão da semana + caderno de erros"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "de": "2027-01-11",
+   "ate": "2027-01-17",
+   "foco": "Responsabilidade tributária, Imposto de Importação, IRPJ e CSLL, primeira discursiva",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Responsabilidade tributária: sucessores, terceiros, infrações e substituição tributária (CTN, arts. 128 a 138)",
+     "edital": [
+      "dt-1-12"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Imposto de Importação: fato gerador, contribuintes, base de cálculo (valor aduaneiro), alíquotas (TEC), isenções e reduções",
+     "edital": [
+      "la-5-1"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "rlm",
+     "txt": "Lógica: proposições, conectivos, tabela-verdade, equivalências e negações (aulas RL-01 e RL-02 do curso)",
+     "edital": [
+      "rlm-1-1"
+     ],
+     "aula": "rl-01",
+     "videos_de": "1.rl"
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "IRPJ (parte 2): lucro presumido e arbitrado, tributação na fonte; CSLL",
+     "edital": [
+      "lt-1-4",
+      "lt-2"
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Imposto de Exportação e IPI vinculado à importação",
+     "edital": [
+      "la-5-2",
+      "la-5-3"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "cont",
+     "txt": "Apuração e distribuição do resultado, reservas, dividendos e juros sobre capital próprio; patrimônio líquido (Lei 6.404/1976) + questões",
+     "edital": [
+      "cont-13",
+      "cont-1-6"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 3.5,
+     "mat": "disc",
+     "txt": "Discursiva 1 (responsabilidade tributária, 20 a 30 linhas, 1 hora) + 30 questões mistas + revisão",
+     "disc": 1
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "de": "2027-01-18",
+   "ate": "2027-01-24",
+   "foco": "Crédito tributário, PIS/COFINS e demais tributos na importação",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Crédito tributário: constituição, lançamento (modalidades e alteração) e decadência (CTN, arts. 139 a 150 e 173)",
+     "edital": [
+      "dt-1-13"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "PIS/Pasep e COFINS: regras constitucionais e regime cumulativo",
+     "edital": [
+      "lt-3"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Suspensão, extinção (incluindo prescrição) e exclusão do crédito; pagamento indevido, repetição e compensação (CTN, arts. 151 a 182)",
+     "edital": [
+      "dt-1-13",
+      "dt-1-14"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "dadm",
+     "txt": "Princípios, poderes administrativos e ato administrativo (aula DA-01 do curso)",
+     "edital": [
+      "dadm-1",
+      "dadm-2",
+      "dadm-3"
+     ],
+     "aula": "da-01",
+     "videos_de": "1.da"
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "PIS/COFINS não cumulativo: créditos, base de cálculo e apuração",
+     "edital": [
+      "lt-3"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "la",
+     "txt": "Demais tributos no comércio exterior: Imposto Seletivo, CBS, CIDE-Combustíveis, AFRMM e taxas; regimes RTS, RTE e RTU; extravio, acréscimo, restituição + questões",
+     "edital": [
+      "la-5-3",
+      "la-5-4",
+      "la-5-5",
+      "la-5-6"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 1.5,
+     "mat": "li",
+     "txt": "Inglês: 2 textos de provas FGV com foco em vocabulário de economia e tributação (tax, revenue, customs, income, duty)",
+     "edital": [
+      "li-1-1",
+      "li-1-2",
+      "li-1-3"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 2,
+     "mat": "mix",
+     "txt": "30 questões FGV de específicos + revisão da semana + caderno de erros"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "de": "2027-01-25",
+   "ate": "2027-01-31",
+   "foco": "Fechar o CTN, regimes aduaneiros especiais, IPI e IOF; fazer a inscrição",
+   "nota": "Inscrição para Analista-Tributário no site da FGV até 04/02 (pagamento até 05/02). Só vale uma inscrição: a última paga.",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "adm",
+     "txt": "Fazer a inscrição para Analista-Tributário na FGV (até 04/02) + garantias e privilégios, administração tributária (fiscalização, dívida ativa, certidões) e sigilo fiscal",
+     "edital": [
+      "dt-1-15",
+      "dt-1-16",
+      "dt-1-17"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Regimes aduaneiros especiais (parte 1): trânsito aduaneiro, admissão temporária e exportação temporária",
+     "edital": [
+      "la-4-1"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Processo Administrativo Fiscal (Decreto 70.235/1972) e Código de Defesa do Contribuinte (LC 225/2026)",
+     "edital": [
+      "dt-1-18",
+      "dt-1-19"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "fd",
+     "txt": "Análise e visualização de dados, Python e R, Git; governança e qualidade de dados",
+     "edital": [
+      "fd-1",
+      "fd-2",
+      "fd-3",
+      "fd-4",
+      "fd-5",
+      "fd-6",
+      "fd-7"
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Regimes aduaneiros especiais (parte 2): entreposto, depósitos, loja franca, drawback, Recof e Repetro",
+     "edital": [
+      "la-4-1"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "lt",
+     "txt": "IPI, IOF, ITR e CIDE-Combustíveis + questões",
+     "edital": [
+      "lt-4",
+      "lt-5",
+      "lt-6",
+      "lt-7"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 1.5,
+     "mat": "rlm",
+     "txt": "Raciocínio lógico: conjuntos, medidas, relações entre pessoas e objetos, sequências, gráficos e tabelas, geometria e plano cartesiano",
+     "edital": [
+      "rlm-1-2",
+      "rlm-1-5",
+      "rlm-1-6",
+      "rlm-1-7",
+      "rlm-1-8",
+      "rlm-1-9",
+      "rlm-1-11",
+      "rlm-1-12",
+      "rlm-1-13"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 2,
+     "mat": "disc",
+     "txt": "Discursiva 2 (lançamento e decadência, 1 hora) + 20 questões mistas",
+     "disc": 2
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "de": "2027-02-01",
+   "ate": "2027-02-07",
+   "foco": "Direito Previdenciário, CBS e Contabilidade intermediária",
+   "nota": "Sábado 6 e domingo 7 já são de Carnaval: se tiver tempo livre, some 2 horas de questões de Legislação Tributária.",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Previdenciário (parte 1): seguridade social (saúde, previdência e assistência), princípios, legislação e regimes",
+     "edital": [
+      "dt-2-1",
+      "dt-2-2",
+      "dt-2-3",
+      "dt-2-4"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Áreas especiais: Zona Franca de Manaus, Áreas de Livre Comércio e ZPE",
+     "edital": [
+      "la-4-2"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "RGPS: segurados obrigatórios e facultativos, filiação e inscrição, qualidade de segurado, dependentes; empresa e empregador doméstico",
+     "edital": [
+      "dt-2-5",
+      "dt-2-6",
+      "dt-2-7"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "lp",
+     "txt": "Coesão, conectores, semântica (sentido das palavras no contexto), pontuação e crase no estilo FGV",
+     "edital": [
+      "lp-3",
+      "lp-4",
+      "lp-8",
+      "lp-9"
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "CBS (LC 214/2025): incidência, imunidades, fato gerador, base, alíquotas e não cumulatividade",
+     "edital": [
+      "lt-8"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "cont",
+     "txt": "Provisões e contingências (NBC TG 25), depreciação, amortização e exaustão, ativo intangível + questões",
+     "edital": [
+      "cont-6",
+      "cont-7",
+      "cont-12"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 1.5,
+     "mat": "fd",
+     "txt": "Big Data, computação em nuvem e ciência de dados (ciclo de vida, papéis)",
+     "edital": [
+      "fd-9",
+      "fd-10",
+      "fd-11"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 2,
+     "mat": "disc",
+     "txt": "Discursiva 3 (suspensão, extinção e exclusão do crédito, 1 hora) + 20 questões mistas",
+     "disc": 3
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "de": "2027-02-08",
+   "ate": "2027-02-14",
+   "foco": "Custeio da seguridade, Imposto Seletivo, Simples Nacional e penalidades aduaneiras",
+   "nota": "Segunda 8 e terça 9 são de Carnaval: dias bons para adiantar Previdenciário.",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Custeio da seguridade (Lei 8.212/1991): contribuições dos segurados, das empresas, do empregador doméstico e do produtor rural; salário de contribuição",
+     "edital": [
+      "dt-2-8"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "Imposto Seletivo + CBS (regimes de apuração, ressarcimento, devolução)",
+     "edital": [
+      "lt-9",
+      "lt-8"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "dt",
+     "txt": "Arrecadação, responsabilidade solidária (construção civil, cessão de mão de obra, grupo econômico), isenções, parcelamentos e crimes contra a seguridade",
+     "edital": [
+      "dt-2-9",
+      "dt-2-10",
+      "dt-2-11"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Infrações e penalidades aduaneiras: espécies (perdimento, multas, sanções), denúncia espontânea e autorregularização",
+     "edital": [
+      "la-6"
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "dadm",
+     "txt": "Organização administrativa, servidores e Lei 8.112/1990, processo administrativo (Lei 9.784/1999) (aula DA-02 do curso)",
+     "edital": [
+      "dadm-4",
+      "dadm-6",
+      "dadm-7",
+      "dadm-8",
+      "dadm-9"
+     ],
+     "aula": "da-02",
+     "videos_de": "2.da"
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "lt",
+     "txt": "Simples Nacional (LC 123/2006): enquadramento, vedações, alíquotas, exclusão e fiscalização + questões",
+     "edital": [
+      "lt-10"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 1.5,
+     "mat": "dcon",
+     "txt": "Constitucional: teoria do Estado e da Constituição, eficácia das normas, poder constituinte, controle de constitucionalidade, emendas e hierarquia",
+     "edital": [
+      "dcon-1",
+      "dcon-2",
+      "dcon-3",
+      "dcon-4",
+      "dcon-5",
+      "dcon-6",
+      "dcon-7",
+      "dcon-8",
+      "dcon-9",
+      "dcon-10"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 2,
+     "mat": "mix",
+     "txt": "40 questões FGV de específicos + revisão da semana + caderno de erros"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "de": "2027-02-15",
+   "ate": "2027-02-21",
+   "foco": "Fechar Aduaneira e Contabilidade; começar os básicos que faltam",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Processos aduaneiros (salvaguardas, perdimento, sanções a intervenientes) e serviços aduaneiros",
+     "edital": [
+      "la-7",
+      "la-8"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "cont",
+     "txt": "Operações financeiras e ajuste a valor presente, despesas e receitas antecipadas, folha de pagamento",
+     "edital": [
+      "cont-8",
+      "cont-9",
+      "cont-10"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "la",
+     "txt": "Facilitação do comércio (Acordo de Facilitação da OMC, Convenção de Quioto Revisada) e conformidade (OEA, Remessa Conforme)",
+     "edital": [
+      "la-9",
+      "la-10"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "li",
+     "txt": "Inglês: estratégias de leitura (skimming, scanning, cognatos, inferência) + 2 textos de provas FGV",
+     "edital": [
+      "li-1-1",
+      "li-1-2",
+      "li-1-3",
+      "li-1-4"
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "agp",
+     "txt": "Administração Geral: abordagens, funções (PODC), níveis de planejamento, comportamento, gestão de pessoas, processos, projetos e riscos",
+     "edital": [
+      "agp-1-1",
+      "agp-1-2",
+      "agp-1-3",
+      "agp-1-4",
+      "agp-1-5"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 3.5,
+     "mat": "cont",
+     "txt": "Demonstrações contábeis: BP, DRE, DRA, DMPL, DFC e DVA; estrutura conceitual + questões",
+     "edital": [
+      "cont-14",
+      "cont-1-2",
+      "cont-1-3",
+      "cont-1-4",
+      "cont-1-5"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 3.5,
+     "mat": "disc",
+     "txt": "Discursiva 4 (custeio e responsabilidade solidária) + 40 questões mistas + revisão",
+     "disc": 4
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "de": "2027-02-22",
+   "ate": "2027-02-28",
+   "foco": "Básicos: Administração Pública, Estatística, Constitucional, Fluência em Dados",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "lt",
+     "txt": "Revisão dirigida de IRPJ e CSLL + 20 questões",
+     "edital": [
+      "lt-1-4",
+      "lt-2"
+     ]
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "agp",
+     "txt": "Administração Pública (modelos, Nova Gestão Pública, governança, governo digital, ciclo de políticas públicas) e Finanças Públicas",
+     "edital": [
+      "agp-2-1",
+      "agp-2-2",
+      "agp-2-3",
+      "agp-3-1",
+      "agp-3-2"
+     ]
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "rlm",
+     "txt": "Porcentagem, juros, proporção, contagem e probabilidade; estatística descritiva, inferência e regressão (revisão de engenheiro)",
+     "edital": [
+      "rlm-1-3",
+      "rlm-1-4",
+      "rlm-1-10",
+      "rlm-2-1",
+      "rlm-2-2",
+      "rlm-2-3",
+      "rlm-2-4"
+     ]
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "dcon",
+     "txt": "Organização do Estado, Administração Pública na CF, Poderes, funções essenciais à Justiça, defesa do Estado, tributação e orçamento",
+     "edital": [
+      "dcon-13",
+      "dcon-14",
+      "dcon-15",
+      "dcon-16",
+      "dcon-17"
+     ]
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "fd",
+     "txt": "IA e IA generativa (LLMs, alucinação, prompts), ética e governança de IA (Portaria RFB 647/2026), segurança da informação",
+     "edital": [
+      "fd-12",
+      "fd-13",
+      "fd-14",
+      "fd-15",
+      "fd-16",
+      "fd-17",
+      "fd-18",
+      "fd-19"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 1.5,
+     "mat": "lp",
+     "txt": "Reescrita, concordância, regência, colocação pronominal; tipos de texto, morfologia, ortografia e variação linguística (revisão rápida)",
+     "edital": [
+      "lp-2",
+      "lp-5",
+      "lp-6",
+      "lp-7",
+      "lp-10",
+      "lp-11"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 2,
+     "mat": "dadm",
+     "txt": "Improbidade, Lei 14.133/2021, responsabilidade civil do Estado, controle, LGPD e LAI",
+     "edital": [
+      "dadm-10",
+      "dadm-11",
+      "dadm-12",
+      "dadm-13",
+      "dadm-18",
+      "dadm-19"
+     ]
+    },
+    {
+     "d": "Dom",
+     "h": 3.5,
+     "mat": "disc",
+     "txt": "Discursiva 5 (segurados e qualidade de segurado) + 50 questões de básicos + revisão",
+     "disc": 5
+    }
+   ]
+  },
+  {
+   "n": 11,
+   "de": "2027-03-01",
+   "ate": "2027-03-07",
+   "foco": "Revisão dirigida e Simulado 1 no formato da prova",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Direito Tributário: lei seca do CTN (arts. 96 a 208) com marca-texto nos pontos que você errou"
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Legislação Aduaneira: regimes especiais e tributos na importação (Regulamento Aduaneiro)"
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Legislação Tributária: quadros-resumo de IR, PIS/COFINS, CBS, Imposto Seletivo e Simples"
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Contabilidade: 30 questões FGV"
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "dadm",
+     "txt": "Administrativo que faltou: consórcios, serviços públicos, bens públicos, intervenção na propriedade e terceiro setor (se já estiver bem em Administrativo, use para o básico mais fraco)",
+     "edital": [
+      "dadm-5",
+      "dadm-14",
+      "dadm-15",
+      "dadm-16",
+      "dadm-17"
+     ]
+    },
+    {
+     "d": "Sáb",
+     "h": 4,
+     "mat": "sim",
+     "txt": "Simulado 1 · turno da manhã (4h cronometradas): 60 questões básicas + 1 discursiva de Tributário e Previdenciário",
+     "sim": 1
+    },
+    {
+     "d": "Dom",
+     "h": 4,
+     "mat": "sim",
+     "txt": "Simulado 1 · turno da tarde (4h): 80 questões específicas; calcule a nota (básicas ×1, específicas ×2) e confira os mínimos",
+     "sim": 1
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "de": "2027-03-08",
+   "ate": "2027-03-14",
+   "foco": "Atacar os pontos fracos do simulado e Simulado 2",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Corrigir o Simulado 1: caderno de erros e refazer as questões erradas"
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Disciplina com o pior resultado no Simulado 1: teoria + questões"
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Previdenciário + segunda pior disciplina do simulado"
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Leg. Tributária e Aduaneira: 30 questões FGV (as duas valem 44 pontos cada)"
+    },
+    {
+     "d": "Sex",
+     "h": 1.5,
+     "mat": "disc",
+     "txt": "Discursiva 6 cronometrada (crimes tributários e previdenciários)",
+     "disc": 6
+    },
+    {
+     "d": "Sáb",
+     "h": 4,
+     "mat": "sim",
+     "txt": "Simulado 2 · turno da manhã (4h): 60 básicas + discursiva",
+     "sim": 2
+    },
+    {
+     "d": "Dom",
+     "h": 4,
+     "mat": "sim",
+     "txt": "Simulado 2 · turno da tarde (4h): 80 específicas + nota",
+     "sim": 2
+    }
+   ]
+  },
+  {
+   "n": 13,
+   "de": "2027-03-15",
+   "ate": "2027-03-21",
+   "foco": "Reta final leve e prova no domingo, 21/03",
+   "nota": "Locais de prova saem em 15/03 no site da FGV. Portões fecham às 7h30 (manhã) e 14h30 (tarde), horário de Brasília. Leve documento original com foto e caneta preta de corpo transparente.",
+   "tarefas": [
+    {
+     "d": "Seg",
+     "h": 1.5,
+     "mat": "adm",
+     "txt": "Ver o local de prova no site da FGV e planejar o trajeto + corrigir o Simulado 2"
+    },
+    {
+     "d": "Ter",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Resumos de Direito Tributário e Previdenciário (tema da discursiva)"
+    },
+    {
+     "d": "Qua",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Quadros de Legislação Tributária e Aduaneira"
+    },
+    {
+     "d": "Qui",
+     "h": 1.5,
+     "mat": "rev",
+     "txt": "Contabilidade (fórmulas e estrutura das demonstrações) + Fluência em Dados e Estatística"
+    },
+    {
+     "d": "Sex",
+     "h": 1,
+     "mat": "rev",
+     "txt": "Revisão leve de 1 hora. Separe documento, caneta e comprovante de inscrição"
+    },
+    {
+     "d": "Sáb",
+     "h": 1,
+     "mat": "rev",
+     "txt": "1 hora de resumos, no máximo. Descanso e sono cedo"
+    },
+    {
+     "d": "Dom",
+     "h": 8,
+     "mat": "adm",
+     "txt": "PROVA: manhã 8h às 12h (básicas + discursiva) e tarde 15h às 19h (específicas)"
+    }
+   ]
+  }
+ ]
+}
